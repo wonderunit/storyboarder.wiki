@@ -142,6 +142,16 @@ Values:
 * Medium
 * Dark
 
+## What it doesn't/willn't do
+
+This is designed to be simple. So...
+
+* Can't pose maquettes
+* Can't swap out models
+* Can't manually rearrange the scene
+
+But I'm open to ideas! 
+
 ## The future
 
 Currently STS will be used to create a drawing guide for shot types. However, in the future, the definition of the shot type can be used for preproduction to do a production breakdown. It can be used to define the unique shot setups in a scene and camera, lighting and subject placement diagrams for each unique setup. More to come in the future.
