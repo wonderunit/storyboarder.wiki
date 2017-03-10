@@ -1,5 +1,7 @@
 # Shot Template System (STS) for Storyboarder
 
+![Shot Template System for Storyboarder](https://cloud.githubusercontent.com/assets/441117/23804184/00c10ce4-0587-11e7-9964-23cce79b6ff2.gif)
+
 Shot Template System provides a simple way to create standard shot images for reference drawing in Storyboarder. You can have reference image choices from selecting from just a single dropdown. This is great for quickly rough boarding a scene. It's great for people that can't draw well, and it's great for the master draftsman.
 
 ## How to use it
