@@ -4,6 +4,11 @@
 
 Shot Template System provides a simple way to create standard shot images for reference drawing in Storyboarder. You can have reference image choices from selecting from just a single dropdown. This is great for quickly rough boarding a scene. It's great for people that can't draw well, and it's great for the master draftsman.
 
+Notebook images:
+
+[<img src="https://cloud.githubusercontent.com/assets/441117/23805157/c44226e6-058a-11e7-955b-831f1e881ecc.jpg" width=300>](https://cloud.githubusercontent.com/assets/441117/23805157/c44226e6-058a-11e7-955b-831f1e881ecc.jpg) [<img src="https://cloud.githubusercontent.com/assets/441117/23805154/c288ec90-058a-11e7-9efa-e4416ea37b4b.jpg" width=300>](https://cloud.githubusercontent.com/assets/441117/23805154/c288ec90-058a-11e7-9efa-e4416ea37b4b.jpg)
+
+
 ## How to use it
 
 1. Create a new shot.
