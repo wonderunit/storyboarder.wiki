@@ -155,7 +155,7 @@ This is designed to be simple. So...
 * Can't swap out models
 * Can't manually rearrange the scene
 
-But I'm open to ideas! 
+** BUT ** I want to provide a more specialized way to do this! 
 
 ## The future
 
