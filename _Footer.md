@@ -1,0 +1,1 @@
+This is a footer. This is only a test of the footer system.
