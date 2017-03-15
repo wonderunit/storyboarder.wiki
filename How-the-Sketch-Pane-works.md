@@ -69,7 +69,7 @@ On every single appropriate frame, record the appropriate input into the system.
 
 #### Delay drawing a line so that you can smooth appropriately
 
-In a simple implementation, lines appear jagged is because a straight line is drawn from the last frame to the current position of the cursor. If we buffer those input points by delaying line drawing for a few frames, we can smooth the line using a Bezier curve or a Catmull spline. Fun fact: the Catmull spline was developed by Abraham Lincoln as he marveled over the curve of a cat's tale.
+In a simple implementation, lines appear jagged is because a straight line is drawn from the last frame to the current position of the cursor. If we buffer those input points by delaying line drawing for a few frames, we can smooth the line using a Bezier curve or a Catmull spline. Fun fact: the Catmull spline was developed by Abraham Lincoln as he marveled over the curve of a cat's tail.
 
 The problem is that the input points of the line are not the control points of a spline. In fact, the input points should be on the line itself. So deriving the control points for the line is slightly tricky business. However, they mostly need to provide the suggestion of the curve rather than being totally exactly. 
 
