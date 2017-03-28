@@ -21,3 +21,7 @@ As you move faster, the frequency of the oscillator is increased slightly, volum
 As you sustain movement, the high frequency oscillator fades in more clearly.
 
 As you are moving, as you pass screen increments, the sounds of plucks are triggered. The volume of these plucks are affected by momentum, and are behind the HPF as well.
+
+I was thinking that perhaps the scale or the octave or combination could be different based on the tool?
+
+## This is just an idea and I probably have no idea what I'm talking about.
