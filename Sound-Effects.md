@@ -1,4 +1,4 @@
-Sound Generators:
+## Sound Generators:
 
 Low frequency Oscillator (saw) 
 Noise (For texture, could be any texture sound)
@@ -10,9 +10,9 @@ Pointer Movement affects a virtual buffered model that contains Speed, Momentum,
 
 So as the pointer moves, speed is calculated. That speed is added to momentum. Dampening is applied to momentum per tick. Aggregate speed is like a sustained momentum that is less affected by dampening. It is used to know that someone has been moving for some time.
 
-The buffered model affects the values of the sound.
+**The buffered model affects the values of the sound.**
 
-Imagine:
+## Imagine:
 
 Slow movements of the pointer fade the volume of the low frequency oscillator. Because the high pass filter cutoff frequency is low, you can only hear the bass.
 
