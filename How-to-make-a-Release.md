@@ -1,0 +1,6 @@
+# How to make a release for Storyboarder
+
+1. Close all issues for milestone or push them out
+1. Make a build for Windows, Mac, and Linux
+1. Make a release and tag new version number, attach the release binaries.
+1. Send a message out to users.
