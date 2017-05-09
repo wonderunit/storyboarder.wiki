@@ -53,3 +53,9 @@ FRAMES/POSES:
 
 
 17-17 on_back
+
+18-18 slouch
+
+19-19 fall
+
+20-20 despair
