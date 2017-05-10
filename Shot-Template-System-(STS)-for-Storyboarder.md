@@ -1,5 +1,11 @@
 # Shot Template System (STS) for Storyboarder
 
+The objective of STS is to easily create shots by describing a shot, much like a director would. For example, if a director said to a cinematographer, "I need a medium two shot, walking, from a low angle, backlit." The cinematographer would have the information they need to set up a shot. In Storyboarder, you can describe exactly that. Instead of waiting for the shot to be set up, or going into production, you can generate it instantly. In fact, you can generate infinite variations of that shot and find the exact one that fits your vision.
+
+You can set up shots and board without knowing how to draw at all.
+
+The goal of STS is to be able to direct a movie in your underwear.
+
 ![Shot Template System for Storyboarder](https://cloud.githubusercontent.com/assets/441117/23804184/00c10ce4-0587-11e7-9964-23cce79b6ff2.gif)
 
 https://www.youtube.com/watch?v=15aC129ROFk
