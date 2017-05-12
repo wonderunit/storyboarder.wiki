@@ -21,7 +21,12 @@ The `Clear` command will clear all layers. To clear only the active layer, press
 
 The `Fill` command operates on the active layer.
 
----
+### Copy and Paste
 
-_TODO_:
-- [ ] describe copy/paste, image data vs board data
+To copy one or more boards and their data, select the board(s) you want and press <kbd>COMMAND + C</kbd>. The board data will be copied, along with all layer image data. You can then paste the board(s) in Storyboarder.
+
+Your clipboard will also have a composited ("flattened") image representing all layers. This can be pasted into image editors like Photoshop.
+
+Pasting board data will create new boards with the copied layers.
+
+If you copy an image from an image editor like Photoshop and paste it into Storyboarder, it will arrive as a new board with the image data pasted into the reference layer.
