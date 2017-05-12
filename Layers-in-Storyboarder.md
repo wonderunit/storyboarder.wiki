@@ -1,4 +1,4 @@
-Storyboarder has three named layers: Main, Reference, and Notes.
+Starting in version 0.3.0, Storyboarder has three named layers: Main, Reference, and Notes.
 
 Each drawing tool in Storyboarder is assigned to a named layer:
 
