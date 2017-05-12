@@ -19,6 +19,8 @@ To erase a single layer, hold <kbd>ALT</kbd> and draw and your brush will tempor
 
 The `Clear` command will clear all layers. To clear a single layer, press <kbd>ALT + DELETE</kbd>, or hold <kbd>ALT</kbd> and press the Clear icon in the toolbar.
 
-TODO:
+---
+
+_TODO_:
 - [ ] describe copy/paste, image data vs board data
 - [ ] describe clear vs layer clear
