@@ -41,7 +41,7 @@ Each board has one or more PNG files representing its used layers, e.g.:
     board-1-64C9R-reference.png       Reference Layer
     board-1-64C9R-notes.png           Note Pen Layer
 
-When a non-main layer is used (e.g. drawn on at least once in the app), we add it to the `.storyboarder` data in the `layers` object:
+When a non-main layer is used (e.g. drawn on at least once in the app), we add it to the `.storyboarder` data in the `layers` key:
 
     {
       "version": "0.3.0",
@@ -58,4 +58,4 @@ When a non-main layer is used (e.g. drawn on at least once in the app), we add i
       }]
     }
 
-The `layers` object is not guaranteed to exist. For example it does not exist in older projects created prior to 0.3.0.
+The `layers` key is not guaranteed to exist. For example it does not exist in older projects created prior to 0.3.0.
