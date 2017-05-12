@@ -11,7 +11,13 @@ Each drawing tool in Storyboarder is assigned to a named layer:
 | Note Pen     | Notes        |
 | Eraser       | (all layers) |
 
-The Eraser tool operates on all layers at the same time. To erase a single layer, press <kbd>Alt</kbd> while drawing and your brush will temporarily change to an eraser.
+To activate a layer, select a tool that is assigned to that layer.
+
+The Eraser tool operates on all layers at the same time. 
+
+To erase a single layer, hold <kbd>ALT</kbd> and draw and your brush will temporarily change to an eraser.
+
+The `Clear` command will clear all layers. To clear a single layer, press <kbd>ALT + DELETE</kbd>.
 
 TODO:
 describe quick erase mode
