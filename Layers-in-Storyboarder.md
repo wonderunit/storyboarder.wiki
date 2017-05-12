@@ -15,6 +15,8 @@ To activate a layer, select a tool that is assigned to that layer.
 
 The Eraser tool operates on all layers at the same time. 
 
+### Layer Commands
+
 To erase on only the active layer, hold <kbd>ALT</kbd> and draw. Your brush will temporarily change to an eraser.
 
 The `Clear` command will clear all layers. To clear only the active layer, press <kbd>ALT + DELETE</kbd>, or hold <kbd>ALT</kbd> and press the Clear icon in the toolbar.
