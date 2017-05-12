@@ -32,3 +32,30 @@ Your clipboard will also have a composited ("flattened") image representing all 
 Pasting board data will create new boards with the copied layers.
 
 If you copy an image from an image editor like Photoshop and paste it into Storyboarder, it will arrive as a new board with the image data pasted into the reference layer.
+
+### Layer Files
+
+Each board has one or more PNG files representing its used layers, e.g.:
+
+    board-1-64C9R.png                 Main Layer (always created)
+    board-1-64C9R-reference.png       Reference Layer
+    board-1-64C9R-notes.png           Note Pen Layer
+
+When a non-main layer is used (e.g. drawn on at least once in the app), we add it to the `.storyboarder` data in the `layers` object:
+
+    {
+      "version": "0.3.0",
+      "boards": [{
+        "url": "board-1-64C9R.png"
+        "layers": {
+          "reference": {
+            "url": "board-1-64C9R-reference.png"
+          },
+          "notes": {
+            "url": "board-1-64C9R-notes.png"
+          }
+        }
+      }]
+    }
+
+The `layers` object is not guaranteed to exist. For example it does not exist in older projects created prior to 0.3.0.
