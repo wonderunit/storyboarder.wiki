@@ -17,9 +17,8 @@ The Eraser tool operates on all layers at the same time.
 
 To erase a single layer, hold <kbd>ALT</kbd> and draw and your brush will temporarily change to an eraser.
 
-The `Clear` command will clear all layers. To clear a single layer, press <kbd>ALT + DELETE</kbd>.
+The `Clear` command will clear all layers. To clear a single layer, press <kbd>ALT + DELETE</kbd>, or hold <kbd>ALT</kbd> and press the Clear icon in the toolbar.
 
 TODO:
-describe quick erase mode
-describe copy/paste, image data vs board data
-describe clear vs layer clear
+- [ ] describe copy/paste, image data vs board data
+- [ ] describe clear vs layer clear
