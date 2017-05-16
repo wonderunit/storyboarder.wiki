@@ -67,14 +67,14 @@ Frame Number | Pose Name
 41-41 | dive
 42-42 | hang_one_arm
 43-43 | welcome_open_arms
-44-44 | on_bicycle 
+44-44 | on_bicycle
 45-45 | sit_lean in_fists
 46-46 | on_skateboard
 47-47 | cellphone_talk
 48-48 | hips_back_arms_down
 49-49 | run_lateral
 50-50 | reach_above
-51-51 | reach_jump_forward 
+51-51 | reach_jump_forward
 
 
 Here are some ideas for future poses that aren't standard yet.
