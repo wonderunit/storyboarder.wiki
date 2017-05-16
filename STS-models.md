@@ -44,6 +44,9 @@ Frame Number | Pose Name
 18-18 | slouch
 19-19 | fall
 20-20 | despair
+21-21 | get_up
+21-21 | get_up
+21-21 | get_up
 
 Here are some ideas for future poses that aren't standard yet.
 
