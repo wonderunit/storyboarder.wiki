@@ -45,13 +45,36 @@ Frame Number | Pose Name
 19-19 | fall
 20-20 | despair
 21-21 | get_up
-21-21 | get_up
-21-21 | get_up
-21-21 | get_up
-21-21 | get_up
-21-21 | get_up
-21-21 | get_up
-21-21 | get_up
+22-22 | on_fours
+23-23 | sit_hug_knees
+24-24 | holding_flashlight
+25-25 | brace_for_explosion
+26-26 | pushback_by_explosion
+27-27 | touch_out_in_front
+28-28 | gun_point_side
+29-29 | punch
+30-30 | sit_hands_on_table
+31-31 | talk_lean_in
+32-32 | door_open
+33-33 | sit_hands_folded_under_chin
+34-34 | standing_over_table
+35-35 | walk_look_back
+36-36 | jump_over
+37-37 | sit_typing
+38-38 | cellphone_chat
+39-39 | climbing_up_stairs
+40-40 | climbing_down_stairs
+41-41 | dive
+42-42 | hang_one_arm
+43-43 | welcome_open_arms
+44-44 | on_bicycle 
+45-45 | sit_lean in_fists
+46-46 | on_skateboard
+47-47 | cellphone_talk
+48-48 | hips_back_arms_down
+49-49 | run_lateral
+50-50 | reach_above
+51-51 | reach_jump_forward 
 
 
 Here are some ideas for future poses that aren't standard yet.
