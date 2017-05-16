@@ -47,6 +47,12 @@ Frame Number | Pose Name
 21-21 | get_up
 21-21 | get_up
 21-21 | get_up
+21-21 | get_up
+21-21 | get_up
+21-21 | get_up
+21-21 | get_up
+21-21 | get_up
+
 
 Here are some ideas for future poses that aren't standard yet.
 
