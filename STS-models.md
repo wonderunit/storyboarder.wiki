@@ -91,8 +91,6 @@ flying (superman)
 zero gravity (floating)
 holding knife (threatening)
 holding gun ( tactical stance)
-hand out touching the wall
-pointing gun side stance
 throwing something 
 jog
 dance (3 idle types)
