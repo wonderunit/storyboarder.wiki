@@ -124,7 +124,7 @@ smoking
 drinking
 holding umbrella
 brain hurts
-two hand left, caring box, lean slight;y back
+two hand lift, caring box, lean slight;y back
 skateboard wide turn
 skateboard coasting
 standing holding on the backpack shoulder straps
