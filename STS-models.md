@@ -54,7 +54,7 @@ Frame Number | Pose Name
 28-28 | gun_point_side
 29-29 | punch
 30-30 | sit_hands_on_table
-31-31 | talk_lean_in
+31-31 | sit_talk
 32-32 | door_open
 33-33 | sit_hands_folded_under_chin
 34-34 | standing_over_table
@@ -68,13 +68,14 @@ Frame Number | Pose Name
 42-42 | hang_one_arm
 43-43 | welcome_open_arms
 44-44 | on_bicycle
-45-45 | sit_lean in_fists
+45-45 | sit_lean_table
 46-46 | on_skateboard
 47-47 | cellphone_talk
 48-48 | hips_back_arms_down
 49-49 | run_lateral
 50-50 | reach_above
 51-51 | reach_jump_forward
+52-52 | talk_explain
 
 
 Here are some ideas for future poses that aren't standard yet.
