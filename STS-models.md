@@ -71,7 +71,7 @@ Frame Number | Pose Name
 45-45 | sit_lean_table
 46-46 | on_skateboard
 47-47 | cellphone_talk
-48-48 | hips_back_arms_down
+48-48 | crawl
 49-49 | run_lateral
 50-50 | reach_above
 51-51 | reach_jump_forward
