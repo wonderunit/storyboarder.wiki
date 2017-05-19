@@ -9,13 +9,15 @@
 
 ### Building for Linux and Windows with Docker for Mac
 
-   git clone git@github.com:wonderunit/storyboarder.git
-   git pull
-   docker run --rm -ti -v ${PWD}:/storyboarder -v ${PWD##*/}-node-modules:/storyboarder/node_modules -v ~/.electron:/root/.electron electronuserland/electron-builder:wine
-   cd ../storyboarder
-   npm install
-   npm prune
-   npm run dist:linux
-   npm run dist:win
+Install Docker for Mac, then:
+
+    git clone git@github.com:wonderunit/storyboarder.git
+    git pull
+    docker run --rm -ti -v ${PWD}:/storyboarder -v ${PWD##*/}-node-modules:/storyboarder/node_modules -v ~/.electron:/root/.electron electronuserland/electron-builder:wine
+    cd ../storyboarder
+    npm install
+    npm prune
+    npm run dist:linux
+    npm run dist:win
 
 via https://github.com/electron-userland/electron-builder/wiki/Docker
