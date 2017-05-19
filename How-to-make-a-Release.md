@@ -13,8 +13,8 @@ Install Docker for Mac, then:
 
     git clone git@github.com:wonderunit/storyboarder.git
     git pull
-    docker run --rm -ti -v ${PWD}:/storyboarder -v ${PWD##*/}-node-modules:/storyboarder/node_modules -v ~/.electron:/root/.electron electronuserland/electron-builder:wine
-    cd ../storyboarder
+    docker run --rm -ti -v ${PWD}:/project -v ${PWD##*/}-node-modules:/project/node_modules -v ~/.electron:/root/.electron electronuserland/electron-builder:wine
+    cd storyboarder
     npm install
     npm prune
     npm run dist:linux
