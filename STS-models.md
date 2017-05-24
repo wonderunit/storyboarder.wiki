@@ -77,6 +77,17 @@ Frame Number | Pose Name
 51-51 | reach_jump_forward
 52-52 | talk_explain
 53-53 | arms_open
+53-53 | arms_open
+53-53 | arms_open
+53-53 | arms_open
+53-53 | arms_open
+53-53 | arms_open
+53-53 | arms_open
+53-53 | arms_open
+53-53 | arms_open
+53-53 | arms_open
+53-53 | arms_open
+53-53 | arms_open
 
 
 Here are some ideas for future poses that aren't standard yet.
