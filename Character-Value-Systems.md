@@ -62,94 +62,97 @@ Character may:
 * Change
 
 #### Finding a resolution
-  Finding common ground
-  Presenting a flaw in logic
-  Respecting another's values but not nec agreeing 
-  Finding a solution to a problem where both parties are satisfied
-  Finding a solution to a problem that creates more imbalance
+* Finding common ground
+* Presenting a flaw in logic
+* Respecting another's values but not nec agreeing 
+* Finding a solution to a problem where both parties are satisfied
+* Finding a solution to a problem that creates more imbalance
 
-Result
-  Immediate reaction
-  Acceptance
-  Learning
-  Value reassessment / Value swapping
-
-
-
+#### Result
+* Immediate reaction
+* Acceptance
+* Learning
+* Value reassessment / Value swapping
 
 ## Defining Important Values and Ranking Them
 
 What does a character value? What do they believe in? What is very important to them? What is something even more important that the character don't even realize?
 
-Defining the specific values that make a character interesting is hard enough in the first place. To not overlook other values is even more difficult. But to quantify the value of 
- values is very difficult
-Quantifying values is very difficult
+Defining the specific values that make a character interesting is hard enough in the first place. To not overlook other values is even more difficult. But to quantify the value is near impossible. However, there are some tricks to rank values!
 
+### Even Over Exercise 
 
+Wonder Unit story artist, Nick Sung, recommended we use ["Even Over" Statements](http://futureofwork.nobl.io/future-of-work/how-to-distill-a-strategy-into-simple-rules-of-thumb-for-busy-teams) applied to our characters. In the exercise, we make a statement that a character values something, EVEN OVER, another very important value. Let's say a character really values Love and separately values Friendship. Our character values Friendship even over Love. So if ultimately forced to choose between the two, the character would choose friendship, forsaking love - and it would be a really hard choice.
 
+Coming up with these values is really difficult, because it's very possible you haven't articulated or even fully thought of the many values your character has yet.
 
--=-=-=-
+It's also very easy to come up with weak even overs. For example, the character may value integrity even over money. The problem is, the character doesn't value money very highly. Given a choice, the decision would be easy to make for the character. So even though it is true, it isn't very strong.
 
-Defining and ordering values of characters
+The Even Over exercise is a brainstorming technique for defining and refining important values of a character, and providing order the two values.
 
-Even over exercise 
+### Pairwise Comparison
 
-Picking values is very difficult
-Quantifying values is very difficult
+Fortunately, there is an easy method to order and quantify qualitative properties! Humans have a really difficult time quantifying things, but they can compare two different things almost immediately.
 
-Pairwise Comparison
-  list of all possible character values
-  present 2 random values and ask the author/creator which value is more important to the character
-  Every presentation is an at bat, every win is a hit
-  Should train enough for every item to be displayed at least 5 times (Total values * 5) (Example: 400 * 5 = 2,000)
-  At about 4-5 seconds for each should take about (2000 * 4.5 / 60 / 60) = 2.5 hours (Not that much time)
+[Pairwise Comparison](https://en.wikipedia.org/wiki/Pairwise_comparison) involves showing two values at random, and asking you, the creator/author to pick which one your character values greater. As you make more comparisons, the ranking of the values will be very clear.
 
-Then
-  Calculate the batting AVG for every item (hits/at bat). For example, if a value was presented 7 times, and it was picked 4 times, it's value rank is 0.571.
+#### How it works
 
-Result
-  If you calculate value rank for every item, and order by rank, you will have a list of the most important values to your character descending to the least important. 
+1. Collect a list of all possible [character values](https://github.com/wonderunit/storyboarder/wiki/Character-Values). This list can be as broad or specific as you'd like. In our case, we've included a list of common human values, Maslow's hierarchy, human interests, and specific ones to our story.
+2. Every step, present 2 random values and ask the author/creator which value is more important to the character. For example, it might ask you: Which is more valuable: Competition OR Friendship? In most cases, the answer should be easy!
+3. Choose the value. Don't spend too much time thinking about it. Behind the scenes, some information is being recorded, similar to batting average. Every presentation of a value is an at bat. Every selection is a hit.
+4. Repeat to train the system. You should train enough for every item to be displayed at least 5 times. (Total values * 5) (Example: 400 * 5 = 2,000 times) This might seem like a lot, but it's not much. At about 4-5 seconds for each should take about (2000 * 4.5 / 60 / 60) = 2.5 hours, not that much time, considering the benefits.
 
-What's interesting about this?
-  The top 10 values of the character should be a really great definition of who the character is. These values should be demonstrated in the characters decisions and actions.
-  If you put the character in a situation that challenges one of those values, the reaction to that will be real and interesting.
-  If you take the top ranked values and make the character choose between two of the top values, at the cost of each other, it will a great source of internal conflict - a great dilemma
-  The values will have transitive relationships to each other, however, no one's value system is perfect. Some comparisons when compared with others might seem absurd or paradoxical. This presents the character with a paradox that allows a real opportunity to internally reevaluate their value system - to change, to learn.
-  Intransitive values can be discovered easily by comparing preferred values over others with higher rank value. The bigger the dissonance, the more paradoxical, the more opportunity to change.
+#### The Result
+  
+5. Calculate the batting AVG for every item (hits/at bat). For example, if a value was presented 7 times, and it was picked 4 times, it's value rank is 0.571.
+6. If you calculate value rank for every item, and order by rank, you will have a list of the most important values to your character descending to the least important. 
 
-Interaction with other characters
-  If you take the top values of two diff characters, you can pick any top value of each character and put them together. As long as they are different, there will be great conflict. Even if the values aren't even very related, one or both character's very high values are being offended. They will be forced to defend their position, or change. Either way, there will be conflict, and something learned.
+#### What's interesting about this?
 
-  If you take a the highest ranked common value, you have the best way for the characters to see eye to eye. If you take lesser ranked common values, you can ramp up eachothers understanding. The characters do not have perfect information of each other. There is an imbalance of information. When they understand each other on newly discovered common ground, they can respect their differences, accept them, and even be willing to change.
+* The top 10 values of the character should be a really great definition of who the character is. These values should be demonstrated in the characters decisions and actions.
+* If you put the character in a situation that challenges one of those values, the reaction to that will be real and interesting.
+* If you take the top ranked values and make the character choose between two of the top values, at the cost of each other, it will a great source of internal conflict - a great dilemma
+* The values will have transitive relationships to each other, however, no one's value system is perfect. Some comparisons when compared with others might seem absurd or paradoxical. This presents the character with a paradox that allows a real opportunity to internally reevaluate their value system - to change, to learn.
+* Intransitive values can be discovered easily by comparing preferred values over others with higher rank value. The bigger the dissonance, the more paradoxical, the more opportunity to change.
 
-  If you take one character's high ranking value that is highly paradoxical to the other character, there may be an interesting opportunity for the character in conflict to find internal resolution simply through interacting with the antagonist. This is very satisfying.
+#### Interaction with other characters
 
-Incorrect Assumptions
+* If you take the top values of two diff characters, you can pick any top value of each character and put them together. As long as they are different, there will be great conflict. Even if the values aren't even very related, one or both character's very high values are being offended. They will be forced to defend their position, or change. Either way, there will be conflict, and something learned.
+* If you take a the highest ranked common value, you have the best way for the characters to see eye to eye. If you take lesser ranked common values, you can ramp up eachothers understanding. The characters do not have perfect information of each other. There is an imbalance of information. When they understand each other on newly discovered common ground, they can respect their differences, accept them, and even be willing to change.
+* If you take one character's high ranking value that is highly paradoxical to the other character, there may be an interesting opportunity for the character in conflict to find internal resolution simply through interacting with the antagonist. This is very satisfying.
 
-  It is incorrect to assume that a very low ranked item means the character has a negative relationship to that value. It may be true, but it is much more likely that the value is simply uninteresting to the character. The character is likely indifferent to low ranked items. Low ranked items may also have very high intransitive disosonance, which because they are indifferent in the first place, won't mean much.
+#### Incorrect Assumptions
 
-  The top ranked value may be uninteresting. If your character values happiness over all other things, cool. That would make your character common with most people. Everyone wants to be happy. Challenging someone's happiness certainly provides real life drama, it doesnt make for an interesting story. If the first few top ranked values are too basic, throw them out.
+* It is incorrect to assume that a very low ranked item means the character has a negative relationship to that value. It may be true, but it is much more likely that the value is simply uninteresting to the character. The character is likely indifferent to low ranked items. Low ranked items may also have very high intransitive disosonance, which because they are indifferent in the first place, won't mean much.
+* The top ranked value may be uninteresting. If your character values happiness over all other things, cool. That would make your character common with most people. Everyone wants to be happy. Challenging someone's happiness certainly provides real life drama, it doesnt make for an interesting story. If the first few top ranked values are too basic, throw them out.
+* Top ranked values may be so similar that they should not be used in opposition for internal conflict.
 
-  Top ranked values may be so similar that they should not be used in opposition for internal conflict.
+#### Ranking the negative
 
-Ranking the negative
+* You have to rank the importance of the negative
+* Choosing between two evils is a powerful internal conflict
+* Another character may/should have negative qualities that conflict with your character - especially when the negative quality is the inverse of a highly valued property
+* common ground is high value and high inverse value
 
-  You have to rank the importance of the negative
-  Choosing between two evils is a powerful internal conflict
-  Another character may/should have negative qualities that conflict with your character - especially when the negative quality is the inverse of a highly valued property
-  common ground is high value and high inverse value
-
-Retraining
-  Pick only the important values
-  Add more specific values, scenarios
+#### Retraining
+* Pick only the important values
+* Add more specific values, scenarios
   Start from scratch after working the story. Maybe you've changed the character.
 
 Every beat in a story should be the demonstration, conflict, defense, reordering of something that character highly values.
 
-Present random conflict
+## How can you use this?
+
+define top values
+
+come up with some great conflicts for beats
+
+### Present random conflict
   Can supporting character carry opposing values?
   Can you brainstorm a situation given a random value set? (Internally / Externally)
 
-What is the big reversal?
+### What is the big reversal?
   When a character places a new or lowly ranked value above all other values. If internally, it's a reordering, If externally, it's an adoption of the other character's value.
 
+### What is at stake
