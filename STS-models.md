@@ -134,58 +134,8 @@ Here are some ideas for future poses that aren't standard yet.
 
 POSE IDEA |
 :--- |
-laugh
-defiant
-scared
-motorcycle
-flying (superman)
-zero gravity (floating)
-holding knife (threatening)
-holding gun ( tactical stance)
-throwing something 
-jog
-dance (3 idle types)
-cradling baby
-climbing up ladder
-swimming
-passenger(in car, arm hanging off window, chill)
-driving (car)
-driving , sharp turn(car)
-sit , not listening, arms crossed looking away
-injury, grazed arm
-shot in back
-poisoned, garbing own throat, choking
-free fall,skydive
-tied up, prisoner
-hands up, robbery
-pointing gun two hands wide stance
-begging, prying
-sit reading
-sit crying
-stand crying
-sit homeless, begging
-look at watch
-hiding
-sleeping on side
-hand out, stop
-dead, on stomach
-smoking
-drinking
-holding umbrella
-brain hurts
-two hand lift, caring box, lean slight;y back
-skateboard wide turn
-skateboard coasting
-standing holding on the backpack shoulder straps
-back against wall, hands on wall
-roundhouse kick  (karate kick)
-sit, coach potato
-sit, toilet
-stand, peeing
-tuck and roll, action
-stand sweeping
-sit lazy working remote
-shut door
+
+
 
 
 # Exporting
