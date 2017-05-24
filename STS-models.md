@@ -124,7 +124,7 @@ Frame Number | Pose Name
 98-98 | tuck_roll
 99-99 | door_close
 100-100 | back_against_wall
-101-101 | Kick_high
+101-101 | kick_high
 102-102 | sit_lounge
 103-103 | sit_tv
 104-104 | dance
