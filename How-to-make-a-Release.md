@@ -21,3 +21,5 @@ Install Docker for Mac, then:
     npm run dist:win
 
 via https://github.com/electron-userland/electron-builder/wiki/Docker
+
+See also: https://github.com/wonderunit/storyboarder/blob/master/DEVELOPERS.md#building-a-release
