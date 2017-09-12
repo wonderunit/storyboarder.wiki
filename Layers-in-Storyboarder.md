@@ -49,7 +49,8 @@ When a non-main layer is used (e.g. drawn on at least once in the app), we add i
         "url": "board-1-64C9R.png"
         "layers": {
           "reference": {
-            "url": "board-1-64C9R-reference.png"
+            "url": "board-1-64C9R-reference.png",
+            "opacity": 0.75
           },
           "notes": {
             "url": "board-1-64C9R-notes.png"
