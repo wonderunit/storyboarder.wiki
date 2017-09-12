@@ -2,7 +2,7 @@
 
 Storyboarder is built on top of browser technology (Electron and Chromium) which handles the pen pressure. Unfortunately, not all pens currently have good support.
 
-We’ll keep a table of pens tested with Storyboarder
+We’ll keep a table of pens tested with Storyboarder here:
 
 |Pen|Pen Driver|OS|Works?|Notes|
 |---|----------|--|------|-----|
