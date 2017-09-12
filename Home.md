@@ -1,6 +1,6 @@
 Welcome to the storyboarder wiki!
 
-### Support
+### Support for Artists Using Storyboarder
 - [Previously Answered Questions](https://github.com/wonderunit/storyboarder/wiki/Previously-Answered-Questions)
 
 ### Developers
