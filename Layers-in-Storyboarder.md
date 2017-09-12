@@ -60,3 +60,5 @@ When a non-main layer is used (e.g. drawn on at least once in the app), we add i
     }
 
 The `layers` key is not guaranteed to exist. For example it does not exist in older projects created prior to 0.3.0.
+
+`opacity` was added later.
