@@ -1,4 +1,4 @@
-### Why doesn’t the pressure work on my pen?
+## Why doesn’t the pressure work on my pen?
 
 Storyboarder is built on top of browser technology (Electron and Chromium) which handles the pen pressure. Unfortunately, not all pens currently have good support.
 
@@ -22,9 +22,7 @@ Here’s current support for pens, as reported by the Storyboarder community:
 | :x: | 0.12.1 | Asus EPE121 | N/A | Windows 7 | #632 No Windows Ink, No Eraser |
 | :x: | 0.12.1 | Wacom Intuos Pro | N/A | Windows 7 | #632, #591 No Windows Ink |
 
-## Windows
-
-Recommended that you update your operating system to Windows 10 if possible.
+On Windows, best results seem to be on Windows 10, so upgrade if possible.
 
 ### Windows 7
 
@@ -34,12 +32,12 @@ Recommended that you update your operating system to Windows 10 if possible.
 
 Source: https://github.com/wonderunit/storyboarder/issues/591#issuecomment-328307822
 
-## OSX
+### macOS
 
-Update to the Latest Wacom drivers seems to solve most issues.
+Updating to the Latest Wacom drivers seems to solve most issues.
 
-Thanks to @Templarian for compiling this information.
+Thanks to @Templarian for compiling the above information.
 
-### Why doesn’t the Shot Generator work?
+## Why doesn’t the Shot Generator work?
 
 The Shot Generator uses WebGL, a technology that is not supported by all graphics cards. As of Beta 12, we will notify you if your computer cannot run Shot Generator and/or Perspective Grid.
