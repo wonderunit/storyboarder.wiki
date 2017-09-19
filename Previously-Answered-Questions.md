@@ -2,10 +2,43 @@
 
 Storyboarder is built on top of browser technology (Electron and Chromium) which handles the pen pressure. Unfortunately, not all pens currently have good support.
 
-We’ll keep a table of pens tested with Storyboarder here:
+Here’s current support for pens, as reported by the Storyboarder community:
 
-|Pen|Pen Driver|OS|Works?|Notes|
-|---|----------|--|------|-----|
+|  | Storyboarder | Pen | Pen Driver | OS | Notes / Workaround |
+| -- | -- | -- | -- | -- | -- |
+| ✔️ | 0.12.1 | Surface Pro 2017 | N/A | Windows 10 | |
+| ✔️ | 0.12.1 | Surface Pro 4 | N/A | Windows 10 | |
+| ✔️ | 0.12.1 | Wacom 13HD | Latest | Windows 10 | |
+| ✔️ | 0.12.1 | Wacom 13HD Touch | Latest | Windows 10 | |
+| ✔️ | 0.12.1 | Wacom 13HD | Latest | OSX 10.10.5 | #568 Glitchy  |
+| ✔️ | 0.11.0 | Wacom One Tablet | N/A | Windows 10 | Windows Ink |
+| ✔️ | 0.12.1 | Wacom Cintiq 22HD | N/A | Windows 10 | Windows Ink #632 |
+| :x: | 0.12.1 | Wacom Intuos 3 / 4 | N/A | Windows 10 | #575 |
+| :x: | 0.12.1 | MonoPrice 10 x 6.25-inch | N/A | Windows 10 Edu | ??? |
+| :x: | 0.12.1 | HUION H610 | Latest | ??? | No Pressure |
+| :x: | 0.12.1 | Wacom Bamboo | N/A | Windows 7 / 8 | #667, #585, #575 |
+| :x: | 0.12.1 | Wacom 13HD Touch | N/A | Windows 7 | ??? |
+| :x: | 0.12.1 | Bamboo (CTL-470) | N/A | Windows 7 | #632 No Windows Ink |
+| :x: | 0.12.1 | Asus EPE121 | N/A | Windows 7 | #632 No Windows Ink, No Eraser |
+| :x: | 0.12.1 | Wacom Intuos Pro | N/A | Windows 7 | #632, #591 No Windows Ink |
+
+## Windows
+
+Recommended that you update your operating system to Windows 10 if possible.
+
+### Windows 7
+
+1. Open Local Group Policy Editor: Run... gpedit.msc
+2. Navigate to User Configuration - Administrative Templates - Windows Components - Tablet PC - Cursors
+3. Enable the Turn off pen feedback setting.
+
+Source: https://github.com/wonderunit/storyboarder/issues/591#issuecomment-328307822
+
+## OSX
+
+Update to the Latest Wacom drivers seems to solve most issues.
+
+Thanks to @Templarian for compiling this information.
 
 ### Why doesn’t the Shot Generator work?
 
