@@ -36,7 +36,7 @@ Source: https://github.com/wonderunit/storyboarder/issues/591#issuecomment-32830
 
 Updating to the Latest Wacom drivers seems to solve most issues.
 
-Thanks to @Templarian for compiling the above information.
+Thanks to [@Templarian](https://github.com/Templarian) for compiling the above information.
 
 ## Why doesn’t the Shot Generator work?
 
