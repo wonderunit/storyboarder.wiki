@@ -16,11 +16,11 @@ Here’s current support for pens, as reported by the Storyboarder community:
 | :x: | 0.12.1 | Wacom Intuos 3 / 4 | N/A | Windows 10 | #575 |
 | :x: | 0.12.1 | MonoPrice 10 x 6.25-inch | N/A | Windows 10 Edu | ??? |
 | :x: | 0.12.1 | HUION H610 | Latest | ??? | No Pressure |
-| :x: | 0.12.1 | Wacom Bamboo | N/A | Windows 7 / 8 | #667, #585, #575 |
+| :x: | 0.12.1 | Wacom Bamboo | N/A | Windows 7, 8 | #667, #585, #575 |
 | :x: | 0.12.1 | Wacom 13HD Touch | N/A | Windows 7 | ??? |
 | :x: | 0.12.1 | Bamboo (CTL-470) | N/A | Windows 7 | #632 No Windows Ink |
 | :x: | 0.12.1 | Asus EPE121 | N/A | Windows 7 | #632 No Windows Ink, No Eraser |
-| :x: | 0.12.1 | Wacom Intuos Pro | N/A | Windows 7 | #632, #591 No Windows Ink |
+| :x: | 0.12.1 | Wacom Intuos Pro | N/A | Windows 7, 10 | [#667](https://github.com/wonderunit/storyboarder/issues/667#issuecomment-330798630) #632, #591 No Windows Ink |
 
 On Windows, best results seem to be on Windows 10, so upgrade if possible.
 
