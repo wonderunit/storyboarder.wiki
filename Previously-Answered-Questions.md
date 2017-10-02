@@ -32,6 +32,11 @@ On Windows, best results seem to be on Windows 10, so upgrade if possible.
 
 Source: https://github.com/wonderunit/storyboarder/issues/591#issuecomment-328307822
 
+Re: lag in Windows 7 --
+> Disabling the basic windows tablet drivers and flicks helped the lag a little:
+http://www.volnapc.com/all-posts/how-to-get-rid-of-those-annoying-circles-from-your-wacom-cursor-in-windows-7
+via https://github.com/wonderunit/storyboarder/issues/682#issuecomment-330422753
+
 ### macOS
 
 Updating to the Latest Wacom drivers seems to solve most issues.
