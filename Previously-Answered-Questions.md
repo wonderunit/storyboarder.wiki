@@ -47,3 +47,11 @@ Thanks to [@Templarian](https://github.com/Templarian) for compiling the above i
 ## Why doesn’t the Shot Generator work?
 
 The Shot Generator uses WebGL, a technology that is not supported by all graphics cards. As of Beta 12, we will notify you if your computer cannot run Shot Generator and/or Perspective Grid.
+
+## Why are some of my images missing?
+
+In beta versions of Storyboarder from v0.12.1 and prior, a critical bug was present that caused images to go missing. When users quickly created new boards, or duplicated boards, Storyboarder wasn't keeping proper track of the boards created before moving on to the next one. This issue has been fixed in later versions of Storyboarder.
+
+If your project was created with one of these beta versions, Storyboarder will detect it when you re-open the project. You will be notified of the missing files, and Storyboarder will create placeholders for them on the filesystem.
+
+We realize some artists may have lost work because of this bug and we're really sorry about that.
