@@ -35,6 +35,15 @@ Invert
 
 # Stroke
 
+| Quality | Value |
+|-|-|
+| Spacing | [close-far away]    |
+| Smoothing       | [little-a lot]         |
+| Jitter          | [on line-random spray]         |
+| Falloff        | [none-opacity falloff]         |
+
+
+
 Spacing [close-far away]
 Smoothing [little-a lot]
 Jitter [on line-random spray]
