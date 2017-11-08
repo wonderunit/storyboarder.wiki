@@ -1,3 +1,12 @@
+What is a sketchpane?
+
+What's the most important part about the sketchpane? The name. What;s it mean?
+
+How did the old sketchpane work?
+
+
+
+
 New sketchpane is a GL context where all the layers are stacked in order.
 
 The content (layers) in a sketchpane is a fixed size. You can scale the content in and out and rotate it, effectively allowing the user to zoom in and out and rotate.
