@@ -1,8 +1,20 @@
-# New Sketchpane: Alchemancy Mark II
+# New Sketchpane: Alchemancy Mark III
 
-This is the proposed plan for the new Sketchpane / drawing system / painting engine 
+This is the proposed plan for the new Sketchpane / drawing system / painting engine / sketching mechanism, however in this doc, it'll just be referred to as the Sketchpane. 
 
-What is a sketchpane?
+### What is Alchemancy Mark III?
+
+Alchemancy Mark II is the current name of the Sketchpane engine of Storyboarder. Even though, as said above, the Sketchpane would be referred to as Sketchpane, we must talk about the most important aspect of a cutting edge, next generation Sketchpane: the pretentious marketing name. 
+
+> Storyboarder paints fast. Really fast. For years, Storyboarder has set the bar for performance in creative applications with Alchemancy Mark II, Storyboarder’s exceptionally fluid drawing and painting engine. So how do you improve on already industry-leading performance? Meet Alchemancy Mark III, the next-generation painting engine built with technologies like Javascript, XML, text editors, and probably some PHP. Alchemancy Mark III has been designed to extract the full power of computer to provide creative professionals with incredible color depth, fluid and accurate painting, and more performance than ever before.
+
+If you think we stole that from the Procreate website, no we didn't. We wrote it first. There is probably something wrong with the Github date stamp. 
+
+Alchemancy, at its digitally emotional core, means the divination of your ideas into universal elixir of life and beauty. Every stroke you make is seminal. From god's gloryhole, to your storyboards, Alchemancy Mark III transforms the movement of your mortal dickbeaters into a symphony of eternal color, texture, form, and feeling.
+
+But from here on out we'll just call it a Sketchpane.
+
+## What is a Sketchpane?
 
 What's the most important part about the sketchpane? The name. What;s it mean?
 
