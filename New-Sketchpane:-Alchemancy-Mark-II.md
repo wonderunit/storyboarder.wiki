@@ -1,3 +1,7 @@
+# New Sketchpane: Alchemancy Mark II
+
+This is the proposed plan for the new Sketchpane / drawing system / painting engine 
+
 What is a sketchpane?
 
 What's the most important part about the sketchpane? The name. What;s it mean?
@@ -41,7 +45,11 @@ Invert
 | Smoothing       | [little-a lot]         |
 | Jitter          | [on line-random spray]         |
 | Falloff        | [none-opacity falloff]         |
-
+| **Stroke Taper** | |
+| Start        | [0]         |
+| End        | [100%]         |
+| Opacity        | [0-100]         |
+| Size        | [0]         |
 
 
 Spacing [close-far away]
