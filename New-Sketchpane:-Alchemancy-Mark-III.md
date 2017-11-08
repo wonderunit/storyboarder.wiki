@@ -52,6 +52,23 @@ So every frame, as the stroke is being updated, the drawing is being updated. Th
 
 Yes - too many nodes is not cool. Those newly added nodes could still be moving around. But the older nodes, at the beginning of the line segment, they are likely static, and will not change. THEREFORE, you can draw those nodes to the temporary texture. THEREFORE, you can have a super duper long line and it's always drawing the last bits to the texture so there aren't that many dynamic brush nodes composited in real time. Pretty sweet, eh?
 
+### Whats in a brush node?
+
+As you are drawing a stoke, segments are being created of nodes. A node contains information like:
+
+* Position
+* Pressure
+* Tilt / Rotation
+* External Size Parameter
+* External Opacity Parameter
+* Brush
+
+### So what are brushes?
+
+A brush is a description of how the brush node should be rendered. It's a collection of attributes. Imagine a very simple brush. It might need only two attributes: size and color. If you specify a brush that is 20px in diameter and yellow, you can draw a fat yellow line. If you specify 3px and blue, you will have a distinctly different skinny blue line.
+
+Brushes can have many more very specific attributes, like how is the opacity of the brush affected by the tilt and pressure of the pen? There are more brush attributes listed below.
+
 ## How did the old Sketchpane work?
 
 Oh, you mean Alchemancy Mark II? It kinda worked as described above. The only problem is how it was built. The layers were rendered at HTML Canvas Objects on top of each other and composited by the DOM. This is OK for small canvases on websites, but for huge canvases that are also being scaled by the DOM, this is really super slow. Also, we used HTML Canvases to render the brush strokes. This wasn't that slow, but we couldn't render brushes like we will propose below.
@@ -73,37 +90,60 @@ Multiple (1000+) textures as fragment shaders rendered to a renderTexture mainta
 
 I think the answers to all these questions are yes!
 
-----
+## OpenGL Implementation
 
+The Sketchpane is a GL context where all the layers are stacked in order.
 
+Layers are renderTextures on a polygon rendered in a specific order.
 
+Brush nodes are polygons with a universal fragment shader in which parameters are set by the definition of the brush.
 
+## Brush Node Properties
 
-New sketchpane is a GL context where all the layers are stacked in order.
+Brushes have 3 different properties: Node properties, External Brush Properties, and Brush Properties.
 
-The content (layers) in a sketchpane is a fixed size. You can scale the content in and out and rotate it, effectively allowing the user to zoom in and out and rotate.
+### Node Properties
 
-When the user is drawing a stroke, the user places the pointerdown, moves the pointer, picks the pointer up, and the stroke is complete.
+Node properties come from the stroke information (Imagine the stylus):
 
-The input of the stroke action and the drawing of the stroke should be thought of as related but seperate things.
+Properties | Notes
+:--- | :---
+Position X, Y | Where the node is placed in X, Y
+Pressure | Pressure of the stylus if applicable (Used by the brush definition)
+Tilt / Rotation | Tilt / Rotation of the stylus if applicable (Used by the brush definition)
+Time | Time that the node was created. Used to calculate speed.
+Speed | Calculated in by the input processor can be used by the brush definition
 
-For example, on the Microsoft Surface, the input for the pen surface is very noise, because its pen input method is pretty shitty. Therefore, the input of the stroke should be smoothed before sending to the sketchpane for rendering. 
+### External Brush Properties
 
-What is a stoke?
+External Brush Properties come from the external UI. Imagine an interface where you have distinct brushes you can use, but for each of the brushes, you can pick a color.
 
-collection of brush plot points
+Properties | Notes
+:--- | :---
+Color | Hex value definition for the base color for the brush
+Size | Diameter in pixels. However, this is passed into the brush definition only as an attribute. (The size can change i.e. pressure.)
+Opacity | Float from 0-1. However, this is passed into the brush definition only as an attribute. (The size can change i.e. pressure.)
 
-When drawing strokes, a stroke is composed of many brush nodes (polygon sprites) along a 
+## Brush Properties
 
+The following properties define a brush preset. This is where the magic happens.
 
-Brush Properties
+At its simplest, a brush has a grayscale image that is used as an alpha for the brush, and a grayscale image that is used as an alpha for the grain texture.
 
-Brush Image
-Rotate
-Invert
-Grain Image
-Rotate
-Invert
+So when a brush node is drawn, a node class loads the brush properties and figures out where the polygon should be placed, the size, the rotation, and shader is started for the polygon, and all the attributes are passed into the shader as properties.
+
+It takes the color property uses it as the base of the image. It uses the brush image as an alpha channel of the brush. The alpha is also multiplies by the grain image. Based on the location of the brush node, the grain image is offset, so that as the nodes are being drawn, it appears that the grain texture is that of the canvas, and not of the brush. (It's an illusion.) I wrote a simple shader: [https://www.shadertoy.com/view/4tjyRK]
+
+### Images
+
+| Property | Value | Default | Notes
+:--- | :--- | :--- | :---
+Brush Image | Texture2D (Grayscale, Square) | | Used as the alpha channel of the brush
+Brush Image Rotation | 0,90,180,270 | 0 | Can rotate the image for the shader
+Brush Image Invert | Boolean | False | Invert the values
+Grain Image | Texture2D (Grayscale, Square, Repeating) | | Used as the alpha channel of the paper grain
+Grain Image Rotation | 0,90,180,270 | 0 | Can rotate the image for the shader
+Grain Image Invert | Boolean | False | Invert the values
 
 # Stroke
 
@@ -186,4 +226,4 @@ Min
 
 Opacity Limit
 Max
-Min# ## ## ### 
+Min
