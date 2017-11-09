@@ -22,7 +22,7 @@ In simple terms: it's a component that holds a canvas that you can draw onto. Th
 
 * To avoid ambiguity, the canvas is a general term and shouldn't be confused with Javascript's Canvas Object. 
 
-The canvas is the document that contains the imagery. The canvas can also contain layers. The layers are stacked on top of each other in a specific order and composited according to their blend mode. [https://threejs.org/examples/webgl_materials_blending.html]
+The canvas is the document that contains the imagery. The canvas can also contain layers. The layers are stacked on top of each other in a specific order and composited according to their blend mode. https://threejs.org/examples/webgl_materials_blending.html
 
 ### What is a layer?
 
@@ -132,7 +132,7 @@ At its simplest, a brush has a grayscale image that is used as an alpha for the 
 
 So when a brush node is drawn, a node class loads the brush properties and figures out where the polygon should be placed, the size, the rotation, and shader is started for the polygon, and all the attributes are passed into the shader as properties.
 
-It takes the color property uses it as the base of the image. It uses the brush image as an alpha channel of the brush. The alpha is also multiplies by the grain image. Based on the location of the brush node, the grain image is offset, so that as the nodes are being drawn, it appears that the grain texture is that of the canvas, and not of the brush. (It's an illusion.) I wrote a simple shader: [https://www.shadertoy.com/view/4tjyRK]
+It takes the color property uses it as the base of the image. It uses the brush image as an alpha channel of the brush. The alpha is also multiplies by the grain image. Based on the location of the brush node, the grain image is offset, so that as the nodes are being drawn, it appears that the grain texture is that of the canvas, and not of the brush. (It's an illusion.) I wrote a simple shader: https://www.shadertoy.com/view/4tjyRK
 
 ### Images
 
@@ -170,11 +170,11 @@ Azimuth | Boolean | False | Change the size and rotation based on the angle of t
 
 | Property | Value | Default | Notes
 :--- | :--- | :--- | :---
-Movement [static stamp-rolling]
-Scale
-Zoom
-Rotation
-Filtered (Antialiased) BOOLEAN
+Movement | [0-100%] | 100% |  % the grain is offset as the brush moves. 0 static. 100 rolling. 100 is like paper.
+Scale | [0-100%] | 30% |  Scale of the grain texture. 0 super tiny, 100 super zoomed.
+Zoom | [0-100%] | 0% |  % Scale of the grain texture by the brush size.
+Rotation | [-100-100%] | 0% |  % Rotation grain rotation is multiplied by rotation
+Filtered | Boolean | True | Is the texture antialiased or nearest neighbor?
 
 ### Dynamics 
 
