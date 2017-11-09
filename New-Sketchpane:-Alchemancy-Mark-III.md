@@ -10,7 +10,7 @@ Alchemancy Mark II is the current name of the Sketchpane engine of Storyboarder.
 
 If you think we stole that from the Procreate website, no we didn't. We wrote it first. There is probably something wrong with the Github date stamp. 
 
-Alchemancy, at its digitally emotional core, means the divination of your ideas into universal elixir of life and beauty. Every stroke you make is seminal. From god's gloryhole, to your storyboards, Alchemancy Mark III transforms the movement of your mortal dickbeaters into a symphony of eternal color, texture, form, and feeling.
+Alchemancy, at its digitally emotional core, means the divination of your ideas into universal elixir of life and beauty. Every stroke you make is seminal. From god's gloryhole, to your storyboards, Alchemancy Mark III transforms the movement of your mortal dirty dickbeaters into a symphony of eternal color, texture, form, and feeling.
 
 But from here on out we'll just call it a Sketchpane.
 
