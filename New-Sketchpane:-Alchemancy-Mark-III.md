@@ -138,57 +138,48 @@ It takes the color property uses it as the base of the image. It uses the brush 
 
 | Property | Value | Default | Notes
 :--- | :--- | :--- | :---
-Brush Image | Texture2D (Grayscale, Square) | | Used as the alpha channel of the brush
+Brush Image | Texture2D (Grayscale, Square) | Circle | Used as the alpha channel of the brush
 Brush Image Rotation | 0,90,180,270 | 0 | Can rotate the image for the shader
 Brush Image Invert | Boolean | False | Invert the values
-Grain Image | Texture2D (Grayscale, Square, Repeating) | | Used as the alpha channel of the paper grain
+Grain Image | Texture2D (Grayscale, Square, Repeating) | Solid | Used as the alpha channel of the paper grain
 Grain Image Rotation | 0,90,180,270 | 0 | Can rotate the image for the shader
 Grain Image Invert | Boolean | False | Invert the values
 
-# Stroke
+### Stroke
 
-| Quality | Value |
-|-|-|
-| Spacing | [close-far away]    |
-| Smoothing       | [little-a lot]         |
-| Jitter          | [on line-random spray]         |
-| Falloff        | [none-opacity falloff]         |
-| **Stroke Taper** | |
-| Start        | [0]         |
-| End        | [100%]         |
-| Opacity        | [0-100]         |
-| Size        | [0]         |
+| Property | Value | Default | Notes
+:--- | :--- | :--- | :---
+Spacing | [0-100%] | 5% | 0 is very close together, 100 is spaced out
+Smoothing | [0-100%] | 0% | 0 is no smoothing, 100 is delayed smoothing
+Jitter | [0-100%] | 0% | 0 is right on line, 100% is randomly scattered
+Falloff | [0-100%] | 0% | 0 is totally solid, 100% fades out the line quickly
+Stroke Taper Start | [0-100%] | 0% | % of the line where the start taper is affected
+Stroke Taper End | [0-100%] | 100% | % of the line where the end taper is affected
+Stroke Taper Opacity | [0-100%] | 0% | % the opacity is decreased for the taper
+Stroke Taper Size | [0-100%] | 100% | % the size is for the taper
 
+### Shape
 
-Spacing [close-far away]
-Smoothing [little-a lot]
-Jitter [on line-random spray]
-Falloff [none-opacity falloff]
+| Property | Value | Default | Notes
+:--- | :--- | :--- | :---
+Scatter | [0-100%] | 0% | Scatter of the grain
+Rotation | [-100-100%] | 0% | Rotation of the alpha shape
+Azimuth | Boolean | False | Change the size and rotation based on the angle of the stylus
 
-[Stroke Taper]
-Start [0]
-End [100%]
-Opacity [0-100]
-Size
+### Grain
 
-# Shape
-
-scatter
-rotation
-
-randomize
-Azimuth
-
-# Grain
-
+| Property | Value | Default | Notes
+:--- | :--- | :--- | :---
 Movement [static stamp-rolling]
 Scale
 Zoom
 Rotation
 Filtered (Antialiased) BOOLEAN
 
-# Dynamics 
+### Dynamics 
 
+| Property | Value | Default | Notes
+:--- | :--- | :--- | :---
 rendering: Normal | Glazed | Wet Mix
 
 Opacity:
@@ -199,7 +190,10 @@ Size:
 Speed  [-100% - 100%]
 Jitter [none - 100%]
 
-# Stylus Settings
+### Stylus Settings
+
+| Property | Value | Default | Notes
+:--- | :--- | :--- | :---
 
 Pressure:
 
@@ -215,15 +209,13 @@ Opacity [0-100%]
 Gradiation (how it changes as tilt happens) [0-100]
 Bleed
 
-# General
+### General
+
+| Property | Value | Default | Notes
+:--- | :--- | :--- | :---
 Name:
-
 Blend Mode: [ALL THE BLEND MODES]
-
-Size Limits
-Max
-Min
-
-Opacity Limit
-Max
-Min
+Size Limit Max
+Size Limit Min
+Opacity Limit Max
+Opacity Limit Min
