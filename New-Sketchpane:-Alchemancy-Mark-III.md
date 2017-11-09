@@ -56,12 +56,14 @@ Yes - too many nodes is not cool. Those newly added nodes could still be moving 
 
 As you are drawing a stoke, segments are being created of nodes. A node contains information like:
 
-* Position
-* Pressure
-* Tilt / Rotation
-* External Size Parameter
-* External Opacity Parameter
-* Brush
+Property |
+:--- |
+Position
+Pressure
+Tilt / Rotation
+External Size Parameter
+External Opacity Parameter
+Brush
 
 ### So what are brushes?
 
@@ -180,42 +182,41 @@ Filtered | Boolean | True | Is the texture antialiased or nearest neighbor?
 
 | Property | Value | Default | Notes
 :--- | :--- | :--- | :---
-rendering: Normal | Glazed | Wet Mix
-
-Opacity:
-speed [-100% - 100%]
-Jitter [none - 100%]
-
-Size:
-Speed  [-100% - 100%]
-Jitter [none - 100%]
+Rendering | Normal, Glazed, Wet Mix | Normal | TBD
+Opacity from speed | [-100% - 100%] | 0% | How much opacity is affected based on speed
+Opacity Jitter | [0 - 100%] | 0% | Randomness of opacity
+Size from Speed | [-100% - 100%] | 0% | How much size is affected based on speed
+Size Jitter | [0 - 100%] | 0% | Randomness of size
 
 ### Stylus Settings
 
 | Property | Value | Default | Notes
 :--- | :--- | :--- | :---
-
-Pressure:
-
-Opacity [-100% - 100%]
-Bleed [0-100]
-Size [-100% - 100%]
-Softness [0-100]
-
-Tilt:
-
-Angle [0-90]
-Opacity [0-100%]
-Gradiation (how it changes as tilt happens) [0-100]
-Bleed
+Pressure Opacity | [-100% - 100%] | 0% | % Pressure affects opacity
+Pressure Size | [-100% - 100%] | 0% | % Pressure affects size
+Tilt Angle | [0-90] | 0 | Degrees angle altered by the tilt
+Tilt Opacity | [0-100%] | 0% | % opacity altered by the tilt
+Tilt Gradiation | [0-100%] | 0% | How it changes as tilt happens, curve compression
+Tilt Size | [0-100%] | 0% | % size altered by the tilt
 
 ### General
 
 | Property | Value | Default | Notes
 :--- | :--- | :--- | :---
-Name:
-Blend Mode: [ALL THE BLEND MODES]
-Size Limit Max
-Size Limit Min
-Opacity Limit Max
-Opacity Limit Min
+Name | String | '' | Name of the brush preset
+Blend Mode | [blend mode] | Copy | https://threejs.org/examples/webgl_materials_blending.html
+Size Limit Max | [0-100%] | 100% | Max brush size settable in UI
+Size Limit Min | [0-100%] | 0% | Min brush size settable in UI
+Opacity Limit Max | [0-100%] | 100% | Max brush opacity settable in UI
+Opacity Limit Min | [0-100%] | 0% | Min brush opacity settable in UI
+Default Layer | Int | 0 | Does brush draw to own layer?
+
+## Erasing
+
+## Guides
+
+## Operations
+
+## Lasso Selections
+
+## Straight lines
