@@ -20,7 +20,7 @@ In simple terms: it's a component that holds a canvas that you can draw onto. Th
 
 ### What is the canvas?
 
-* To avoid ambiguity, the canvas is a general term and shouldn't be confused with Javascript's Canvas Object. 
+> To avoid ambiguity, the canvas is a general term and shouldn't be confused with Javascript's Canvas Object. 
 
 The canvas is the document that contains the imagery. The canvas can also contain layers. The layers are stacked on top of each other in a specific order and composited according to their blend mode. https://threejs.org/examples/webgl_materials_blending.html
 
