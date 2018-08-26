@@ -1,0 +1,81 @@
+# The objective of the new "shot generator" is to quickly, easily, lay out and compose shots to insert them into storyboards. 
+
+Opening the shot generator will open the preexisting shot generators scene. If it doesnt exist, a standard scene will be created consisting of 1 person and 1 camera.
+
+# The actual view of the shot generator contains:
+
+  Buttons that allow you add objects, change modes, save into shot, insert new into storyboarder
+
+  Active view of the active camera
+    shows the camera view
+    correct aspect ratio
+    overlays of helpers, 
+    overlay of existing storyboarder drawing
+    ability to select objects
+      ability to move, rotate objects
+    ability to pan and move camera
+
+  Top down view of the scene
+    shows the whole scene 
+    ability to select objects
+      ability to move, rotate objects
+
+  list of elements in the scene
+    shows all elements:
+      world
+        world type: open, room (room size)
+        lighting
+      cameras
+        name
+        position
+        rotation
+        fov
+      characters
+        name
+        position
+        scale
+        model
+        pose - (list of poses / thumbnails of poses)
+        simple pose adjust: head, shoulders
+        pose override - poser:
+          window that pops up
+          selection box that allows you to pick an existing pose
+          skeleton representing every bone for selection
+          rotation control - click to drag to rotate, click to reset
+          ability to save pose
+          while posing, you can see it live in the shot view
+      objects
+        name
+        position
+        rotation
+        model
+          select some existing models
+          select a user model on the hard drive
+    ability to add an element
+
+  list of preset scenes
+    a list of scene presets and thumbnails
+    clicking on a list item will ask to load of the scene 
+    ability to save current scene as a preset
+
+  Chat interface 
+
+# Scenarios to use the editor:
+
+  BLANK
+    gives me a standard setup
+    i first select a preset i want
+    add some characters
+    move the camera around
+    frame it
+    click insert into storyboarder
+
+  from a generated scene
+    move stuff around how i want
+    click insert into storyboarder
+
+  editing an existing scene
+
+  from a drawn storyboard
+
+
