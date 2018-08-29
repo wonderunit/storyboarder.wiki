@@ -29,6 +29,8 @@ new logo
 
 image toggle for timeline
 
+eye dropper tool
+
 ## 2.0
 
 layer controls
