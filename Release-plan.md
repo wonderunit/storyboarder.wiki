@@ -45,7 +45,7 @@ new icon
 
 ## 2.1
 
-shot generator
+shot generator (https://github.com/wonderunit/storyboarder/wiki/Shot-Generator-Editor-v2)
 
 ## 2.2 
 
