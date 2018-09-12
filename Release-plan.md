@@ -10,9 +10,9 @@
 
 - [ ] pdf export speed up
 
-- [ ] paid upgrade hidden integration
+- [x] paid upgrade hidden integration
 
-- [ ] paid watermark toggle
+- [x] paid watermark toggle
 
 ## 1.9
 
@@ -24,6 +24,8 @@ exporter options:
 * toggle duration
 * include notes
 * japanese layout format
+
+see also https://github.com/wonderunit/storyboarder/pull/1001#issuecomment-420692685
 
 new logo
 
