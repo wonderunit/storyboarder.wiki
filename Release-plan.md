@@ -16,24 +16,24 @@
 
 ## 1.9
 
-marquee
+marquee v1
 
-exporter options:
 
-* captions
-* toggle duration
-* include notes
-* japanese layout format
+## 1.10
 
-see also https://github.com/wonderunit/storyboarder/pull/1001#issuecomment-420692685
+marquee v2
 
-new logo
+new logo / icon
 
 image toggle for timeline
+
+nicer paid stuff
 
 eye dropper tool
 
 ## 2.0
+
+playback timing
 
 layer controls
 
@@ -47,8 +47,17 @@ new icon
 
 ## 2.1
 
-shot generator (https://github.com/wonderunit/storyboarder/wiki/Shot-Generator-Editor-v2)
+exporter options:
+
+* captions
+* toggle duration
+* include notes
+* japanese layout format
+
+see also https://github.com/wonderunit/storyboarder/pull/1001#issuecomment-420692685
 
 ## 2.2 
+
+shot generator (https://github.com/wonderunit/storyboarder/wiki/Shot-Generator-Editor-v2)
 
 export preproduction pipeline
