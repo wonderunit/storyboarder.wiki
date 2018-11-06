@@ -16,7 +16,7 @@
 
 ## 1.9
 
-marquee v1
+- [x] marquee v1
 
 
 ## 1.10
