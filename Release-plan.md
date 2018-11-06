@@ -49,17 +49,15 @@ image toggle for timeline
 
 ## 2.0
 
-playback timing
-
 layer controls
 
-onion skin not beyond shot
+playback timing
 
 tap timing
 
 custom aspect ratio
 
-new icon
+onion skin not beyond shot
 
 ## 2.1
 
