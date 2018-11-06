@@ -23,13 +23,29 @@
 
 marquee v2
 
+- [ ] copy / paste
+
+- [ ] duplicate
+
+- [ ] scale / rotate 
+
 new logo / icon
 
-image toggle for timeline
+- [ ] new logo in the app
 
 nicer paid stuff
 
+- [ ] design
+
+- [ ] ads
+
 eye dropper tool
+
+- [ ] update on scrub
+
+- [ ] sample 3x3 
+
+image toggle for timeline
 
 ## 2.0
 
