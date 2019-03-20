@@ -24,7 +24,7 @@ If you are open to it, beauty is everywhere, even in the banal – especially in
 
 When you create something you are proud of, there is a feeling no one else in the world can ever understand. You had an idea, a thought, solved a huge problem, or made some beautiful artifact, and no one else will ever appreciate the joy from. You're grinning ear to ear and everyone else thinks you're weird. They will never know. And that's ok. 
 
-This world wasn't built for you, but it doesn't mean you can't change it. [[ Is this the right message? ]]
+This world wasn't built for you, but it doesn't mean you can't create your own.
 
 ***
 
