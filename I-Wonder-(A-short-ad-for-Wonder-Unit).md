@@ -84,7 +84,7 @@ Title screen: Wonder Unit.
 
 ### Objective
 
-This kid is me.
+Viewer thinks, "Hey, this kid is me."
 
 I want any kid to see themself in this video. Every kid has felt like this regardless of their creativity or social status. 
 
