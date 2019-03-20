@@ -28,6 +28,20 @@ This world wasn't built for you, but it doesn't mean you can't create your own.
 
 ***
 
+## Monologue format / style
+
+Core ideas from above, but written as first person rhetoric:
+
+"This world wasn't built for you. Not everyone loves what you love in this world. In fact, most people don't. It doesn't mean it's not important."
+
+BECOMES
+
+"I wonder if this world wasn't built for me. I wonder why everyone doesn't love what I love. Is that important?"
+
+Read like spoken word.
+
+***
+
 ## Video pacing
 
 The video starts with this kid pensive in the banal world.
@@ -68,7 +82,19 @@ Title screen: Wonder Unit.
 
 ***
 
-Reference: https://www.youtube.com/watch?v=zOtEeTGCd_E (Nike Sports shit)
+### Objective
+
+This kid is me.
+
+I want any kid to see themself in this video. Every kid has felt like this regardless of their creativity or social status. 
+
+I also want any person to see themself in this video. Even though these are thoughts kids have as kids, they are very much true for adults, no matter how much they suppress the ideas.
+
+***
+
+## Reference
+
+https://www.youtube.com/watch?v=zOtEeTGCd_E (Nike Sports shit)
 
 Nike shit is so formulaic that it's an actual cliche. But I love this shit. Listening to them always makes me feel optimistic, even though many of their messages are fucking dumb: "Dont settle for homecoming queen or linebacker, do both." FUCK YOOOOU. Inspirational music, somewhat inspirational monologue, Beautiful visuals, NIKE LOGO.
 
