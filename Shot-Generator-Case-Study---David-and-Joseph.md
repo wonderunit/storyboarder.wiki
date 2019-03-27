@@ -1,6 +1,6 @@
 5:30 AM, David Irvine and Joseph Capalbi are putting the finishing touches on directing a scene for their upcoming sci-fi film "Symbiotic". They'd been working all night, staging action, telling actors what to do, and placing cameras – yet they aren't even in the same state. 
 
-[ INSERT VIDEO ]
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/a-IbUAFIfew/0.jpg)](https://www.youtube.com/watch?v=a-IbUAFIfew)
 
 David and Joseph have been friends for 20 years. They share an intense love for film and have written a few feature scripts together, focusing on the future of sci-fi. They got tired of just writing scripts, they wanted to start making their stories into reality, and decided to move into production on Symbiotic themselves. They wanted to produce it themselves not only to make a great piece of art, but also to learn specifically what it means to be a producer.
 
