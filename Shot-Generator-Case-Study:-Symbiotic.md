@@ -4,7 +4,7 @@
 
 David and Joseph have been friends for 20 years. They share an intense love for film and have written a few feature scripts together, focusing on the future of sci-fi. They got tired of just writing scripts, they wanted to start making their stories into reality, and decided to move into production on Symbiotic themselves. They wanted to produce it themselves not only to make a great piece of art, but also to learn specifically what it means to be a producer.
 
-[ PHOTO OF DAVID AND JOSEPH ]
+![Symbiotic Film](https://user-images.githubusercontent.com/441117/55110895-7a211c80-50af-11e9-8995-8969995b7b2a.jpg)
 
 Just a day prior, David saw a video demonstration of a new feature of a software tool called Storyboarder. It's a simple tool that allows you to create shots by adding characters in a scene, posing them, setting up cameras and inserting shots into a storyboard sequence. They thought it would be a good way to make scenes for their upcoming film.
 
