@@ -12,6 +12,6 @@ David lives in Miami. Joseph lives in Brooklyn. They talked over Discord, with D
 
 "For low budget indie films, it's impossibly hard to get storyboards done. They're incredibly expensive. Storyboarder lets us make our own boards. This put us forward about 3 months."
 
-Joseph has a background in film, having worked at Miramax and Focus. He says that one of the biggest roadblocks is for creatives is not being able to pre-produce a production effectively for a shoot. "A tool like this will let people to their own pre-production. They can budget properly. They know exactly the shots they need, the talent they need, and the crew they need. They will save tons of money by using this."
+Joseph has a background in film, having worked at Miramax and Focus. He says that one of the biggest roadblocks for creatives is not being able to pre-produce a production effectively for a shoot. "A tool like this will let people to do their own pre-production. They can budget properly. They know exactly the shots they need, the talent they need, and the crew they need. They will save tons of money by using this."
 
-Joseph Capalbi, David Irvine, and [INSERT NAME HERE] have formed a production company and are raising money through indigogo to finance "Symbiotic". To learn more about it, click here.
+Joseph Capalbi, David Irvine, and Huong Phan have formed a production company and are raising money through indigogo to finance "Symbiotic". To learn more about it, click here.
