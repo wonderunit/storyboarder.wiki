@@ -43,3 +43,71 @@ These are objects within Shot Generator. They are used to illustrate objects wit
             Bathroom
 
 
+## List of Objects
+
+* Office Chair
+* School Desk / Chair
+* Stool
+
+***
+
+* Coffee Table
+* Bedside Table
+* Square Table
+* Rectangular Table
+* Round Table
+* Desk
+* Tall/Standing Table
+
+***
+
+* Couch
+* Sofa Chair
+
+***
+
+* Door
+
+***
+
+* Window
+
+***
+
+* Flat TV
+* Wall Clock
+
+***
+
+* Coffee Cup
+* Cup
+* Plate
+
+***
+
+* Sedan Car
+* Police Car
+* Taxi
+* SUV
+* NYC City Bus
+* Semi Truck
+* Dump Truck
+* Bulldozer
+
+***
+
+* Construction Crane
+* CAT Digging Machine
+* Cargo Container
+* Large Waste Container
+* Large Pipes
+* Rebar Structure
+
+***
+
+* Stairs
+
+***
+
+* Passenger Jet
+* Helicopter
