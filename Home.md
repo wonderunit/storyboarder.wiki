@@ -6,3 +6,8 @@ Welcome to the storyboarder wiki!
 
 ### For Developers
 - [How to Make a Release](https://github.com/wonderunit/storyboarder/wiki/How-to-make-a-Release)
+
+### Roadmap
+
+- [Upcoming Features:Shot Generator](https://github.com/wonderunit/storyboarder/wiki/Next-Features-for-Shot-Generator)
+- [Upcoming Features: Shot Generator VR](https://github.com/wonderunit/storyboarder/wiki/Shot-Generator-VR-Thoughts)
