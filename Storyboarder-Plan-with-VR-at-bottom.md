@@ -1,9 +1,9 @@
 ## STORYBOARDER:
 
-* BUG: better photoshop integration - reference layer shows up white (easy to reproduce)
-* put shot generator as lowest layer on its own layer
-* show shot generator on the side
-* escape should deselect the boards
+- [ ] BUG: better photoshop integration - reference layer shows up white (easy to reproduce)
+- [ ] put shot generator as lowest layer on its own layer
+- [ ] show shot generator on the side
+- [x] escape should deselect the boards
 
 ***
 
