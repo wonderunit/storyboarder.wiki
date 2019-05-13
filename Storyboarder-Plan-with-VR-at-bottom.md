@@ -4,6 +4,7 @@
 - [ ] put shot generator as lowest layer on its own layer
 - [ ] show shot generator on the side
 - [x] escape should deselect the boards
+- [ ] fix bug with 3d guide
 
 ***
 
