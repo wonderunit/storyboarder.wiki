@@ -9,5 +9,6 @@ Welcome to the storyboarder wiki!
 
 ### Roadmap
 
+- [Storyboarder Plan + VR](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-Plan-with-VR-at-bottom)
 - [Upcoming Features: Shot Generator](https://github.com/wonderunit/storyboarder/wiki/Next-Features-for-Shot-Generator)
 - [Upcoming Features: Shot Generator VR](https://github.com/wonderunit/storyboarder/wiki/Shot-Generator-VR-Thoughts)
