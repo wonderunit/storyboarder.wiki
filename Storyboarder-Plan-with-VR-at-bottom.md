@@ -15,7 +15,7 @@
 
 * exporting captions on video
 * ability to import photos
-* overdraw
+* overdraw (extend drawing area outside visible canvas area)
 * thumbnail mode
 * playhead based timing
 
