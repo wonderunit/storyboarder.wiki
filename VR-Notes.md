@@ -12,6 +12,12 @@ Better Interaction Feedback
 
 Controllers should always work :D
 
+Load externally specified models: currently custom objects don't load
+
+Brainstorm and implement a good way to show and select pose presents.
+
+Similarly, Brainstorm and implement a good way to show and select objects.
+
 Parameters don't always work. Especially on characters. On characters, the name doesnt show up.
 
 Bigger enter vr button. Maybe it should be center as well?
