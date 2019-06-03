@@ -44,3 +44,11 @@ Design / Play sound events:
 
 Controller rays bug
 * The rays terminate the length at the floor when teleporting. Should they be fixed length? 
+
+Implement newer camera object:
+* camera model displayed with camera inside of it
+* display above camera note a box, just a plane, display visible on both sides.
+
+Live camera in controller:
+* Camera should be from the start of the raycast in the raycast direction
+* ability to drop camera 
