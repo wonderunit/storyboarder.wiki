@@ -27,7 +27,7 @@ Controller Interface:
 * when dragging, should smoothly rotate and move forward and away by using the analog stick
 * A B buttons should undo redo?
 
-Design / Play sounds:
+Design / Play sound events:
 * When entering event
 * while dragging event
 * add / duplicate event
