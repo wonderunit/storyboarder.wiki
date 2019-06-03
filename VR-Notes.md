@@ -27,6 +27,8 @@ Performance:
 
 BUG: Camera doesn't set rotation properties correctly in the model. To test, rotate a camera vertical.
 
+BUG: Virtual cameras show raycast lines. They shouldnt
+
 BUG: When updating react model, it blocks the thread while posting it back to storyboarder. (i think)
 
 Controller Interface:
@@ -52,3 +54,4 @@ Implement newer camera object:
 Live camera in controller:
 * Camera should be from the start of the raycast in the raycast direction
 * ability to drop camera 
+
