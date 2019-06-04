@@ -1,24 +1,22 @@
 ### High Level Objective [VERY CLOSE]:
   
-* add objects and characters
-  * **when adding, element should be added in front of the hmd, 1 meter away.**
+* **Add objects and characters**
+  * **when adding, element should be added in front of the hmd, rotated towards hmd, 1 meter away.**
   * **also after adding, stay in the add menu, in case I want to add more stuff.**
-* pose characters
+* **Pose characters**
+  * **Highlight bones immediately on raycast in pose mode**
   * **use grip to rotate bones in a character**
-
-Better Pose Interaction Feedback
-* **Highlight bones immediately on raycast in pose mode**
 
 **Controllers should always work :D [Eric almost done with this]**
 
-Ability to deselect currently selected object by selecting nothing?
+**BUG: Camera doesn't set rotation properties correctly in the model. To test, rotate a camera vertical.**
 
-BUG: Camera doesn't set rotation properties correctly in the model. To test, rotate a camera vertical.
+**Ability to deselect currently selected object by selecting nothing?**
 
-BUG: Virtual cameras show raycast lines. They shouldnt
+**BUG: Virtual cameras show raycast lines. They shouldnt.**
 
-Performance: 
-* Use LOD Character models
+**Performance:**
+* **Use LOD Character models**
 
 Controller Interface:
 * when dragging, should smoothly rotate and move forward and away by using the analog stick
