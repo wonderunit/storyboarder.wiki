@@ -1,25 +1,25 @@
 ### High Level Objective [VERY CLOSE]:
   
 * **Add objects and characters**
-  * **when adding, element should be added in front of the hmd, rotated towards hmd, 1 meter away.**
-  * **also after adding, stay in the add menu, in case I want to add more stuff.**
+  * ~~**when adding, element should be added in front of the hmd, rotated towards hmd, 1 meter away.**~~
+  * ~~**also after adding, stay in the add menu, in case I want to add more stuff.**~~
 * **Pose characters**
-  * **Highlight bones immediately on raycast in pose mode**
-  * **use grip to rotate bones in a character**
+  * ~~**Highlight bones immediately on raycast in pose mode**~~
+  * ~~**use grip to rotate bones in a character**~~
 
 **Controllers should always work :D [Eric almost done with this]**
 
-**BUG: Camera doesn't set rotation properties correctly in the model. To test, rotate a camera vertical.**
+~~**BUG: Camera doesn't set rotation properties correctly in the model. To test, rotate a camera vertical.**~~
 
-**Ability to deselect currently selected object by selecting nothing?**
+~~**Ability to deselect currently selected object by selecting nothing?**~~
 
-**BUG: Virtual cameras show raycast lines. They shouldnt.**
+~~**BUG: Virtual cameras show raycast lines. They shouldnt.**~~
 
 **Performance:**
-* **Use LOD Character models**
+* ~~**Use LOD Character models**~~
 
 Controller Interface:
-* when dragging, should smoothly rotate and move forward and away by using the analog stick
+* ~~when dragging, should smoothly rotate and move forward and away by using the analog stick~~
 * A B buttons should undo redo?
 
 Load externally specified models: currently custom objects don't load
@@ -40,7 +40,7 @@ BUG: When updating react model, it blocks the thread while posting it back to st
 * When clicking both grips, the room should get small
 
 Controller rays bug
-* The rays terminate the length at the floor when teleporting. Should they be fixed length? 
+* ~~The rays terminate the length at the floor when teleporting. Should they be fixed length?~~
 
 Implement newer camera object:
 * camera model displayed with camera inside of it
