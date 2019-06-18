@@ -65,6 +65,7 @@
 - [ ] save
 - [ ] insert new board
 - [ ] next / prev board
+- [ ] new posing bone rotation system
 - [ ] implement IK in VR
 - [ ] IK posing mirror mode
 
