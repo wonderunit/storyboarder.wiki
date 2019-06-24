@@ -73,6 +73,7 @@
 - [ ] new posing bone rotation system
 - [ ] implement IK in VR
 - [ ] IK posing mirror mode
+- [ ] environment model to display in VR
 
 **FOR THE FUTURE:**
 
