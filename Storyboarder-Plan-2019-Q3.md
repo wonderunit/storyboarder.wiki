@@ -2,10 +2,11 @@
 
 - [ ] **playhead based timing**
 - [ ] **link to youtube tutorial**
-- [ ] ability to import photos 
+- [ ] ability to import photos (https://stackoverflow.com/questions/2802341/javascript-natural-sort-of-alphanumerical-strings)
 - [ ] exporting captions on video
 - [ ] thumbnail mode
 - [ ] overdraw (extend drawing area outside visible canvas area)
+- [ ] timeline icon
 
 **Paid Version:**
 
@@ -16,6 +17,7 @@
 
 ## SHOT GENERATOR:
 
+- [ ] **editing a shot in vr should mark shot as dirty, prompt to save on close**
 - [ ] **Bug: cant delete a camera**
 - [ ] **Show room in top down view**
 - [ ] **show keyboard controls on screen**
@@ -29,6 +31,7 @@
 - [ ] ability to lock objects / properties
 - [ ] hand pose presets
 - [ ] color tinting characters
+- [ ] react three fiber
 
 **Nice:**
 
@@ -53,6 +56,8 @@
 - [ ] **mini mode**
 - [ ] **properties not consistent for object (width height and depth are wrong)**
 - [ ] **undo / redo**
+- [ ] disable slider when dragging or selecting
+- [ ] BUG: character name missing in inspector
 - [ ] when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
 - [ ] bug in teleport (on quest if i walked away from start position, my teleport location is way off
 - [ ] implement LOD for other models and document
