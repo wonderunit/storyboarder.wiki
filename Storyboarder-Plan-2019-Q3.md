@@ -80,6 +80,7 @@
 
 ## VR:
 
+- [ ] BUG light rotation when loading scene is wrong
 - [ ] BUG morph targets not set when loading characters
 - [x] **mini mode**
 - [ ] BUG boxes with different sizes in constrain mode change size
