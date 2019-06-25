@@ -9,7 +9,7 @@
 
 - [ ] BUG #1689 - wont serve files right after setting custom object
 - [ ] **playhead based timing**
-- [ ] ability to import photos (https://stackoverflow.com/questions/2802341/javascript-natural-sort-of-
+- [x] ability to import photos (https://stackoverflow.com/questions/2802341/javascript-natural-sort-of-
 - [ ] timeline icon
 - [ ] **more objects in the object library**
 - [ ] Bug: top down aspect ratio screwed up
