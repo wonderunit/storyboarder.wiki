@@ -84,26 +84,26 @@
 - [ ] BUG morph targets not set when loading characters
 - [ ] BUG light rotation when loading scene is wrong
 - [ ] BUG: character name missing in inspector
-- [ ] **properties not consistent for object (min max: width height and depth of a box are wrong )**
-- [ ] **undo / redo**
+- [ ] **FIX: properties not consistent for object (min max: width height and depth of a box are wrong )**
+- [ ] **FEATURE: undo / redo**
 - [ ] BUG: disable slider when dragging or selecting
-- [ ] when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
-- [ ] bug in teleport (on quest if i walked away from start position, my teleport location is way off
-- [ ] implement LOD for other models and document
-- [ ] add a border around the virtual camera view (but not a box, a mesh border)
-- [ ] hook up add camera from controller
-- [ ] add poses selector for character
-- [ ] add objects selector for object
-- [ ] add a help icon
-- [ ] drop object
-- [ ] save
-- [ ] insert new board
-- [ ] next / prev board
-- [ ] new posing bone rotation system
-- [ ] implement IK in VR
-- [ ] IK posing mirror mode
-- [ ] environment model to display in VR
-- [ ] mode to preview cameras in vr
+- [ ] FIX: when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
+- [ ] FIX: bug in teleport (on quest if i walked away from start position, my teleport location is way off
+- [ ] CHARLES: implement LOD for other models and document
+- [ ] FEATURE: add a border around the virtual camera view (but not a box, a mesh border)
+- [ ] FEATURE: hook up add camera from controller
+- [ ] FEATURE: add poses selector for character
+- [ ] FEATURE: add objects selector for object
+- [ ] FEATURE: add a help icon
+- [ ] FEATURE: drop object
+- [ ] FEATURE: save
+- [ ] FEATURE: insert new board
+- [ ] FEATURE: next / prev board
+- [ ] FEATURE: new posing bone rotation system
+- [ ] FEATURE: implement IK in VR
+- [ ] FEATURE: IK posing mirror mode
+- [ ] FEATURE: environment model to display in VR
+- [ ] FEATURE: mode to preview cameras in vr
 
 **FOR THE FUTURE:**
 
