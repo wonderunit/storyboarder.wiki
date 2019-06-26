@@ -23,6 +23,7 @@
 - [ ] thumbnail mode
 - [ ] overdraw (extend drawing area outside visible canvas area)
 - [ ] timeline icon
+- [ ] keyboard modifier to advance frames more
 
 **Paid Version:**
 
