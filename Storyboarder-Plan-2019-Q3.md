@@ -1,10 +1,3 @@
-### charles:
-
-- [ ] electron builder
-- [ ] reissue certificates
-- [ ] linux not working
-- [ ] remove dualshock
-
 ### eric:
 
 - [ ] BUG #1689 - wont serve files right after setting custom object
