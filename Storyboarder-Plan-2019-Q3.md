@@ -75,10 +75,10 @@
 ## VR:
 
 - [ ] BUG boxes with different sizes in constrain mode change size
-- [ ] BUG morph targets not set when loading characters
+- [x] BUG morph targets not set when loading characters
 - [ ] BUG light rotation when loading scene is wrong
-- [ ] BUG: character name missing in inspector
-- [ ] **FIX: properties not consistent for object (min max: width height and depth of a box are wrong )**
+- [x] BUG: character name missing in inspector
+- [x] **FIX: properties not consistent for object (min max: width height and depth of a box are wrong )**
 - [ ] **FEATURE: undo / redo**
 - [ ] BUG: disable slider when dragging or selecting
 - [ ] FIX: when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
