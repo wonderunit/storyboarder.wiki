@@ -10,7 +10,7 @@
 - [ ] **characters should be renamed to their presets**
 - [ ] **objects should be renamed to their objects presets**
 - [ ] **shot list**
-- [ ] issue #1510 - export camera plot
+- [x] issue #1510 - export camera plot
 
 
 
