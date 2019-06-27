@@ -74,17 +74,17 @@
 
 ## VR:
 
-- [ ] BUG boxes with different sizes in constrain mode change size
+- [x] BUG boxes with different sizes in constrain mode change size
 - [x] BUG morph targets not set when loading characters
 - [ ] BUG light rotation when loading scene is wrong
 - [x] BUG: character name missing in inspector
 - [x] **FIX: properties not consistent for object (min max: width height and depth of a box are wrong )**
 - [ ] **FEATURE: undo / redo**
-- [ ] BUG: disable slider when dragging or selecting
+- [x] BUG: disable slider when dragging or selecting
 - [ ] FIX: when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
 - [ ] FIX: bug in teleport (on quest if i walked away from start position, my teleport location is way off
 - [ ] CHARLES: implement LOD for other models and document
-- [ ] FEATURE: add a border around the virtual camera view (but not a box, a mesh border)
+- [x] FEATURE: add a border around the virtual camera view (but not a box, a mesh border)
 - [ ] FEATURE: hook up add camera from controller
 - [ ] FEATURE: add poses selector for character
 - [ ] FEATURE: add objects selector for object
