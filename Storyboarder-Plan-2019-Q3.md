@@ -7,7 +7,7 @@
 - [ ] **more objects in the object library**
 - [ ] Bug: top down aspect ratio screwed up
 - [ ] **editing a shot in vr should mark shot as dirty, prompt to save on close**
-- [ ] **characters should be renamed to their presets**
+- [x] **characters should be renamed to their presets**
 - [ ] **objects should be renamed to their objects presets**
 - [ ] **shot list**
 - [x] issue #1510 - export camera plot
@@ -18,7 +18,7 @@
 
 - [ ] **playhead based timing**
 - [ ] **link to youtube tutorial**
-- [ ] ability to import photos (https://stackoverflow.com/questions/2802341/javascript-natural-sort-of-alphanumerical-strings)
+- [x] ability to import photos (https://stackoverflow.com/questions/2802341/javascript-natural-sort-of-alphanumerical-strings)
 - [ ] exporting captions on video
 - [ ] thumbnail mode
 - [ ] overdraw (extend drawing area outside visible canvas area)
@@ -56,7 +56,7 @@
 
 **Nice:**
 
-- [ ] **characters should be renamed to their presets**
+- [x] **characters should be renamed to their presets**
 - [ ] **objects should be renamed to their objects presets**
 - [ ] next frame / previous frame in shot generator
 - [ ] group select change z
