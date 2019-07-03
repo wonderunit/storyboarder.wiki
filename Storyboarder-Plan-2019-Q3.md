@@ -5,7 +5,7 @@
 - [x] ability to import photos (https://stackoverflow.com/questions/2802341/javascript-natural-sort-of-
 - [ ] timeline icon
 - [ ] **more objects in the object library**
-- [ ] Bug: top down aspect ratio screwed up
+- [x] Bug: top down aspect ratio screwed up
 - [ ] **editing a shot in vr should mark shot as dirty, prompt to save on close**
 - [x] **characters should be renamed to their presets**
 - [ ] **objects should be renamed to their objects presets**
@@ -35,7 +35,7 @@
 ## SHOT GENERATOR:
 
 - [ ] **more objects in the object library**
-- [ ] Bug: top down aspect ratio screwed up
+- [x] Bug: top down aspect ratio screwed up
 - [ ] **editing a shot in vr should mark shot as dirty, prompt to save on close**
 - [x] **Bug: cant delete a camera**
 - [ ] **Show room in top down view**
