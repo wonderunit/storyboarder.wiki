@@ -79,7 +79,7 @@
 - [ ] BUG light rotation when loading scene is wrong
 - [x] BUG: character name missing in inspector
 - [x] **FIX: properties not consistent for object (min max: width height and depth of a box are wrong )**
-- [ ] **FEATURE: undo / redo**
+- [x] **FEATURE: undo / redo**
 - [x] BUG: disable slider when dragging or selecting
 - [ ] FIX: when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
 - [ ] FIX: bug in teleport (on quest if i walked away from start position, my teleport location is way off
