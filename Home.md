@@ -11,4 +11,3 @@ Welcome to the storyboarder wiki!
 
 - [Storyboarder Plan 2019 Q3](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-Plan-2019-Q3)
 - [Upcoming Features: Shot Generator](https://github.com/wonderunit/storyboarder/wiki/Next-Features-for-Shot-Generator)
-- [Upcoming Features: Shot Generator VR](https://github.com/wonderunit/storyboarder/wiki/Shot-Generator-VR-Thoughts)
