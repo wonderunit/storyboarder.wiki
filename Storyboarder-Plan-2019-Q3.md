@@ -2,23 +2,16 @@
 
 - [ ] BUG #1689 - wont serve files right after setting custom object
 - [ ] **playhead based timing**
-- [x] ability to import photos (https://stackoverflow.com/questions/2802341/javascript-natural-sort-of-
 - [ ] timeline icon
 - [ ] **more objects in the object library**
-- [x] Bug: top down aspect ratio screwed up
 - [ ] **editing a shot in vr should mark shot as dirty, prompt to save on close**
-- [x] **characters should be renamed to their presets**
 - [ ] **objects should be renamed to their objects presets**
 - [ ] **shot list**
-- [x] issue #1510 - export camera plot
-
-
 
 ## STORYBOARDER:
 
 - [ ] **playhead based timing**
 - [ ] **link to youtube tutorial**
-- [x] ability to import photos (https://stackoverflow.com/questions/2802341/javascript-natural-sort-of-alphanumerical-strings)
 - [ ] exporting captions on video
 - [ ] thumbnail mode
 - [ ] overdraw (extend drawing area outside visible canvas area)
@@ -35,16 +28,13 @@
 ## SHOT GENERATOR:
 
 - [ ] **more objects in the object library**
-- [x] Bug: top down aspect ratio screwed up
 - [ ] **editing a shot in vr should mark shot as dirty, prompt to save on close**
-- [x] **Bug: cant delete a camera**
 - [ ] **Show room in top down view**
 - [ ] **show keyboard controls on screen**
 - [ ] **remember shot generator window size**
 - [ ] multiple object selection
 - [ ] ripple
 - [ ] Copy / Paste
-- [ ] IK rig posing
 - [ ] standardize on metric units
 - [ ] ability to lock objects / properties
 - [ ] hand pose presets
@@ -53,14 +43,21 @@
 - [ ] webrtc phone rotation of bones
 - [ ] BUG #1689 - wont serve files right after setting custom object
 - [ ] issue #1510 - export camera plot
+- [ ] help
+- [ ] controls on screen (for back left right up / down, etc)
+- [ ] bring back type in shot creation in sidebar (simplify)
+- [ ] when adding objects or characters, make sure they are within the room
+- [ ] when adding characters make sure they are rotated towards the camera
+- [ ] poses list should sort based on "importance"
+- [ ] show room outline in topdown
+- [ ] CHARACTER: posture modifier
 
 **Nice:**
 
-- [x] **characters should be renamed to their presets**
 - [ ] **objects should be renamed to their objects presets**
 - [ ] next frame / previous frame in shot generator
 - [ ] group select change z
-- [ ] object rotation that actually works
+- [ ] object rotation that actually works (maybe we can add a gizmo? that would work well)
 - [ ] zoom into top down view, save it in the board (crop into top down view for exporting)
 
 **Needed for shooting soon:**
@@ -74,34 +71,47 @@
 
 ## VR:
 
-- [x] BUG boxes with different sizes in constrain mode change size
-- [x] BUG morph targets not set when loading characters
-- [x] BUG light rotation when loading scene is wrong
-- [x] BUG: character name missing in inspector
-- [x] **FIX: properties not consistent for object (min max: width height and depth of a box are wrong )**
-- [x] **FEATURE: undo / redo**
-- [x] BUG: disable slider when dragging or selecting
-- [ ] FIX: when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
-- [ ] FIX: bug in teleport (on quest if i walked away from start position, my teleport location is way off
-- [ ] CHARLES: implement LOD for other models and document
-- [x] FEATURE: add a border around the virtual camera view (but not a box, a mesh border)
-- [x] FEATURE: hook up add camera from controller
-- [ ] FEATURE: add poses selector for character
-- [ ] FEATURE: add objects selector for object
-- [ ] FEATURE: add a help icon
-- [ ] FEATURE: drop object
-- [ ] FEATURE: save
+- [ ] BUG: when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
+- [ ] BUG: bug in teleport (on quest if i walked away from start position, my teleport location is way off
+- [ ] BUG - if adding a character in blank scene, cant select character
+- [ ] BUG - if adding new character in blank scene, params menu labels seem to be doubled up (can explain)
+- [ ] BUG - bones colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.
+- [ ] BUG - character name isn't correct
+- [ ] BUG - (low priority) adding a camera from controller in mini-mode goes to the wrong place
+- [ ] MODIFICATION - flatten camera outline, color purple, purple camera
+- [ ] MODIFICATION - camera fov translate to mm
+- [ ] CHARLES: create LOD for other models and document how to do it
+- [ ] FEATURE - implement LOD for all character models
+- [ ] FEATURE - show where teleport to visually
+- [ ] FEATURE - pose selector for character
+- [ ] FEATURE - character model selector for character
+- [ ] FEATURE - object model selector for object
+- [ ] FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it)
+- [ ] FEATURE - drop object to ground (or nearest floor object) somehow (from button press?)
+- [ ] FEATURE - drop character to the ground (or nearest floor object) when selecting a pose
+- [ ] FEATURE - offline mode in vr (tells user that the server isn't running)
+- [ ] FEATURE - camera view toggle (a way to toggle through and preview each camera in a scene)
+- [ ] FEATURE: implement IK in VR
+- [ ] FEATURE: IK posing mirror mode
+- [ ] FEATURE: save board to storyboarder
 - [ ] FEATURE: insert new board
 - [ ] FEATURE: next / prev board
 - [ ] FEATURE: new posing bone rotation system
-- [ ] FEATURE: implement IK in VR
-- [ ] FEATURE: IK posing mirror mode
 - [ ] FEATURE: environment model to display in VR
-- [ ] FEATURE: mode to preview cameras in vr
+- [ ] FEATURE: voice recognition command set for adding and manipulating objects (this isn't possible yet because of quest jankiness)
 
 **FOR THE FUTURE:**
 
+- [ ] multiple people in one vr scene
 - [ ] motion capture / pose capture with suit
 - [ ] virtual camera
 
 STORYBOARDER WEBSITE:
+
+- [ ] shot generator
+- [ ] vr
+- [ ] workflow
+- [ ] tutorial 
+- [ ] testimonials
+- [ ] blog
+
