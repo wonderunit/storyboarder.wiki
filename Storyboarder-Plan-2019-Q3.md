@@ -11,11 +11,11 @@
 ## STORYBOARDER:
 
 - [ ] **playhead based timing**
+- [ ] timeline icon
 - [ ] **link to youtube tutorial**
 - [ ] exporting captions on video
 - [ ] thumbnail mode
 - [ ] overdraw (extend drawing area outside visible canvas area)
-- [ ] timeline icon
 - [ ] keyboard modifier to advance frames more
 
 **Paid Version:**
@@ -27,6 +27,7 @@
 
 ## SHOT GENERATOR:
 
+- [ ] BUG #1689 - wont serve files right after setting custom object
 - [ ] **more objects in the object library**
 - [ ] **editing a shot in vr should mark shot as dirty, prompt to save on close**
 - [ ] **Show room in top down view**
@@ -37,11 +38,9 @@
 - [ ] Copy / Paste
 - [ ] standardize on metric units
 - [ ] ability to lock objects / properties
-- [ ] hand pose presets
 - [ ] color tinting characters
 - [ ] react three fiber
 - [ ] webrtc phone rotation of bones
-- [ ] BUG #1689 - wont serve files right after setting custom object
 - [ ] issue #1510 - export camera plot
 - [ ] help
 - [ ] controls on screen (for back left right up / down, etc)
@@ -51,6 +50,7 @@
 - [ ] poses list should sort based on "importance"
 - [ ] show room outline in topdown
 - [ ] CHARACTER: posture modifier
+- [ ] CHARACTER: hand pose presets
 
 **Nice:**
 
@@ -81,6 +81,7 @@
 - [ ] MODIFICATION - flatten camera outline, color purple, purple camera
 - [ ] MODIFICATION - camera fov translate to mm
 - [ ] CHARLES: create LOD for other models and document how to do it
+- [ ] FEATURE: environment model to display in VR
 - [ ] FEATURE - implement LOD for all character models
 - [ ] FEATURE - show where teleport to visually
 - [ ] FEATURE - pose selector for character
@@ -97,16 +98,16 @@
 - [ ] FEATURE: insert new board
 - [ ] FEATURE: next / prev board
 - [ ] FEATURE: new posing bone rotation system
-- [ ] FEATURE: environment model to display in VR
-- [ ] FEATURE: voice recognition command set for adding and manipulating objects (this isn't possible yet because of quest jankiness)
+
 
 **FOR THE FUTURE:**
 
+- [ ] FEATURE: voice recognition command set for adding and manipulating objects (this isn't possible yet because of quest jankiness)
 - [ ] multiple people in one vr scene
 - [ ] motion capture / pose capture with suit
 - [ ] virtual camera
 
-STORYBOARDER WEBSITE:
+# STORYBOARDER WEBSITE:
 
 - [ ] shot generator
 - [ ] vr
