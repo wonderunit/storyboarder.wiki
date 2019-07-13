@@ -1,6 +1,5 @@
 ### eric:
 
-- [ ] BUG #1689 - wont serve files right after setting custom object
 - [ ] **playhead based timing**
 - [ ] timeline icon
 - [ ] **more objects in the object library**
@@ -10,64 +9,52 @@
 
 ## STORYBOARDER:
 
-- [ ] **playhead based timing**
-- [ ] timeline icon
-- [ ] **link to youtube tutorial**
-- [ ] exporting captions on video
-- [ ] thumbnail mode
-- [ ] overdraw (extend drawing area outside visible canvas area)
-- [ ] keyboard modifier to advance frames more
+- [ ] **Playhead based timing**
+- [ ] **Timeline icon**
+- [ ] **Link to Youtube tutorials**
+- [ ] Exporting captions on video
+- [ ] Thumbnail mode
+- [ ] Overdraw (extend drawing area outside visible canvas area)
+- [ ] Keyboard modifier to advance frames more
 
 **Paid Version:**
 
-- [ ] **custom exports for pdfs**
-- [ ] layer support
-- [ ] no watermarks
-- [ ] custom brushes
+- [ ] **Custom exports for pdfs**
+- [ ] Layer support
+- [ ] No watermarks
+- [ ] Custom brushes
 
 ## SHOT GENERATOR:
 
-- [ ] BUG #1689 - wont serve files right after setting custom object
-- [ ] **more objects in the object library**
-- [ ] **editing a shot in vr should mark shot as dirty, prompt to save on close**
-- [ ] **Show room in top down view**
-- [ ] **show keyboard controls on screen**
-- [ ] **remember shot generator window size**
-- [ ] multiple object selection
-- [ ] ripple
-- [ ] Copy / Paste
-- [ ] standardize on metric units
-- [ ] ability to lock objects / properties
-- [ ] color tinting characters
-- [ ] react three fiber
-- [ ] webrtc phone rotation of bones
-- [ ] issue #1510 - export camera plot
-- [ ] help
-- [ ] controls on screen (for back left right up / down, etc)
-- [ ] bring back type in shot creation in sidebar (simplify)
-- [ ] when adding objects or characters, make sure they are within the room
-- [ ] when adding characters make sure they are rotated towards the camera
-- [ ] poses list should sort based on "importance"
-- [ ] show room outline in topdown
-- [ ] CHARACTER: posture modifier
-- [ ] CHARACTER: hand pose presets
-
-**Nice:**
-
-- [ ] **objects should be renamed to their objects presets**
-- [ ] next frame / previous frame in shot generator
-- [ ] group select change z
-- [ ] object rotation that actually works (maybe we can add a gizmo? that would work well)
-- [ ] zoom into top down view, save it in the board (crop into top down view for exporting)
+- [ ] **More objects in the object library**
+- [ ] **BUG: Editing a shot in vr should mark shot as dirty, prompt to save on close**
+- [ ] MODIFICATION: Standardize on metric units (shows in topdown and distance to character)
+- [ ] MODIFICATION: When adding objects or characters, make sure they are within the room
+- [ ] MODIFICATION: When adding characters make sure they are rotated towards the camera
+- [ ] **FEATURE: Objects should be renamed to their objects model name**
+- [ ] **FEATURE: Show room outline in top down view**
+- [ ] FEATURE: Zoom into top down view, save it in the board (crop into top down view for exporting)
+- [ ] **FEATURE: Show keyboard controls on screen**
+- [ ] **FEATURE: Remember shot generator window size**
+- [ ] FEATURE: Poses list should sort based on "importance"
+- [ ] FEATURE: CHARACTER: posture modifier
+- [ ] FEATURE: CHARACTER: hand pose presets
+- [ ] FEATURE: GROUP: Multiple object selection
+- [ ] FEATURE: GROUP: Change Z (height)
+- [ ] FEATURE: GROUP: Ripple
+- [ ] FEATURE: GROUP: Copy / Paste
+- [ ] FEATURE: ability to lock objects / properties
+- [ ] FEATURE: color tinting characters (setting for basic colors, and displayed through the emissive material prop)
+- [ ] HOUSEKEEPING: react three fiber
+- [ ] FEATURE/BUG: WEBRTC phone rotation of bones
+- [ ] FEATURE: Help window
+- [ ] FEATURE: Controls on screen (for back left right up / down, etc)
+- [ ] FEATURE: next frame / previous frame in shot generator
+- [ ] FEATURE: Bring back type in shot creation in sidebar (simplify - don't know how this should be designed)
 
 **Needed for shooting soon:**
 
-- [ ] **shot list**
-- [ ] camera plots
-- [ ] scene shot analysis
-- [ ] breakdown tool
-- [ ] schedule tool
-- [ ] rough budget 
+- [ ] **FEATURE: Export Shot list**
 
 ## VR:
 
@@ -99,13 +86,12 @@
 - [ ] FEATURE: next / prev board
 - [ ] FEATURE: new posing bone rotation system
 
-
 **FOR THE FUTURE:**
 
-- [ ] FEATURE: voice recognition command set for adding and manipulating objects (this isn't possible yet because of quest jankiness)
-- [ ] multiple people in one vr scene
-- [ ] motion capture / pose capture with suit
-- [ ] virtual camera
+- [ ] FEATURE: Voice recognition command set for adding and manipulating objects (this isn't possible yet because of quest jankiness)
+- [ ] FEATURE: Multiple people in one vr scene
+- [ ] FEATURE: Motion capture / pose capture with suit
+- [ ] FEATURE: Virtual camera iPad
 
 # STORYBOARDER WEBSITE:
 
@@ -115,4 +101,3 @@
 - [ ] tutorial 
 - [ ] testimonials
 - [ ] blog
-
