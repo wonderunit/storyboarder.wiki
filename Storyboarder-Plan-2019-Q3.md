@@ -7,34 +7,35 @@
 - [ ] **objects should be renamed to their objects presets**
 - [ ] **shot list**
 
-## STORYBOARDER:
+# STORYBOARDER:
 
-- [ ] **Playhead based timing**
-- [ ] **Timeline icon**
-- [ ] **Link to Youtube tutorials**
-- [ ] Exporting captions on video
-- [ ] Thumbnail mode
-- [ ] Overdraw (extend drawing area outside visible canvas area)
-- [ ] Keyboard modifier to advance frames more
+- [ ] **FEATURE: Playhead based timing**
+- [ ] **FEATURE: Timeline icon**
+- [ ] **FEATURE: Help: Link to Youtube tutorials**
+- [ ] FEATURE: Exporting captions on video
+- [ ] FEATURE: Thumbnail mode
+- [ ] FEATURE: Overdraw (extend drawing area outside visible canvas area)
+- [ ] FEATURE: Keyboard modifier to advance frames more
 
 **Paid Version:**
 
-- [ ] **Custom exports for pdfs**
-- [ ] Layer support
-- [ ] No watermarks
-- [ ] Custom brushes
+- [ ] **FEATURE: Custom exports for pdfs**
+- [ ] FEATURE: Layer support
+- [ ] FEATURE: No watermarks
+- [ ] FEATURE: Custom brushes
 
-## SHOT GENERATOR:
+# SHOT GENERATOR:
 
 - [ ] **More objects in the object library**
-- [ ] **BUG: Editing a shot in vr should mark shot as dirty, prompt to save on close**
+- [ ] **BUG: Editing a shot in VR should mark shot as dirty, prompt to save on close**
 - [ ] MODIFICATION: Standardize on metric units (shows in topdown and distance to character)
 - [ ] MODIFICATION: When adding objects or characters, make sure they are within the room
 - [ ] MODIFICATION: When adding characters make sure they are rotated towards the camera
 - [ ] **FEATURE: Objects should be renamed to their objects model name**
 - [ ] **FEATURE: Show room outline in top down view**
 - [ ] FEATURE: Zoom into top down view, save it in the board (crop into top down view for exporting)
-- [ ] **FEATURE: Show keyboard controls on screen**
+- [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
+- [ ] FEATURE: Help window
 - [ ] **FEATURE: Remember shot generator window size**
 - [ ] FEATURE: Poses list should sort based on "importance"
 - [ ] FEATURE: CHARACTER: posture modifier
@@ -47,8 +48,6 @@
 - [ ] FEATURE: color tinting characters (setting for basic colors, and displayed through the emissive material prop)
 - [ ] HOUSEKEEPING: react three fiber
 - [ ] FEATURE/BUG: WEBRTC phone rotation of bones
-- [ ] FEATURE: Help window
-- [ ] FEATURE: Controls on screen (for back left right up / down, etc)
 - [ ] FEATURE: next frame / previous frame in shot generator
 - [ ] FEATURE: Bring back type in shot creation in sidebar (simplify - don't know how this should be designed)
 
@@ -56,7 +55,7 @@
 
 - [ ] **FEATURE: Export Shot list**
 
-## VR:
+# VR:
 
 - [ ] BUG: when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
 - [ ] BUG: bug in teleport (on quest if i walked away from start position, my teleport location is way off
@@ -65,15 +64,17 @@
 - [ ] BUG - bones colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.
 - [ ] BUG - character name isn't correct
 - [ ] BUG - (low priority) adding a camera from controller in mini-mode goes to the wrong place
-- [ ] MODIFICATION - flatten camera outline, color purple, purple camera
-- [ ] MODIFICATION - camera fov translate to mm
-- [ ] CHARLES: create LOD for other models and document how to do it
-- [ ] FEATURE: environment model to display in VR
-- [ ] FEATURE - implement LOD for all character models
-- [ ] FEATURE - show where teleport to visually
-- [ ] FEATURE - pose selector for character
-- [ ] FEATURE - character model selector for character
+- [ ] MODIFICATION - Flatten camera outline, color purple, purple camera
+- [ ] MODIFICATION - Camera fov translate to mm
+- [ ] FEATURE: Environment model to display in VR
+- [ ] CHARLES: Create LOD for other models and document how to do it
+- [ ] FEATURE - Implement LOD for all character models
+- [ ] FEATURE - Show where teleport to visually
+- [ ] **FEATURE - Pose selector for character**
+- [ ] FEATURE - Hand pose selector for character
+- [ ] FEATURE - Character model selector for character
 - [ ] FEATURE - object model selector for object
+- [ ] FEATURE: new posing bone rotation system
 - [ ] FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it)
 - [ ] FEATURE - drop object to ground (or nearest floor object) somehow (from button press?)
 - [ ] FEATURE - drop character to the ground (or nearest floor object) when selecting a pose
@@ -84,9 +85,8 @@
 - [ ] FEATURE: save board to storyboarder
 - [ ] FEATURE: insert new board
 - [ ] FEATURE: next / prev board
-- [ ] FEATURE: new posing bone rotation system
 
-**FOR THE FUTURE:**
+### BLUE SKY: FOR THE FUTURE:
 
 - [ ] FEATURE: Voice recognition command set for adding and manipulating objects (this isn't possible yet because of quest jankiness)
 - [ ] FEATURE: Multiple people in one vr scene
