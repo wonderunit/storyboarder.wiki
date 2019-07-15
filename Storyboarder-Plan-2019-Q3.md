@@ -8,7 +8,7 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [ ] **FEATURE: Help: Link to Youtube tutorials**
 
 ### SG:
-- [ ] **More objects in the object library (environmental and props)**
+- [ ] **More objects in the object library (environmental and props [Object List](https://github.com/wonderunit/shot-generator-models/wiki/Objects))**
 - [ ] **BUG: Environment model doesn't include all objects**
 - [ ] **MODIFICATION: When adding objects or characters, make sure they are within the room**
 - [ ] **MODIFICATION: When adding characters make sure they are rotated towards the camera**
