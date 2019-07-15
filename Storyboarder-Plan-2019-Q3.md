@@ -1,11 +1,40 @@
-### eric:
+# TODO FOR VERSION 2.0
 
-- [ ] **playhead based timing**
-- [ ] timeline icon
-- [ ] **more objects in the object library**
-- [ ] **editing a shot in vr should mark shot as dirty, prompt to save on close**
-- [ ] **objects should be renamed to their objects presets**
-- [ ] **shot list**
+### SB: 
+- [ ] **FEATURE: Playhead based timing**
+- [ ] **FEATURE: Timeline icon**
+- [ ] **FEATURE: Help: Link to Youtube tutorials**
+
+### SG:
+- [ ] **More objects in the object library (environmental and props)**
+- [ ] **BUG: Environment model doesn't include all objects**
+- [ ] **MODIFICATION: When adding objects or characters, make sure they are within the room**
+- [ ] **MODIFICATION: When adding characters make sure they are rotated towards the camera**
+- [ ] **FEATURE: Show room outline in top down view**
+- [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
+- [ ] **FEATURE: Poses list should sort based on "importance"**
+- [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
+- [ ] **FEATURE/BUG: Hide QR code for posing until we fix it**
+- [ ] **FEATURE: Export Shot list**
+- [ ] FEATURE: CHARACTER: posture modifier
+- [ ] FEATURE: CHARACTER: hand pose presets
+
+### VR:
+- [ ] **FEATURE - Pose selector for character**
+- [ ] **FEATURE - Character model selector for character**
+- [ ] **FEATURE - Object model selector for object**
+- [ ] **FEATURE: Environment model to display in VR**
+- [ ] **FEATURE: selected object should appear purple emissive**
+- [ ] **BUG: When first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation**
+- [ ] **BUG: Teleport (on quest if i walked away from start position, my teleport location is way off**
+- [ ] **BUG - If adding a character in blank scene, cant select character**
+- [ ] **BUG - Bone colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.**
+- [ ] **MODIFICATION - Flatten camera outline, color purple, purple camera**
+- [ ] **MODIFICATION - Camera FOV translate to mm**
+- [ ] **CHARLES: Create LOD for other models and document how to do it**
+- [ ] **FEATURE - Implement LOD for all character models**
+- [ ] **FEATURE - Show where teleport to visually**
+- [ ] FEATURE: implement IK in VR
 
 # STORYBOARDER:
 
@@ -19,26 +48,26 @@
 
 **Paid Version:**
 
-- [ ] **FEATURE: Custom exports for pdfs**
+- [ ] FEATURE: Custom exports for pdfs
 - [ ] FEATURE: Layer support
 - [ ] FEATURE: No watermarks
 - [ ] FEATURE: Custom brushes
 
 # SHOT GENERATOR:
 
-- [ ] **More objects in the object library**
-- [ ] **BUG: Editing a shot in VR should mark shot as dirty, prompt to save on close**
+- [ ] **More objects in the object library (environmental and props)**
+- [ ] BUG: Editing a shot in VR should mark shot as dirty, prompt to save on close
 - [ ] **BUG: Environment model doesn't include all objects**
 - [ ] MODIFICATION: Standardize on metric units (shows in topdown and distance to character)
-- [ ] MODIFICATION: When adding objects or characters, make sure they are within the room
-- [ ] MODIFICATION: When adding characters make sure they are rotated towards the camera
-- [ ] **FEATURE: Objects should be renamed to their objects model name**
+- [ ] **MODIFICATION: When adding objects or characters, make sure they are within the room**
+- [ ] **MODIFICATION: When adding characters make sure they are rotated towards the camera**
+- [ ] FEATURE: Objects should be renamed to their objects model name
 - [ ] **FEATURE: Show room outline in top down view**
 - [ ] FEATURE: Zoom into top down view, save it in the board (crop into top down view for exporting)
 - [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
 - [ ] FEATURE: Help window
-- [ ] **FEATURE: Remember shot generator window size**
-- [ ] FEATURE: Poses list should sort based on "importance"
+- [ ] FEATURE: Remember shot generator window size
+- [ ] **FEATURE: Poses list should sort based on "importance"**
 - [ ] FEATURE: CHARACTER: posture modifier
 - [ ] FEATURE: CHARACTER: hand pose presets
 - [ ] FEATURE: GROUP: Multiple object selection
@@ -48,6 +77,7 @@
 - [ ] FEATURE: ability to lock objects / properties
 - [ ] FEATURE: color tinting characters (setting for basic colors, and displayed through the emissive material prop)
 - [ ] HOUSEKEEPING: react three fiber
+- [ ] **FEATURE/BUG: Hide QR code for posing until we fix it**
 - [ ] FEATURE/BUG: WEBRTC phone rotation of bones
 - [ ] FEATURE: next frame / previous frame in shot generator
 - [ ] FEATURE: Bring back type in shot creation in sidebar (simplify - don't know how this should be designed)
@@ -58,22 +88,23 @@
 
 # VR:
 
-- [ ] BUG: when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
-- [ ] BUG: bug in teleport (on quest if i walked away from start position, my teleport location is way off
-- [ ] BUG - if adding a character in blank scene, cant select character
-- [ ] BUG - bones colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.
+- [ ] **BUG: When first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation**
+- [ ] **BUG: Teleport (on quest if i walked away from start position, my teleport location is way off**
+- [ ] **BUG - If adding a character in blank scene, cant select character**
+- [ ] **BUG - Bone colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.**
 - [ ] BUG - character name isn't correct
 - [ ] BUG - (low priority) adding a camera from controller in mini-mode goes to the wrong place
-- [ ] MODIFICATION - Flatten camera outline, color purple, purple camera
-- [ ] MODIFICATION - Camera fov translate to mm
-- [ ] FEATURE: Environment model to display in VR
-- [ ] CHARLES: Create LOD for other models and document how to do it
-- [ ] FEATURE - Implement LOD for all character models
-- [ ] FEATURE - Show where teleport to visually
+- [ ] **MODIFICATION - Flatten camera outline, color purple, purple camera**
+- [ ] **MODIFICATION - Camera FOV translate to mm**
+- [ ] **FEATURE: selected object should appear purple emissive**
+- [ ] **FEATURE: Environment model to display in VR**
+- [ ] **CHARLES: Create LOD for other models and document how to do it**
+- [ ] **FEATURE - Implement LOD for all character models**
+- [ ] **FEATURE - Show where teleport to visually**
 - [ ] **FEATURE - Pose selector for character**
 - [ ] FEATURE - Hand pose selector for character
-- [ ] FEATURE - Character model selector for character
-- [ ] FEATURE - object model selector for object
+- [ ] **FEATURE - Character model selector for character**
+- [ ] **FEATURE - Object model selector for object**
 - [ ] FEATURE: new posing bone rotation system
 - [ ] FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it)
 - [ ] FEATURE - drop object to ground (or nearest floor object) somehow (from button press?)
