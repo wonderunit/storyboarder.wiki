@@ -61,7 +61,6 @@
 - [ ] BUG: when first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation
 - [ ] BUG: bug in teleport (on quest if i walked away from start position, my teleport location is way off
 - [ ] BUG - if adding a character in blank scene, cant select character
-- [ ] BUG - if adding new character in blank scene, params menu labels seem to be doubled up (can explain)
 - [ ] BUG - bones colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.
 - [ ] BUG - character name isn't correct
 - [ ] BUG - (low priority) adding a camera from controller in mini-mode goes to the wrong place
