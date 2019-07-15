@@ -1,5 +1,7 @@
 # TODO FOR VERSION 2.0
 
+List of features in rough order for a 2.0 release. Anything not in bold is nice to have.
+
 ### SB: 
 - [ ] **FEATURE: Playhead based timing**
 - [ ] **FEATURE: Timeline icon**
@@ -36,7 +38,11 @@
 - [ ] **FEATURE - Show where teleport to visually**
 - [ ] FEATURE: implement IK in VR
 
-# STORYBOARDER:
+# List of all product features/fixes
+
+Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. Unless it has, and then it should be on this list!
+
+### STORYBOARDER:
 
 - [ ] **FEATURE: Playhead based timing**
 - [ ] **FEATURE: Timeline icon**
@@ -53,7 +59,7 @@
 - [ ] FEATURE: No watermarks
 - [ ] FEATURE: Custom brushes
 
-# SHOT GENERATOR:
+### SHOT GENERATOR:
 
 - [ ] **More objects in the object library (environmental and props)**
 - [ ] BUG: Editing a shot in VR should mark shot as dirty, prompt to save on close
@@ -86,7 +92,7 @@
 
 - [ ] **FEATURE: Export Shot list**
 
-# VR:
+### VR:
 
 - [ ] **BUG: When first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation**
 - [ ] **BUG: Teleport (on quest if i walked away from start position, my teleport location is way off**
@@ -117,14 +123,14 @@
 - [ ] FEATURE: insert new board
 - [ ] FEATURE: next / prev board
 
-### BLUE SKY: FOR THE FUTURE:
+#### BLUE SKY: FOR THE FUTURE:
 
 - [ ] FEATURE: Voice recognition command set for adding and manipulating objects (this isn't possible yet because of quest jankiness)
 - [ ] FEATURE: Multiple people in one vr scene
 - [ ] FEATURE: Motion capture / pose capture with suit
 - [ ] FEATURE: Virtual camera iPad
 
-# STORYBOARDER WEBSITE:
+### STORYBOARDER WEBSITE:
 
 - [ ] shot generator
 - [ ] vr
