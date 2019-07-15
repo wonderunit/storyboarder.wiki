@@ -28,6 +28,7 @@
 
 - [ ] **More objects in the object library**
 - [ ] **BUG: Editing a shot in VR should mark shot as dirty, prompt to save on close**
+- [ ] **BUG: Environment model doesn't include all objects**
 - [ ] MODIFICATION: Standardize on metric units (shows in topdown and distance to character)
 - [ ] MODIFICATION: When adding objects or characters, make sure they are within the room
 - [ ] MODIFICATION: When adding characters make sure they are rotated towards the camera
