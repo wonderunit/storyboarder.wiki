@@ -4,7 +4,7 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 
 ### SB: 
 - [x] **FEATURE: Playhead based timing**
-- [ ] **FEATURE: Timeline icon**
+- [x] **FEATURE: Timeline icon**
 - [ ] **FEATURE: Help: Link to Youtube tutorials**
 
 ### SG:
