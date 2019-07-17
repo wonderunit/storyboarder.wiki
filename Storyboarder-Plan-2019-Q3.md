@@ -87,6 +87,7 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [ ] FEATURE/BUG: WEBRTC phone rotation of bones
 - [ ] FEATURE: next frame / previous frame in shot generator
 - [ ] FEATURE: Bring back type in shot creation in sidebar (simplify - don't know how this should be designed)
+- [ ] FEATURE: ability to attach objects (glasses, hat, hair, mustache) to characters (and save in presets)
 
 **Needed for shooting soon:**
 
