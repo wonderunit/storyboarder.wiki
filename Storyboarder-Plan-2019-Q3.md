@@ -9,7 +9,7 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 
 ### SG:
 - [ ] **More objects in the object library (environmental and props [Object List](https://github.com/wonderunit/shot-generator-models/wiki/Objects))**
-- [ ] **BUG: Environment model doesn't include all objects** https://github.com/wonderunit/storyboarder/issues/1716
+- [ ] **BUG: Environment model doesn't include all objects** [#1716](https://github.com/wonderunit/storyboarder/issues/1716)
 - [ ] **MODIFICATION: When adding objects or characters, make sure they are within the room**
 - [ ] **MODIFICATION: When adding characters make sure they are rotated towards the camera**
 - [ ] **FEATURE: Show room outline in top down view**
