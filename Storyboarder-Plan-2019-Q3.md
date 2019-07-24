@@ -15,7 +15,6 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [ ] **FEATURE: Show room outline in top down view**
 - [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
 - [ ] **FEATURE: Poses list should sort based on "importance"**
-- [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
 - [ ] **FEATURE/BUG: Hide QR code for posing until we fix it**
 - [ ] **FEATURE: Export Shot list**
 - [ ] FEATURE: CHARACTER: posture modifier
@@ -70,7 +69,6 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [ ] FEATURE: Objects should be renamed to their objects model name
 - [ ] **FEATURE: Show room outline in top down view**
 - [ ] FEATURE: Zoom into top down view, save it in the board (crop into top down view for exporting)
-- [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
 - [ ] FEATURE: Help window
 - [ ] FEATURE: Remember shot generator window size
 - [ ] **FEATURE: Poses list should sort based on "importance"**
