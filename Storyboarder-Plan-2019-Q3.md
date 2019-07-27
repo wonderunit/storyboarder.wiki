@@ -1,3 +1,10 @@
+- [ ] FEATURE: Attach items to character head
+- [ ] FEATURE: Multiple headsets in same scene
+- [ ] MODIFICATION: Make selector bigger (and icon size bigger depending on the context)
+- [ ] FEATURE: Sort by importance
+
+
+
 # TODO FOR VERSION 2.0
 
 List of features in rough order for a 2.0 release. Anything not in bold is nice to have.
