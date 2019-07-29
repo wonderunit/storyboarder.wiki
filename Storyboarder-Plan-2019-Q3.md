@@ -28,14 +28,14 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [ ] FEATURE: CHARACTER: hand pose presets
 
 ### VR:
-- [ ] **FEATURE - Pose selector for character**
-- [ ] **FEATURE - Character model selector for character**
-- [ ] **FEATURE - Object model selector for object**
+- [x] **FEATURE - Pose selector for character**
+- [x] **FEATURE - Character model selector for character**
+- [x] **FEATURE - Object model selector for object**
 - [ ] **FEATURE: Environment model to display in VR**
 - [ ] **FEATURE: selected object should appear purple emissive**
 - [ ] **BUG: When first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation**
 - [ ] **BUG: Teleport (on quest if i walked away from start position, my teleport location is way off**
-- [ ] **BUG - If adding a character in blank scene, cant select character**
+- [x] **BUG - If adding a character in blank scene, cant select character**
 - [ ] **BUG - Bone colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.**
 - [ ] **MODIFICATION - Flatten camera outline, color purple, purple camera**
 - [ ] **MODIFICATION - Camera FOV translate to mm**
