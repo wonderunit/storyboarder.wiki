@@ -1,11 +1,3 @@
-- [ ] FEATURE: Attach items to character head
-- [ ] FEATURE: Multiple headsets in same scene
-- [ ] MODIFICATION: Make selector bigger (and icon size bigger depending on the context)
-- [x] FEATURE: Sort by importance
-
-
-
-
 # TODO FOR VERSION 2.0
 
 List of features in rough order for a 2.0 release. Anything not in bold is nice to have.
@@ -19,6 +11,7 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [ ] **More objects in the object library (environmental and props [Object List](https://github.com/wonderunit/shot-generator-models/wiki/Objects))**
 - [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
 - [ ] **FEATURE: Export Shot list (need to check it but more or less done!)**
+- [ ] FEATURE: Attach items to character head
 - [ ] FEATURE: CHARACTER: posture modifier
 - [ ] FEATURE: CHARACTER: hand pose presets
 - [x] **BUG: Environment model doesn't include all objects** [#1716](https://github.com/wonderunit/storyboarder/issues/1716)
@@ -31,7 +24,6 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 ### VR:
 - [ ] MODIFICATION: When changing a character model, should set the characters default height (male 1.8, female 1.6, teen male 1.6, teen female 1.5 (i think))
 - [ ] MODIFICATION: When changing an object model, set scale to 1
-
 - [ ] **FEATURE: Environment model to display in VR**
 - [ ] **FEATURE: selected object should appear purple emissive**
 - [ ] **BUG: When first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation**
@@ -42,6 +34,7 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [ ] **FEATURE - Implement LOD for all character models**
 - [ ] **FEATURE - Show where teleport to visually**
 - [ ] FEATURE: implement IK in VR
+- [ ] FEATURE: Multiple headsets in same scene
 - [x] **FEATURE - Pose selector for character**
 - [x] **FEATURE - Character model selector for character**
 - [x] **FEATURE - Object model selector for object**
