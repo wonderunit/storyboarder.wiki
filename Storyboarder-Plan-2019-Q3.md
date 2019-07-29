@@ -102,9 +102,9 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 
 - [ ] **BUG: When first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation**
 - [ ] **BUG: Teleport (on quest if i walked away from start position, my teleport location is way off**
-- [ ] **BUG - If adding a character in blank scene, cant select character**
+- [X] **BUG - If adding a character in blank scene, cant select character**
 - [ ] **BUG - Bone colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.**
-- [ ] BUG - character name isn't correct
+- [X] BUG - character name isn't correct
 - [ ] BUG - (low priority) adding a camera from controller in mini-mode goes to the wrong place
 - [ ] **MODIFICATION - Flatten camera outline, color purple, purple camera**
 - [ ] **MODIFICATION - Camera FOV translate to mm**
@@ -113,10 +113,10 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [ ] **CHARLES: Create LOD for other models and document how to do it**
 - [ ] **FEATURE - Implement LOD for all character models**
 - [ ] **FEATURE - Show where teleport to visually**
-- [ ] **FEATURE - Pose selector for character**
+- [X] **FEATURE - Pose selector for character**
 - [ ] FEATURE - Hand pose selector for character
-- [ ] **FEATURE - Character model selector for character**
-- [ ] **FEATURE - Object model selector for object**
+- [X] **FEATURE - Character model selector for character**
+- [X] **FEATURE - Object model selector for object**
 - [ ] FEATURE: new posing bone rotation system
 - [ ] FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it)
 - [ ] FEATURE - drop object to ground (or nearest floor object) somehow (from button press?)
