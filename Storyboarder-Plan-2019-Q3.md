@@ -5,37 +5,36 @@
 
 
 
+
 # TODO FOR VERSION 2.0
 
 List of features in rough order for a 2.0 release. Anything not in bold is nice to have.
 
 ### SB: 
+- [ ] **FEATURE: Help: Link to Youtube tutorials**
 - [x] **FEATURE: Playhead based timing**
 - [x] **FEATURE: Timeline icon**
-- [ ] **FEATURE: Help: Link to Youtube tutorials**
 
 ### SG:
 - [ ] **More objects in the object library (environmental and props [Object List](https://github.com/wonderunit/shot-generator-models/wiki/Objects))**
+- [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
+- [ ] **FEATURE: Export Shot list (need to check it but more or less done!)**
+- [ ] FEATURE: CHARACTER: posture modifier
+- [ ] FEATURE: CHARACTER: hand pose presets
 - [x] **BUG: Environment model doesn't include all objects** [#1716](https://github.com/wonderunit/storyboarder/issues/1716)
 - [x] **MODIFICATION: When adding objects or characters, make sure they are within the room**
 - [x] **MODIFICATION: When adding characters make sure they are rotated towards the camera**
 - [x] **FEATURE: Show room outline in top down view**
-- [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
 - [x] **FEATURE: Poses list should sort based on "importance"**
 - [x] **FEATURE/BUG: Hide QR code for posing until we fix it**
-- [ ] **FEATURE: Export Shot list (need to check it but more or less done!)**
-- [ ] FEATURE: CHARACTER: posture modifier
-- [ ] FEATURE: CHARACTER: hand pose presets
 
 ### VR:
-- [x] **FEATURE - Pose selector for character**
-- [x] **FEATURE - Character model selector for character**
-- [x] **FEATURE - Object model selector for object**
+- [ ] MODIFICATION: When changing a character model, should set the characters default height (male 1.8, female 1.6, teen male 1.6, teen female 1.5 (i think))
+- [ ] MODIFICATION: When changing an object model, set scale to 1
+
 - [ ] **FEATURE: Environment model to display in VR**
 - [ ] **FEATURE: selected object should appear purple emissive**
 - [ ] **BUG: When first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation**
-- [x] **BUG: Teleport (on quest if i walked away from start position, my teleport location is way off**
-- [x] **BUG - If adding a character in blank scene, cant select character**
 - [ ] **BUG - Bone colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.**
 - [ ] **MODIFICATION - Flatten camera outline, color purple, purple camera**
 - [ ] **MODIFICATION - Camera FOV translate to mm**
@@ -43,6 +42,11 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [ ] **FEATURE - Implement LOD for all character models**
 - [ ] **FEATURE - Show where teleport to visually**
 - [ ] FEATURE: implement IK in VR
+- [x] **FEATURE - Pose selector for character**
+- [x] **FEATURE - Character model selector for character**
+- [x] **FEATURE - Object model selector for object**
+- [x] **BUG: Teleport (on quest if i walked away from start position, my teleport location is way off**
+- [x] **BUG - If adding a character in blank scene, cant select character**
 
 # List of all product features/fixes
 
