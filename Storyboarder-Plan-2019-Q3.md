@@ -16,14 +16,14 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 
 ### SG:
 - [ ] **More objects in the object library (environmental and props [Object List](https://github.com/wonderunit/shot-generator-models/wiki/Objects))**
-- [ ] **BUG: Environment model doesn't include all objects** [#1716](https://github.com/wonderunit/storyboarder/issues/1716)
-- [ ] **MODIFICATION: When adding objects or characters, make sure they are within the room**
-- [ ] **MODIFICATION: When adding characters make sure they are rotated towards the camera**
-- [ ] **FEATURE: Show room outline in top down view**
+- [x] **BUG: Environment model doesn't include all objects** [#1716](https://github.com/wonderunit/storyboarder/issues/1716)
+- [x] **MODIFICATION: When adding objects or characters, make sure they are within the room**
+- [x] **MODIFICATION: When adding characters make sure they are rotated towards the camera**
+- [x] **FEATURE: Show room outline in top down view**
 - [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
 - [x] **FEATURE: Poses list should sort based on "importance"**
-- [ ] **FEATURE/BUG: Hide QR code for posing until we fix it**
-- [ ] **FEATURE: Export Shot list**
+- [x] **FEATURE/BUG: Hide QR code for posing until we fix it**
+- [ ] **FEATURE: Export Shot list (need to check it but more or less done!)**
 - [ ] FEATURE: CHARACTER: posture modifier
 - [ ] FEATURE: CHARACTER: hand pose presets
 
@@ -34,7 +34,7 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [ ] **FEATURE: Environment model to display in VR**
 - [ ] **FEATURE: selected object should appear purple emissive**
 - [ ] **BUG: When first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation**
-- [ ] **BUG: Teleport (on quest if i walked away from start position, my teleport location is way off**
+- [x] **BUG: Teleport (on quest if i walked away from start position, my teleport location is way off**
 - [x] **BUG - If adding a character in blank scene, cant select character**
 - [ ] **BUG - Bone colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.**
 - [ ] **MODIFICATION - Flatten camera outline, color purple, purple camera**
