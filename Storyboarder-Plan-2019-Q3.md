@@ -24,7 +24,7 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 ### VR:
 - [ ] MODIFICATION: When changing a character model, should set the characters default height (male 1.8, female 1.6, teen male 1.6, teen female 1.5 (i think))
 - [ ] MODIFICATION: When changing an object model, set scale to 1
-- [ ] **FEATURE: Environment model to display in VR**
+- [x] **FEATURE: Environment model to display in VR**
 - [ ] **FEATURE: selected object should appear purple emissive**
 - [ ] **BUG: When first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation**
 - [ ] **BUG - Bone colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.**
