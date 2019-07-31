@@ -22,14 +22,14 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [x] **FEATURE/BUG: Hide QR code for posing until we fix it**
 
 ### VR:
-- [ ] MODIFICATION: When changing a character model, should set the characters default height (male 1.8, female 1.6, teen male 1.6, teen female 1.5 (i think))
-- [ ] MODIFICATION: When changing an object model, set scale to 1
+- [x] MODIFICATION: When changing a character model, should set the characters default height (male 1.8, female 1.6, teen male 1.6, teen female 1.5 (i think))
+- [x] MODIFICATION: When changing an object model, set scale to 1
 - [x] **FEATURE: Environment model to display in VR**
 - [ ] **FEATURE: selected object should appear purple emissive**
 - [ ] **BUG: When first starting up, initial rotation is wrong teleport rotation should compensate for hmd rotation**
 - [ ] **BUG - Bone colors sometimes stick when hovering while posing. Should reset all other bone colors on hover.**
 - [ ] **MODIFICATION - Flatten camera outline, color purple, purple camera**
-- [ ] **MODIFICATION - Camera FOV translate to mm**
+- [x] **MODIFICATION - Camera FOV translate to mm**
 - [ ] **CHARLES: Create LOD for other models and document how to do it**
 - [ ] **FEATURE - Implement LOD for all character models**
 - [ ] **FEATURE - Show where teleport to visually**
