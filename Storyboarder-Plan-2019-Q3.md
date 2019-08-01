@@ -22,6 +22,7 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [x] **FEATURE/BUG: Hide QR code for posing until we fix it**
 
 ### VR:
+- [ ] Revised BonesHelper: GPU picking for selection, fast rendering for cones
 - [x] MODIFICATION: When changing a character model, should set the characters default height (male 1.8, female 1.6, teen male 1.6, teen female 1.5 (i think))
 - [x] MODIFICATION: When changing an object model, set scale to 1
 - [x] **FEATURE: Environment model to display in VR**
