@@ -32,7 +32,7 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [x] **MODIFICATION - Camera FOV translate to mm**
 - [ ] **CHARLES: Create LOD for other models and document how to do it**
 - [ ] **FEATURE - Implement LOD for all character models**
-- [ ] **FEATURE - Show where teleport to visually**
+- [x] **FEATURE - Show where teleport to visually**
 - [ ] FEATURE: implement IK in VR
 - [ ] FEATURE: Multiple headsets in same scene
 - [x] **FEATURE - Pose selector for character**
