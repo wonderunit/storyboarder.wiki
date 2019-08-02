@@ -1,3 +1,6 @@
+- [ ] xr: update icons for changing properties
+- [ ] property icons are squished
+
 # TODO FOR VERSION 2.0
 
 List of features in rough order for a 2.0 release. Anything not in bold is nice to have.
