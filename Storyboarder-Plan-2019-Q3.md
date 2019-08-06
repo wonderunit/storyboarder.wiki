@@ -11,6 +11,7 @@ List of features in rough order for a 2.0 release. Anything not in bold is nice 
 - [x] **FEATURE: Timeline icon**
 
 ### SG:
+- [ ] **Camera height s/b meters https://github.com/wonderunit/storyboarder/issues/1753**
 - [ ] **More objects in the object library (environmental and props [Object List](https://github.com/wonderunit/shot-generator-models/wiki/Objects))**
 - [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
 - [ ] **FEATURE: Export Shot list (need to check it but more or less done!)**
