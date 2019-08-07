@@ -12,20 +12,22 @@
 - [ ] TECH: Make the VR feature of Storyboarder solid and high frame rate.
 - [ ] Make the synopses for the EXPLORERS movie solid.
 - [ ] Storyboard the movie, shot for shot, in VR / Shot Generator based on the synopses.
-  - [ ] * Show / Get Feedback / Make Revisions Boards
+  - [ ] * Show / Get Feedback / Make Revisions to Boards
 - [ ] Based on the completed storyboards, transcribe a complete script.
-  - [ ] * Show / Get Feedback / Make Revisions Script
+  - [ ] * Show / Get Feedback / Make Revisions to Script
 - [ ] Send script to casting directors.
 - [ ] Cast the EXPLORERS movie.
-- [ ] Record table read EXPLORERS script with cast and sync boards to create animatic
-  - [ ] * Show / Get Feedback / Make Revisions animatic
+- [ ] Record table read EXPLORERS script with cast
+- [ ] Sync boards with table reading recording to create animatic
+  - [ ] * Show / Get Feedback / Make Revisions to Animatic
 - [ ] TECH: Make sure shot list server works, production tool, and slater.
+- [ ] Secure a studio warehouse to shoot ProtoProduction
 - [ ] Shoot a test version of the movie (ProtoProduction)
 - [ ] Edit test version
 - [ ] Score test version
-  - [ ] * Show / Get Feedback / Make Revisions ProtoProduction
+  - [ ] * Show / Get Feedback / Make Revisions to ProtoProduction
 
-## WONDER UNIT AND STORYBOARDER MARKETING
+## MARKETING: WONDER UNIT AND STORYBOARDER
 
 - [ ] Make a video that concisely explains what Storyboarder is.
 - [ ] Update the website to showcase what Storyboarder is now.
@@ -33,6 +35,7 @@
 - [ ] Update the website to showcase what Wonder Unit is and what it will become.
 - [ ] Apply for the Knight Grant. I want to win it, even if it is small.
 - [ ] Send an email out to all the Storyboarder people.
+- [ ] Get press about Storyboarder and Wonder Unit.
 
 ## BUSINESS INVESTMENT
 
@@ -75,16 +78,16 @@
 ```
 1. Make case that it fits in
 2. Setup slow
-3. api hook up
-4. buttons for interoperation
+3. buttons for interoperation / clap mechanism
+4. api hook up
 ```
 
 ## TEAMBUILDING
 
 Who is on my dream team? Who do i need to become successful and who is standing in my way?
 
-- [ ] Engineering
 - [ ] Story Development
+- [ ] Engineering
 - [ ] Creative Trust
 - [ ] Production
 - [ ] Business Operations / Sales
