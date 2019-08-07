@@ -1,0 +1,74 @@
+## HIGH LEVEL OPERATIONS
+
+- [ ] Develop, Iterate, Produce Stories
+- [ ] Create Tools and Processes that Aid Creativity
+- [ ] Hire the best creative talent
+- [ ] We need to be trying more things - and learning
+
+## EXPLORERS PRODUCTION
+
+- [ ] TECH: Make the VR feature of Storyboarder solid and high frame rate.
+- [ ] Make the synopses for the EXPLORERS movie solid.
+- [ ] Storyboard the movie, shot for shot, in VR / Shot Generator based on the synopses.
+- [ ] * Show / Get Feedback / Make Revisions Boards
+- [ ] Based on the completed storyboards, transcribe a complete script.
+- [ ] * Show / Get Feedback / Make Revisions Script
+- [ ] Send script to casting directors.
+- [ ] Cast the EXPLORERS movie.
+- [ ] Record table read EXPLORERS script with cast and sync boards to create animatic
+- [ ] * Show / Get Feedback / Make Revisions animatic
+- [ ] TECH: Make sure shot list server works, production tool, and slater.
+- [ ] Shoot a test version of the movie (ProtoProduction)
+- [ ] Edit test version
+- [ ] Score test version
+- [ ] * Show / Get Feedback / Make Revisions animatic
+
+## WONDER UNIT AND STORYBOARDER MARKETING
+
+- [ ] Make a video that concisely explains what Storyboarder is.
+- [ ] Update the website to showcase what Storyboarder is now.
+- [ ] Remove shit talking on the site and on my bio.
+- [ ] Update the website to showcase what Wonder Unit is and what it will become.
+- [ ] Apply for the Knight Grant. I want to win it, even if it is small.
+- [ ] Send an email out to all the Storyboarder people.
+
+## BUSINESS INVESTMENT
+
+- [ ] Deck complete
+- [ ] Meetings with potential investors
+- [ ] Short term financing
+- [ ] Get a big studio / telecom to finance an off the reservation studio
+
+## TOOL / TECHNOLOGY / ENGINEERING
+
+### 1. STORYBOARDER
+
+    #1 xr performance should be good
+      gpu selection
+      rewrite of how bone selector works
+    #2 features
+      arttu:
+
+      eric:
+        sort pose presets
+        shot-list
+      vlad:
+        xr-fixes
+        bone fixes
+
+    #3 make a release
+      make a release
+
+### 2. SHOT LIST SERVER
+
+### 3. SLATER (SMART CLAPPERBOARD)
+
+## TEAMBUILDING
+
+Who is on my dream team? Who do i need to become successful and who is standing in my way?
+
+- [ ] Engineering
+- [ ] Story Development
+- [ ] Creative Trust
+- [ ] Production
+- [ ] Business Operations / Sales
