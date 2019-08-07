@@ -12,18 +12,18 @@
 - [ ] TECH: Make the VR feature of Storyboarder solid and high frame rate.
 - [ ] Make the synopses for the EXPLORERS movie solid.
 - [ ] Storyboard the movie, shot for shot, in VR / Shot Generator based on the synopses.
-- [ ] * Show / Get Feedback / Make Revisions Boards
+  - [ ] * Show / Get Feedback / Make Revisions Boards
 - [ ] Based on the completed storyboards, transcribe a complete script.
-- [ ] * Show / Get Feedback / Make Revisions Script
+  - [ ] * Show / Get Feedback / Make Revisions Script
 - [ ] Send script to casting directors.
 - [ ] Cast the EXPLORERS movie.
 - [ ] Record table read EXPLORERS script with cast and sync boards to create animatic
-- [ ] * Show / Get Feedback / Make Revisions animatic
+  - [ ] * Show / Get Feedback / Make Revisions animatic
 - [ ] TECH: Make sure shot list server works, production tool, and slater.
 - [ ] Shoot a test version of the movie (ProtoProduction)
 - [ ] Edit test version
 - [ ] Score test version
-- [ ] * Show / Get Feedback / Make Revisions animatic
+  - [ ] * Show / Get Feedback / Make Revisions ProtoProduction
 
 ## WONDER UNIT AND STORYBOARDER MARKETING
 
@@ -45,25 +45,39 @@
 
 ### 1. STORYBOARDER
 
-    #1 xr performance should be good
-      gpu selection
-      rewrite of how bone selector works
-    #2 features
-      arttu:
-
-      eric:
-        sort pose presets
-        shot-list
-      vlad:
-        xr-fixes
-        bone fixes
-
-    #3 make a release
-      make a release
+```
+  #1 xr performance should be good
+    gpu selection
+    rewrite of how bone selector works
+  #2 features
+    arttu:
+    eric:
+      sort pose presets
+      shot-list
+    vlad:
+      xr-fixes
+      bone fixes
+  #3 make a release
+    make a release
+```
 
 ### 2. SHOT LIST SERVER
 
+```
+1. Make prototype that imports shotlist from Storyboarder
+2. Ability to schedule a shoot
+3. Visualizations and operations for shooting
+4. API for Slater
+```
+
 ### 3. SLATER (SMART CLAPPERBOARD)
+
+```
+1. Make case that it fits in
+2. Setup slow
+3. api hook up
+4. buttons for interoperation
+```
 
 ## TEAMBUILDING
 
