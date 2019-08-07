@@ -1,9 +1,11 @@
 ## HIGH LEVEL OPERATIONS
 
+- [ ] Brainstorm blue sky story ideas to explore
 - [ ] Develop, Iterate, Produce Stories
 - [ ] Create Tools and Processes that Aid Creativity
 - [ ] Hire the best creative talent
-- [ ] We need to be trying more things - and learning
+- [ ] Secure investment to grow
+- [ ] Sell movies
 
 ## EXPLORERS PRODUCTION
 
