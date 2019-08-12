@@ -1,7 +1,9 @@
 ## HIGH LEVEL OPERATIONS
 
 - [ ] Brainstorm blue sky story ideas to explore
+  - [ ] write all the story ideas in one place: explorers, dreamers, robot, soraya, idris, 
 - [ ] Develop, Iterate, Produce Stories
+  - [ ] outline process with the creative risk / cost graph
 - [ ] Create Tools and Processes that Aid Creativity
 - [ ] Hire the best creative talent
 - [ ] Secure investment to grow
@@ -33,6 +35,7 @@
 - [ ] Update the website to showcase what Storyboarder is now.
 - [ ] Remove shit talking on the site and on my bio.
 - [ ] Update the website to showcase what Wonder Unit is and what it will become.
+- [ ] Recreate some famous movie scenes and do a side by side video with download.
 - [ ] Apply for the Knight Grant. I want to win it, even if it is small.
 - [ ] Send an email out to all the Storyboarder people.
 - [ ] Get press about Storyboarder and Wonder Unit.
@@ -44,7 +47,7 @@
 - [ ] Short term financing
 - [ ] Get a big studio / telecom to finance an off the reservation studio
 
-## TOOL / TECHNOLOGY / ENGINEERING
+## TOOLS / TECHNOLOGY / ENGINEERING
 
 ### 1. STORYBOARDER
 
@@ -52,12 +55,28 @@
   #1 xr performance should be good
     gpu selection
     rewrite of how bone selector works
+      still need to profile why it is slow and define what needs to be recreated
   #2 features
+    charles:
+      model:
+        baby
+        child
+        horse
+        cat
+        desk
+        ottoman
+      lod models to arttu
     arttu:
+      implement log models
     eric:
+      teleport
+      best way to send back
+      figure out why framerate is slow
       sort pose presets
       shot-list
     vlad:
+      why does a custom character not import properly?
+      figure out why framerate is slow on ik model
       xr-fixes
       bone fixes
   #3 make a release
