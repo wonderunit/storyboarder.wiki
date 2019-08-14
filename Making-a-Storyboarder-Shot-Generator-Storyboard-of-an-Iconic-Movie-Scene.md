@@ -12,7 +12,7 @@ Your mission, should you choose to accept it, is to take a specific existing ico
 
 ### Why?
 
-* People that see the iconic scene and storyboard sequence side-by-side will see immediately how Storyboarder is useful in creating scenes.
+* People that see the iconic scene and your storyboard sequence side-by-side will see immediately how Storyboarder is useful in creating scenes.
 * It will show just how easy it is to create a scene in VR.
 * It will show us (Wonder Unit) what we need to do to make Storyboarder more easy to use.
 * It will show us what additional 3D props we need to create.
