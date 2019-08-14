@@ -58,17 +58,10 @@
       still need to profile why it is slow and define what needs to be recreated
   #2 features
     charles:
-      model:
-        baby
-        child
-        horse
-        cat
-        desk
-        ottoman
-      lod models to arttu
+      model: props
     arttu:
-      implement log models
     eric:
+      new xr
       teleport
       best way to send back
       figure out why framerate is slow
