@@ -2,11 +2,17 @@
 
 ### Objective:
 
-Your mission is to take a specific existing iconic movie scene and recreate it, shot for shot using Storyboarder Shot Generator and Shot Generator VR. The end result should be a timed sequence that tracks exactly to the iconic movie scene.
+Your mission, should you choose to accept it, is to take a specific existing iconic movie scene and recreate it, shot for shot using Storyboarder Shot Generator and Shot Generator VR. The end result should be a timed sequence that tracks exactly to the iconic movie scene.
+
+### Requirements:
+
+* Storyboarder running on a computer
+* Oculus Quest
+* A human brain
 
 ### Why?
 
-* People that see the boards and scene - side-by-side will see immediately how Storyboarder is useful in creating scenes.
+* People that see the iconic scene and storyboard sequence side-by-side will see immediately how Storyboarder is useful in creating scenes.
 * It will show just how easy it is to create a scene in VR.
 * It will show us (Wonder Unit) what we need to do to make Storyboarder more easy to use.
 * It will show us what additional 3D props we need to create.
@@ -17,7 +23,9 @@ You are not making an animation, or a movie, you are making a storyboard sequenc
 
 Separately, only add boards if you really need to. Start by creating a board for each shot. Often times, when you are boarding digitally, you will want to "animate" a scene. You will add tons of extra boards to animate a camera move, or a character moving. You only need important key frames! Often, one board per shot is good enough if the camera doesn't move. If a camera pans, you need 2 boards: in and out. If the camera moves, you might need more boards. If a character moves from one mark to another, you might need to insert another board. Basically, if you need another board for a shot, there should be a really good reason! 
 
-Lastly, you don't need to worry about lighting. Even though lighting exists in Shot Generator, it's not important for this task.
+You don't need to worry about lighting. Even though lighting exists in Shot Generator, it's not important for this task.
+
+Lastly, this should feel fairly easy. It shouldn't feel like a chore. If it does, there's probably something we need to change about Storyboarder to make the process easier. Please let me know if you have any ideas for changes.
 
 ## Getting Started: Familiarize yourself in VR
 
@@ -133,3 +141,7 @@ For the first 10 minutes, just mess around in VR and learn how the controls in V
 3. Add dialogue text in sidebar where appropriate.
 4. Press play. Does it match up well to the original scene? I hope so!
 5. Then you can export an animated gif or a video of the scene!
+
+# You're the best!
+
+Send me your scene and let me know how we could change Storyboarder to make the process easier!!! If you have any questions, email me at charles@wonderunit.com or text me at 917-696-5465. Thanks!
