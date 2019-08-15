@@ -4,6 +4,8 @@
 
 Your mission, should you choose to accept it, is to take a specific existing iconic movie scene and recreate it, shot for shot using Storyboarder Shot Generator and Shot Generator VR. The end result should be a timed sequence that tracks exactly to the iconic movie scene.
 
+Iconic movie scenes: https://github.com/wonderunit/storyboarder/wiki/Iconic-Movie-Scenes
+
 ### Requirements:
 
 * Storyboarder running on a computer
