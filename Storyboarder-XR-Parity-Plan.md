@@ -1,0 +1,16 @@
+- [ ] Implement room
+- [ ] Mini mode
+- [ ] Custom models
+- [ ] Custom characters
+- [ ] Custom environments
+- [ ] Teleportation
+- [ ] Initialize view behind active camera
+- [ ] Fix Objects Material
+- [ ] GPU picking
+- [ ] Object dragging constrain bug
+- [ ] bone helper highlight
+- [ ] select with grip
+- [ ] implement virtual camera with optimizations
+- [ ] implement lights
+- [ ] implement gui
+- [ ] send back model, model changes, multi user?
