@@ -46,5 +46,5 @@ Everytime the constrain happens, it rotates the object around. I think the math 
 ```
 maybe lights shouldnt effect the scene?
 ```
-
+- [ ] undo/redo
 - [ ] send back model, model changes, multi user?
