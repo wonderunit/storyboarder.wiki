@@ -47,4 +47,5 @@ Everytime the constrain happens, it rotates the object around. I think the math 
 maybe lights shouldnt effect the scene?
 ```
 - [ ] undo/redo
+- [ ] cross-platform useGltf (pass the model name, but let useGltf determine how to load it from URL or file path depending on compile target)
 - [ ] send back model, model changes, multi user?
