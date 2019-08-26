@@ -76,6 +76,6 @@ In the short term, we are getting ready to shoot our first proto-film. This will
 
 As we move forward, we need people to join our team: writers, engineers, artists, curious tinkerers, square pegs in round holes. We will need advocates and advisors: people to review our processes, give feedback on stories, proto-films, and crazy ideas.
 
-We may need to raise money for the actual production, but this idea is likely too innovative for venture capitalists to understand and will likely be too late once they receive the social proof. No big deal. We just need one irrational billionaire. 
+We may need to raise money for the actual production, but this idea is likely too innovative for venture capitalists to understand and will likely be too late once they receive the social proof. No big deal. We just need one eccentric billionaire. 
 
 **Does this sound crazy to you? Are you crazy enough to join us?**
