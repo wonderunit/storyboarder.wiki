@@ -52,3 +52,4 @@ maybe lights shouldnt effect the scene?
 
 before shipping:
 - [ ] cleanup the old XR server
+- [ ] remove old files (controller vs sgcontroller)
