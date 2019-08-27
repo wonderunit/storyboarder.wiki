@@ -24,7 +24,9 @@ Gpu picking is needed for selecting posed characters
 But if the interaction manager detects that the GPU picker got the GUI, 
   it should then perform a raycast to it can get the UV coords of the intersection
 ```
-- [ ] Bone helper highlight
+- [ ] Character attributes (height, head, morph targets)
+- [ ] Object attributes (compare with express-xr line for line)
+- [x] Bone helper highlight
 - [ ] Implement room
 - [ ] Mini mode
 - [ ] Custom models
