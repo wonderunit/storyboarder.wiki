@@ -1,5 +1,5 @@
 - [ ] BUG: Should deselect if grip on nothing
-- [ ] Object dragging constrain bug - if i drag rotate and contrain and its not on an object, it will lock
+- [ ] Object dragging constrain bug - if i drag rotate and constrain and its not on an object, it will lock
 - [ ] BUG: if a long distance, the dragging of a character doesnt work
 - [ ] Implement GUI
 - [ ] Character attributes (height, head, morph targets)
@@ -16,11 +16,9 @@
 - [ ] cross-platform useGltf (pass the model name, but let useGltf determine how to load it from URL or file path depending on compile target)
 - [ ] send back model, model changes, multi user?
 
-- [x] Bone helper highlight
-
+Future 
 - [ ] Implement IK 
 - [ ] Implement Image type
-
 - [ ] SG: react-three-fiber
 - [ ] SG: Image type
 
