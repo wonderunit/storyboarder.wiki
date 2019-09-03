@@ -13,13 +13,13 @@
 - [ ] Fix Objects Material
 - [ ] Implement lights
 - [ ] Undo / Redo
-- [ ] cross-platform useGltf (pass the model name, but let useGltf determine how to load it from URL or file path depending on compile target)
 - [ ] send back model, model changes, multi user?
 
 Future 
 - [ ] Implement IK 
 - [ ] Implement Image type
 - [ ] SG: react-three-fiber
+  - [ ] cross-platform useGltf (pass the model name, but let useGltf determine how to load it from URL or file path depending on compile target)
 - [ ] SG: Image type
 
 before shipping:
