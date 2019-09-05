@@ -3,7 +3,7 @@
 - [ ] BUG: gpu picker doesnt work on objects half the time - super annoying
 - [ ] Object dragging constrain bug - if i drag rotate and constrain and its "ray" is not on an object, it will lock
 - [ ] Implement GUI
-- [ ] Character attributes (height, head, morph targets)
+- [x] Character attributes (height, head, morph targets)
 - [ ] Object attributes (compare with express-xr line for line)
 - [ ] Implement room
 - [ ] Custom models
