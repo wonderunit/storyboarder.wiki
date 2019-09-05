@@ -1,4 +1,6 @@
-- [x] BUG: Should deselect if grip on nothing
+- [ ] BUG: bones helper bones not show the correct height of a bone: example: make a tall and short character, switch between them. the bones will be too long or too short.
+- [ ] BUG: if you delete a character the bones helper will go away forever.
+- [ ] BUG: gpu picker doesnt work on objects half the time - super annoying
 - [ ] Object dragging constrain bug - if i drag rotate and constrain and its "ray" is not on an object, it will lock
 - [ ] Implement GUI
 - [ ] Character attributes (height, head, morph targets)
