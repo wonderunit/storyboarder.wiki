@@ -1,6 +1,5 @@
 - [x] BUG: Should deselect if grip on nothing
 - [ ] Object dragging constrain bug - if i drag rotate and constrain and its "ray" is not on an object, it will lock
-- [ ] BUG: if a long distance, the dragging of a character doesnt work
 - [ ] Implement GUI
 - [ ] Character attributes (height, head, morph targets)
 - [ ] Object attributes (compare with express-xr line for line)
