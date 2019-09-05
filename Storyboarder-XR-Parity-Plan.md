@@ -16,6 +16,7 @@
 - [ ] Implement lights
 - [ ] Undo / Redo
 - [ ] send back model, model changes, multi user?
+- [ ] sound
 
 Future 
 - [ ] Implement IK 
