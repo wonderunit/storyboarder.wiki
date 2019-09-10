@@ -1,8 +1,13 @@
 - [ ] BUG: bones helper bones not show the correct height of a bone: example: make a tall and short character, switch between them. the bones will be too long or too short. [#1784](https://github.com/wonderunit/storyboarder/issues/1784)
 - [ ] BUG: if you delete a character the bones helper will go away forever.
 - [ ] BUG: gpu picker doesnt work on objects half the time - super annoying
+- [ ] GPU picker: ability to exclude child objects from recursive picking
 - [x] Set fog color to background color
 - [ ] Object dragging constrain bug - if i drag rotate and constrain and its "ray" drifts away from an object, app will crash
+- [ ] preloader: load scene assets, present to artist when ready
+- [ ] UI: helper code to create objects by object type
+- [ ] prevent bone posing in mini mode
+- [ ] use toon shader again
 - [ ] Implement GUI
 - [x] Character attributes (height, head, morph targets)
 - [ ] Object attributes (compare with express-xr line-for-line)
