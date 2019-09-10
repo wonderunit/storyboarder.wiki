@@ -8,6 +8,12 @@
 - [ ] UI: helper code to create objects by object type
 - [ ] prevent bone posing in mini mode
 - [ ] use toon shader again
+- [ ] ground doesn't render in browser
+- [ ] room doesn't render in browser
+- [ ] virtual camera: doesn't show room
+- [ ] virtual camera: doesn't have border
+- [ ] virtual camera: bug when seen from reverse/selfie?
+- [ ] bones helper: extra bones? test w/ custom character?
 - [ ] Implement GUI
 - [x] Character attributes (height, head, morph targets)
 - [ ] Object attributes (compare with express-xr line-for-line)
