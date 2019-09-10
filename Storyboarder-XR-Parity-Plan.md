@@ -1,4 +1,4 @@
-- [ ] BUG: bones helper bones not show the correct height of a bone: example: make a tall and short character, switch between them. the bones will be too long or too short.
+- [ ] BUG: bones helper bones not show the correct height of a bone: example: make a tall and short character, switch between them. the bones will be too long or too short. [#1784](https://github.com/wonderunit/storyboarder/issues/1784)
 - [ ] BUG: if you delete a character the bones helper will go away forever.
 - [ ] BUG: gpu picker doesnt work on objects half the time - super annoying
 - [x] Set fog color to background color
