@@ -14,7 +14,7 @@
 - [x] Implement virtual camera
 - [ ] Fix Objects Material
 - [ ] Implement lights
-- [ ] Undo / Redo
+- [ ] Undo / Redo (buttons on right-hand controller)
 - [ ] send back model, model changes, multi user?
 - [ ] sound
 - [ ] Catch errors in model loading and handle, report to artist
