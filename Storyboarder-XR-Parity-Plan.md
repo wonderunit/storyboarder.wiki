@@ -1,17 +1,14 @@
-- [ ] BUG: bones helper bones not show the correct height of a bone: example: make a tall and short character, switch between them. the bones will be too long or too short. [#1784](https://github.com/wonderunit/storyboarder/issues/1784)
-- [ ] BUG: gpu picker doesnt work on objects half the time - super annoying
-- [ ] BUG: if you delete a character the bones helper will go away forever.
-- [ ] GPU picker: ability to exclude child objects from recursive picking
-- [ ] Object dragging constrain bug - if i drag rotate and constrain and its "ray" drifts away from an object, app will crash
-- [ ] preloader: load scene assets, present to artist when ready
-- [ ] UI: helper code to create objects by object type
-- [ ] prevent bone posing in mini mode
+- [ ] 2D BEFORE VR: shit is fuuuuuuuucked. makes tons of stats. doesnt show the ground. fps 5fps. super not good.
 - [ ] ground doesn't render in browser
 - [ ] room doesn't render in browser
+- [ ] preloader: load scene assets, present to artist when ready
+- [ ] BUG: if you delete a character the bones helper will go away forever.
+- [ ] GPU picker: ability to exclude child objects from recursive picking
+- [ ] UI: helper code to create objects by object type
+- [ ] bones helper: extra bones? test w/ custom character?
 - [ ] virtual camera: doesn't show room
 - [ ] virtual camera: doesn't have border
 - [ ] virtual camera: bug when seen from reverse/selfie?
-- [ ] bones helper: extra bones? test w/ custom character?
 - [ ] Implement GUI
 - [ ] Object attributes (compare with express-xr line-for-line)
 - [ ] Implement lights
@@ -29,6 +26,10 @@
 - [x] send back model, model changes
 - [x] Fix Objects Material
 - [x] use toon shader again
+- [x] BUG: bones helper bones not show the correct height of a bone: example: make a tall and short character, switch between them. the bones will be too long or too short. [#1784](https://github.com/wonderunit/storyboarder/issues/1784)
+- [x] DONT DO: prevent bone posing in mini mode **ACTUALLY THIS IS OK I LIKE IT**
+- [x] BUG: gpu picker doesnt work on objects half the time - super annoying
+- [x] Object dragging constrain bug - if i drag rotate and constrain and its "ray" drifts away from an object, app will crash
 
 Future 
 - [ ] Implement IK 
