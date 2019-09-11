@@ -1,19 +1,18 @@
-- [ ] 2D BEFORE VR: shit is fuuuuuuuucked. makes tons of stats. doesnt show the ground. fps 5fps. super not good.
-- [ ] ground doesn't render in browser
-- [ ] room doesn't render in browser
+- [ ] BUG: rstats multiple, rewrite loader
+- [ ] BUG: use-interaction-manager called multiple times
 - [ ] preloader: load scene assets, present to artist when ready
-- [ ] BUG: if you delete a character the bones helper will go away forever.
-- [ ] GPU picker: ability to exclude child objects from recursive picking
+- [ ] sound
+- [ ] Undo / Redo (buttons on right-hand controller)
 - [ ] UI: helper code to create objects by object type
+- [ ] GPU picker: ability to exclude child objects from recursive picking
 - [ ] bones helper: extra bones? test w/ custom character?
 - [ ] virtual camera: doesn't show room
 - [ ] virtual camera: doesn't have border
 - [ ] virtual camera: bug when seen from reverse/selfie?
 - [ ] Implement GUI
+- [ ] BUG: if you delete a character the bones helper will go away forever.
 - [ ] Object attributes (compare with express-xr line-for-line)
 - [ ] Implement lights
-- [ ] Undo / Redo (buttons on right-hand controller)
-- [ ] sound
 - [ ] Catch errors in model loading and handle, report to artist
 - [x] Character attributes (height, head, morph targets)
 - [x] Set fog color to background color
@@ -30,6 +29,9 @@
 - [x] DONT DO: prevent bone posing in mini mode **ACTUALLY THIS IS OK I LIKE IT**
 - [x] BUG: gpu picker doesnt work on objects half the time - super annoying
 - [x] Object dragging constrain bug - if i drag rotate and constrain and its "ray" drifts away from an object, app will crash
+- [x] 2D BEFORE VR: shit is fuuuuuuuucked. makes tons of stats. doesnt show the ground. fps 5fps. super not good.
+- [x] ground doesn't render in browser
+- [x] room doesn't render in browser
 
 Future 
 - [ ] Implement IK 
