@@ -1,12 +1,12 @@
 ### MAIN DRONE:
 
-the purpose of this sound is to let you know where the action is. you can walk around the set and you will always know where you should be looking.
+* the purpose of this sound is to let you know where the action is. you can walk around the set and you will always know where you should be looking.
 
-location: currently its at 0,2,0 but we should actually probably place it 2 meters in front of the active camera.
+* location: currently its at 0,2,0 but we should actually probably place it 2 meters in front of the active camera.
 
-loop.
+* loop.
 
-should have full timbre, not very melodic. i think of the sound like an orchestra tuning/warming up. but now that i think about it, they are usually warming up on a c.
+* should have full timbre, not very melodic. i think of the sound like an orchestra tuning/warming up. but now that i think about it, they are usually warming up on a c.
 
 
 ### EVENTS:
@@ -66,15 +66,19 @@ should have full timbre, not very melodic. i think of the sound like an orchestr
 
 ### Notes on xr sound design:
 
-  sounds can add richness but it is important to avoid being too much
+* sounds can add richness but it is important to avoid being too much
 
-  simple
-  non chromatic
+* simple
 
-  idea: sequence step progression
+* too much character means too repetitive
 
-  play/fun:
+* idea: sequence step progression
+
+* play/fun:
     
+```
+Controllers
     events that happen based on controller movement
-    threshold
-    attack speed sets volume
+    trigger event on movement threshold above a certain rate
+    movement speed trigger events sets volume
+```
