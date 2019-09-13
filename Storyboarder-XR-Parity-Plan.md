@@ -1,18 +1,11 @@
-- [ ] BUG: rstats multiple, rewrite loader
-- [ ] BUG: use-interaction-manager called multiple times
 - [ ] preloader: load scene assets, present to artist when ready
 - [ ] sound
 - [ ] Undo / Redo (buttons on right-hand controller)
-- [ ] UI: helper code to create objects by object type
-- [ ] GPU picker: ability to exclude child objects from recursive picking
-- [ ] bones helper: extra bones? test w/ custom character?
-- [ ] virtual camera: doesn't show room
-- [ ] virtual camera: doesn't have border
-- [ ] virtual camera: bug when seen from reverse/selfie?
-- [ ] Implement GUI
-- [ ] BUG: if you delete a character the bones helper will go away forever.
-- [ ] Object attributes (compare with express-xr line-for-line)
 - [ ] Implement lights
+- [ ] Implement GUI
+- [ ] UI: helper code to create objects by object type
+- [ ] Object attributes (compare with express-xr line-for-line)
+- [ ] BUG: if you delete a character the bones helper will go away forever.
 - [ ] Catch errors in model loading and handle, report to artist
 - [x] Character attributes (height, head, morph targets)
 - [x] Set fog color to background color
@@ -32,6 +25,13 @@
 - [x] 2D BEFORE VR: shit is fuuuuuuuucked. makes tons of stats. doesnt show the ground. fps 5fps. super not good.
 - [x] ground doesn't render in browser
 - [x] room doesn't render in browser
+- [x] BUG: rstats multiple, rewrite loader
+- [x] BUG: use-interaction-manager called multiple times
+- [x] virtual camera: doesn't show room
+- [x] virtual camera: doesn't have border
+- [x] virtual camera: bug when seen from reverse/selfie?
+- [x] GPU picker: ability to exclude child objects from recursive picking
+- [x] bones helper: extra bones? test w/ custom character?
 
 Future 
 - [ ] Implement IK 
@@ -40,6 +40,7 @@ Future
   - [ ] cross-platform useGltf (pass the model name, but let useGltf determine how to load it from URL or file path depending on compile target)
 - [ ] SG: Image type
 - [ ] Multiuser
+- [ ] drop object to floor-ish
 
 before shipping:
 - [ ] cleanup the old XR server
