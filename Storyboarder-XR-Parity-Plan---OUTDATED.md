@@ -1,3 +1,7 @@
+# OUTDATED
+# REFER TO THIS PAGE NOW: https://github.com/wonderunit/storyboarder/wiki/Storyboarder-v1.14-TODO
+
+
 - [ ] MINIMODE: audio
 - [ ] MINIMODE: lights
 - [ ] BUG: constraint bug
