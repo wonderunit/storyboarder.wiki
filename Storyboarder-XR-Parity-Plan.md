@@ -1,12 +1,16 @@
+- [ ] MINIMODE: audio
+- [ ] MINIMODE: lights
+- [ ] BUG: constraint bug
+- [ ] camera and light objects should be emissive
+- [ ] BUG: if you delete a character the bones helper will go away forever.
+- [ ] Object attributes (compare with express-xr line-for-line)
 - [ ] preloader: load scene assets, present to artist when ready
 - [ ] sound
 - [ ] Undo / Redo (buttons on right-hand controller)
 - [ ] Implement lights
 - [ ] Implement GUI
-- [ ] UI: helper code to create objects by object type
-- [ ] Object attributes (compare with express-xr line-for-line)
-- [ ] BUG: if you delete a character the bones helper will go away forever.
 - [ ] Catch errors in model loading and handle, report to artist
+- [ ] help
 - [x] Character attributes (height, head, morph targets)
 - [x] Set fog color to background color
 - [x] Implement room
