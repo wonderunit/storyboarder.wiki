@@ -14,6 +14,7 @@
 **XR:**
 - [ ] CHARLES: Standardize colors: specifically the purple
 - [ ] CHARLES: Camera and Light objects should be emissive
+- [ ] CHARLES: Write script for help and have it recorded
 - [ ] ERIC: Sound
 - [ ] ERIC: MINIMODE: audio diminish?
 - [ ] ERIC: MINIMODE: lights multiply distance and intensity by scale?
