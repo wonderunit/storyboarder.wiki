@@ -7,7 +7,7 @@
 
 **Shot Generator:**
 - [ ]  ERIC: BUG: add objects on 2nd camera 
-- [ ]  ERIC: Fix hostname/IP reporting (at least for VR)
+- [x]  ERIC: Fix hostname/IP reporting (at least for VR)
 - [ ]  ERIC: new outline code. (it fixes some empty spaces)
 - [ ]  CHARLES: More objects in the object library (environmental and props Object List)
 
