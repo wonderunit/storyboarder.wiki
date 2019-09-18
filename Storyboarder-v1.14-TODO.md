@@ -15,10 +15,10 @@
 - [ ] CHARLES: Standardize colors: specifically the purple
 - [ ] CHARLES: Camera and Light objects should be emissive
 - [ ] CHARLES: Write script for help and have it recorded
-- [ ] ERIC: Sound
+- [x] ERIC: Sound
 - [ ] ERIC: MINIMODE: audio diminish?
 - [ ] ERIC: MINIMODE: lights multiply distance and intensity by scale?
-- [ ] ERIC: Undo / Redo (buttons on right-hand controller)
+- [x] ERIC: Undo / Redo (buttons on right-hand controller)
 - [ ] ERIC: Catch errors in model loading and handle, report to artist
 - [ ] ERIC: Object attributes (compare with express-xr line-for-line)
 - [ ] VLAD: BUG: constraint bug (happens reliably in minimode)
