@@ -19,7 +19,7 @@
 - [x] ERIC: MINIMODE: audio diminish?
 - [x] ERIC: MINIMODE: lights multiply distance and intensity by scale?
 - [x] ERIC: Undo / Redo (buttons on right-hand controller)
-- [ ] ERIC: Catch errors in model loading and handle, report to artist
+- [ ] ERIC: Catch errors in model loading and handle, don't need to report to artist
 - [x] ERIC: Object attributes (compare with express-xr line-for-line)
 - [ ] VLAD: BUG: constraint bug (happens reliably in minimode)
 - [ ] VLAD: function to drop object (object or character) to floor or other object
