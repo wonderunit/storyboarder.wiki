@@ -16,7 +16,7 @@
 - [ ] CHARLES: Camera and Light objects should be emissive
 - [ ] CHARLES: Write script for help and have it recorded
 - [x] ERIC: Sound
-- [ ] ERIC: MINIMODE: audio diminish?
+- [x] ERIC: MINIMODE: audio diminish?
 - [ ] ERIC: MINIMODE: lights multiply distance and intensity by scale?
 - [x] ERIC: Undo / Redo (buttons on right-hand controller)
 - [ ] ERIC: Catch errors in model loading and handle, report to artist
