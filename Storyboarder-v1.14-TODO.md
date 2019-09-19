@@ -20,7 +20,7 @@
 - [x] ERIC: MINIMODE: lights multiply distance and intensity by scale?
 - [x] ERIC: Undo / Redo (buttons on right-hand controller)
 - [ ] ERIC: Catch errors in model loading and handle, report to artist
-- [ ] ERIC: Object attributes (compare with express-xr line-for-line)
+- [x] ERIC: Object attributes (compare with express-xr line-for-line)
 - [ ] VLAD: BUG: constraint bug (happens reliably in minimode)
 - [ ] VLAD: function to drop object (object or character) to floor or other object
 - [ ] VLAD: Implement IK 
