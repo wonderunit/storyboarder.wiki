@@ -6,21 +6,20 @@
 - [ ] CHARLES: BUG: PDF Export aspect ratio is wrong
 
 **Shot Generator:**
+- [ ]  ERIC: Character rotation bug from XR
+- [ ]  ERIC: default bg color should be .9
 - [ ]  ERIC: BUG: add objects on 2nd camera 
-- [x]  ERIC: Fix hostname/IP reporting (at least for VR)
 - [ ]  ERIC: new outline code. (it fixes some empty spaces)
+- [ ]  ERIC: Make fog a setting
 - [ ]  CHARLES: More objects in the object library (environmental and props Object List)
+- [x]  ERIC: Fix hostname/IP reporting (at least for VR)
 
 **XR:**
 - [ ] CHARLES: Standardize colors: specifically the purple
 - [ ] CHARLES: Camera and Light objects should be emissive
 - [ ] CHARLES: Write script for help and have it recorded
-- [x] ERIC: Sound
-- [x] ERIC: MINIMODE: audio diminish?
-- [x] ERIC: MINIMODE: lights multiply distance and intensity by scale?
-- [x] ERIC: Undo / Redo (buttons on right-hand controller)
+- [ ] ERIC: Flip controller model for right hand
 - [ ] ERIC: Catch errors in model loading and handle, don't need to report to artist
-- [x] ERIC: Object attributes (compare with express-xr line-for-line)
 - [ ] VLAD: BUG: constraint bug (happens reliably in minimode)
 - [ ] VLAD: function to drop object (object or character) to floor or other object
 - [ ] VLAD: Implement IK 
@@ -29,6 +28,11 @@
 - [ ] ARTTU: BUG: Morph target index is wrong for skinny and muscular when sent back to SG
 - [ ] ARTTU: BUG: GUI Camera FOV is inverted when it's sent back to SG
 - [ ] ARTTU: help
+- [x] ERIC: Sound
+- [x] ERIC: MINIMODE: audio diminish?
+- [x] ERIC: MINIMODE: lights multiply distance and intensity by scale?
+- [x] ERIC: Undo / Redo (buttons on right-hand controller)
+- [x] ERIC: Object attributes (compare with express-xr line-for-line)
 
 **Before shipping:**
 - [ ] ERIC: cleanup the old XR server
