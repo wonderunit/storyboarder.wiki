@@ -10,7 +10,7 @@ To move an object, point at it, and hold down the trigger button to grab it. Mov
 
 ***
 
-Attached to one of your virtual controllers, you will see an interface. This interface allows you to add, duplicate, remove, and change properties of objects. Use the trigger button on your opposite controller to press buttons or drag sliders on the interface.
+Attached to one of your virtual controllers, you will see an interface. This interface allows you to add, duplicate, remove, and change properties of objects. Use the trigger button on the opposite controller to press buttons or drag sliders on the interface.
 
 ***
 
