@@ -30,4 +30,4 @@ To undo an action, press the A button on the right controller. To redo, press th
 
 ***
 
-When you're ready to save your scene, just take off your headset. Every change you've made has been transferred to your computer in Shot Generator, and is ready to be saved. On your computer, you can save your scene changes to a board, or insert a new board.
+When you're ready to save your scene, just take off your headset. Every change you've made has been transferred to your computer in Shot Generator, and is ready to be saved. On your computer, you can save your scene changes to a board, or insert them as a new board.
