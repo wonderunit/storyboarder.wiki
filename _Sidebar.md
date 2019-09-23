@@ -12,7 +12,7 @@
 [Creating a scene in VR](https://github.com/wonderunit/storyboarder/wiki/Making-a-Storyboarder-Shot-Generator-Storyboard-of-an-Iconic-Movie-Scene)<br />
 
 **Development Plan**<br />
-[Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-Plan-2019-Q3)<br />
+[Storyboarder Q3 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-Plan-2019-Q3)<br />
 [v1.14 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-v1.14-TODO)
 
 **About Wonder Unit**<br />
