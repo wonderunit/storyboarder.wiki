@@ -9,7 +9,6 @@
 - [ ]  ERIC: Character rotation bug from XR
 - [x]  ERIC: default bg color should be .9
 - [x]  ERIC: BUG: add objects on 2nd camera 
-- [ ]  ERIC: new outline code. (it fixes some empty spaces)
 - [ ]  ERIC: Make fog a setting
 - [ ]  CHARLES: More objects in the object library (environmental and props Object List)
 - [x]  ERIC: Fix hostname/IP reporting (at least for VR)
@@ -39,6 +38,7 @@
 - [ ] ERIC: remove old files (controller vs sgcontroller)
 
 Future 
+- [ ] ERIC: SG - new outline code. (it fixes some empty spaces)
 - [ ] Implement Image type
 - [ ] SG: react-three-fiber
   - [ ] cross-platform useGltf (pass the model name, but let useGltf determine how to load it from URL or file path depending on compile target)
