@@ -2,7 +2,7 @@
 
 **STORYBOARDER:**
 - [ ] ERIC: Make it so the fader also fades the shot generator image
-- [ ] ERIC: Rename light layer to reference layer
+- [x] ERIC: Rename light layer to reference layer
 - [ ] CHARLES: BUG: PDF Export aspect ratio is wrong
 
 **Shot Generator:**
