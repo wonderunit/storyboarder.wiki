@@ -31,3 +31,7 @@ To undo an action, press the A button on the right controller. To redo, press th
 ***
 
 When you're ready to save your scene, just take off your headset. Every change you've made has been transferred to your computer in Shot Generator, and is ready to be saved. On your computer, you can save your scene changes to the current board, or insert them as a new board.
+
+***
+
+One last thing: It's really important to have fun and play. Look at things from different angles. Put new cameras in weird spots. It's so easy to make changes that you should try anything. Walk around your scene. In VR, you have the time to meditate in the space and be thoughtful about your shots. We're really excited about what you come up with!
