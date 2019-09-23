@@ -1,4 +1,4 @@
-[Home](https://github.com/wonderunit/storyboarder/wiki)
+**[Home](https://github.com/wonderunit/storyboarder/wiki)**
 
 **Storyboarder Help**<br />
 [Previously Answered Questions](https://github.com/wonderunit/storyboarder/wiki/Previously-Answered-Questions)<br />
