@@ -2,17 +2,17 @@
 
 We are working to create a library of essential objects built into Storyboarder, and a secondary set of objects that can be downloaded by users. We would love people to contribute to our library of simple assets for other people to use.
 
-***
+You can view and download our existing model library which includes models that aren't included in storyboarder. They are free and open source under then MIT license, so feel free to download, make changes, and try making your own custom assets: https://github.com/wonderunit/shot-generator-models
 
-There are three types of custom 3d objects: 
+## There are three types of custom 3d objects: 
 
 * Objects (Static objects: chair, table, glass, tree, car)
 * Characters (Objects with bone structure, ie: human, dog, cat, etc.)
 * Environments (Single static object used for the environment: Room, City Block, Cave, Tunnel)
 
-***
+## Format: GLB
 
-**Format: GLB.** GLB is the binary form of GLTF (Graphics Library Transmission Format). It's a new, efficient, useable standard for 3D assets and scenes. In the case of the GLB form, it contains all the binary information (texture maps, etc.) in one file, compressed.
+GLB is the binary form of GLTF (Graphics Library Transmission Format). It's a new, efficient, useable standard for 3D assets and scenes. In the case of the GLB form, it contains all the binary information (texture maps, etc.) in one file, compressed.
 
 Most modern 3D programs export GLB files: Blender, Vectary, Autodesk 3ds Max (using Verge3D exporter), Autodesk Maya, Modo, Paint 3D, and Substance Painter.
 
@@ -24,9 +24,9 @@ Why don't we support importing of other formats like OBJ, COLLADA, FBX, etc.? Si
 
 **Quick note on using GLTF converters and downloaded models off the internet:** Don't expect good results. Working with 3D assets is not as simple as working with 2D images. There are often issues like scale, rotation, orientation, polygon count, unsupported properties, etc. So when you download a model off the internet, you almost always have to load it into a 3D editor and fix scale and rotation at the very least. In most cases, I have to rebuild the entire model. When I download a model, I assume that I am going to be spending at least 3 hours fixing it so that it works properly. Furthermore, when you use an online converter, you have to assume that the properties aren't going to be correct without a lot of parameter changing. Working with 3D assets is not easy.
 
-***
+## Visual Guidelines: 
 
-Visual Guidelines: We made specific visual choices in the design of our models: No color (Objects gray, Characters white, Environments dark gray), no elaborate detail, on characters: no faces to avoid being uncanny, no or little textural details.  
+We made specific visual choices in the design of our models: No color (Objects gray, Characters white, Environments dark gray), no elaborate detail, on characters: no faces to avoid being uncanny, no or little textural details.  
 
 We chose no color because when storyboarding, there is no need to define color to get your story ideas across. 
 
@@ -36,9 +36,7 @@ We chose no faces because having a face would make the character look creepy or 
 
 But these are just guidelines! You can do whatever you want! You can use full color with faces. You can use incredible detail in your models.
 
-***
-
-Technical Specifications:
+## Technical Specifications:
 
 **Scale:** 1 unit = 1 meter
 
