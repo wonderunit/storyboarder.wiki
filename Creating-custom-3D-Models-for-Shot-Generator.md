@@ -51,3 +51,7 @@ But these are just guidelines! You can do whatever you want! You can use full co
 **Hierarchy:** Keep the scene of the asset simple: Only the object you want to export. Make sure you don't have extra objects there. This means, delete camera and lights!
 
 **Apply modifiers on export.**
+
+## Feedback please!
+
+I would like to make this document better over time to make it easier for people to create their own 3D assets. So if you think there is something that should be added, please create an issue on Github and let us know!!! https://github.com/wonderunit/storyboarder/issues/new
