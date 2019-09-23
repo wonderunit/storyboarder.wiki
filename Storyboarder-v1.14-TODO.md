@@ -1,7 +1,7 @@
 - [ ] CHARLES: Renew Windows Certificate
 
 **STORYBOARDER:**
-- [ ] ERIC: Make it so the fader also fades the shot generator image
+- [x] ERIC: Make it so the fader also fades the shot generator image
 - [x] ERIC: Rename light layer to reference layer
 - [ ] CHARLES: BUG: PDF Export aspect ratio is wrong
 
