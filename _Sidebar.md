@@ -1,6 +1,7 @@
 **[Home](https://github.com/wonderunit/storyboarder/wiki)**
 
 **Storyboarder Help**<br />
+[What is Storyboarder?](https://github.com/wonderunit/storyboarder/wiki/What-is-Storyboarder%3F)<br />
 [Previously Answered Questions](https://github.com/wonderunit/storyboarder/wiki/Previously-Answered-Questions)<br />
 [Layers in Storyboarder](https://github.com/wonderunit/storyboarder/wiki/Layers-in-Storyboarder)<br />
 
