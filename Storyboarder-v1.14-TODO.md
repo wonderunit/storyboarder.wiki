@@ -6,7 +6,7 @@
 - [ ] CHARLES: BUG: PDF Export aspect ratio is wrong
 
 **Shot Generator:**
-- [ ]  ERIC: Character rotation bug from XR
+- [x]  ERIC: Character rotation bug from XR
 - [x]  ERIC: default bg color should be .9
 - [x]  ERIC: BUG: add objects on 2nd camera 
 - [ ]  ERIC: Make fog a setting
