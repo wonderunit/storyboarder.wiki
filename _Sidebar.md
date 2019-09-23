@@ -6,10 +6,10 @@
 
 **Shot Generator**<br />
 [How to use Shot Generator](https://github.com/wonderunit/storyboarder/wiki/Shot-Generator-Tutorial)<br />
-[Creating custom 3D Models for Shot Generator](https://github.com/wonderunit/storyboarder/wiki/Creating-custom-3D-Models-for-Shot-Generator)<br />
-
 [VR Help](https://github.com/wonderunit/storyboarder/wiki/Shot-Generator-VR-Help-Script)<br />
 [Creating a scene in VR](https://github.com/wonderunit/storyboarder/wiki/Making-a-Storyboarder-Shot-Generator-Storyboard-of-an-Iconic-Movie-Scene)<br />
+
+[Creating custom 3D Models for Shot Generator](https://github.com/wonderunit/storyboarder/wiki/Creating-custom-3D-Models-for-Shot-Generator)<br />
 
 **Development Plan**<br />
 [Storyboarder Q3 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-Plan-2019-Q3)<br />
