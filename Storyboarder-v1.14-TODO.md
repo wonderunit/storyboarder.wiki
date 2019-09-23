@@ -7,7 +7,7 @@
 
 **Shot Generator:**
 - [ ]  ERIC: Character rotation bug from XR
-- [ ]  ERIC: default bg color should be .9
+- [x]  ERIC: default bg color should be .9
 - [x]  ERIC: BUG: add objects on 2nd camera 
 - [ ]  ERIC: new outline code. (it fixes some empty spaces)
 - [ ]  ERIC: Make fog a setting
