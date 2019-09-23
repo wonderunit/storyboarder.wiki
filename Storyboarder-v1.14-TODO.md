@@ -18,7 +18,7 @@
 - [ ] CHARLES: Standardize colors: specifically the purple
 - [ ] CHARLES: Camera and Light objects should be emissive
 - [ ] CHARLES: Write script for help and have it recorded
-- [ ] ERIC: Flip controller model for right hand
+- [x] ERIC: Flip controller model for right hand
 - [x] ERIC: Catch errors in model loading and handle, don't need to report to artist
 - [ ] VLAD: BUG: constraint bug (happens reliably in minimode)
 - [ ] VLAD: function to drop object (object or character) to floor or other object
