@@ -17,6 +17,116 @@
 
 **XR:**
 - [ ] ERIC: BUG: In VR, When you exit VR, you can no longer re-enter vr without refresh.
+```disconnected {type: "disconnected", controller: T…E.VRController, target: T…E.VRController}
+SceneManagerXR.js:404 Uncaught TypeError: Cannot read property 'hand' of null
+    at SceneManagerXR.js:404
+    at Array.map (<anonymous>)
+    at SceneManagerXR.js:400
+    at renderWithHooks (react-reconciler.development.js:4921)
+    at updateFunctionComponent (react-reconciler.development.js:6610)
+    at beginWork (react-reconciler.development.js:7620)
+    at performUnitOfWork (react-reconciler.development.js:11295)
+    at workLoop (react-reconciler.development.js:11335)
+    at HTMLUnknownElement.callCallback (react-reconciler.development.js:2234)
+    at Object.invokeGuardedCallbackDev (react-reconciler.development.js:2284)
+(anonymous) @ SceneManagerXR.js:404
+(anonymous) @ SceneManagerXR.js:400
+renderWithHooks @ react-reconciler.development.js:4921
+updateFunctionComponent @ react-reconciler.development.js:6610
+beginWork @ react-reconciler.development.js:7620
+performUnitOfWork @ react-reconciler.development.js:11295
+workLoop @ react-reconciler.development.js:11335
+callCallback @ react-reconciler.development.js:2234
+invokeGuardedCallbackDev @ react-reconciler.development.js:2284
+invokeGuardedCallback @ react-reconciler.development.js:2337
+replayUnitOfWork @ react-reconciler.development.js:10561
+renderRoot @ react-reconciler.development.js:11451
+performWorkOnRoot @ react-reconciler.development.js:12325
+performWork @ react-reconciler.development.js:12237
+performSyncWork @ react-reconciler.development.js:12211
+requestWork @ react-reconciler.development.js:12080
+scheduleWork @ react-reconciler.development.js:11894
+dispatchAction @ react-reconciler.development.js:5582
+(anonymous) @ use-vr-controllers.js:74
+dispatchEvent @ three.module.js:172
+THREE.VRController.onGamepadDisconnect @ VRController.js:713
+THREE.VRController.update @ VRController.js:797
+(anonymous) @ use-vr-controllers.js:53
+(anonymous) @ index.js:58
+renderGl @ index.js:58
+(anonymous) @ index.js:642
+onAnimationFrame @ three.module.js:15190
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+requestAnimationFrame (async)
+onAnimationFrame @ three.module.js:15192
+react-reconciler.development.js:9100 The above error occurred in one of your React components:
+    in Unknown (created by ConnectFunction)
+    in ConnectFunction (created by SceneManagerXR)
+    in Provider (created by SceneManagerXR)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://fb.me/react-error-boundaries to learn more about error boundaries.```
 - [ ] CHARLES: Standardize colors: specifically the purple
 - [ ] CHARLES: Camera and Light objects should be emissive
 - [ ] CHARLES: Write script for help and have it recorded
