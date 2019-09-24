@@ -16,6 +16,7 @@
 - [x]  ERIC: Make fog a setting
 
 **XR:**
+- [ ] ERIC: BUG: In VR, When you exit VR, you can no longer re-enter vr without refresh.
 - [ ] CHARLES: Standardize colors: specifically the purple
 - [ ] CHARLES: Camera and Light objects should be emissive
 - [ ] CHARLES: Write script for help and have it recorded
