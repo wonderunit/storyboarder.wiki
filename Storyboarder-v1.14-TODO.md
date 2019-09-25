@@ -55,6 +55,7 @@ SceneManagerXR.js:404 Uncaught TypeError: Cannot read property 'hand' of null
 
 **Before shipping:**
 - [ ] ERIC: cleanup the old XR server
+- [ ] ERIC: only one XR server, at :1234
 - [ ] ERIC: remove old files (controller vs sgcontroller)
 
 Future 
