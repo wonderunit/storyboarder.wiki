@@ -2,6 +2,11 @@ SketchUp's 3D Warehouse has over 4 million 3d models. The models are really grea
 
 **Please Note:** This is not a super simple process. STILL, it's not super hard. It's just a little work! And after you do it once, it's really easy.
 
+<a href="http://www.youtube.com/watch?feature=player_embedded&v=unF94Vyxc70
+" target="_blank"><img src="http://img.youtube.com/vi/unF94Vyxc70/0.jpg" 
+alt="IMAGE ALT TEXT HERE" width="240" height="180" border="10" /></a><br />
+https://www.youtube.com/watch?v=unF94Vyxc70
+
 ## High-level Steps
 
 1. [Download SketchUp Make 2017](https://help.sketchup.com/en/downloading-older-versions) and [Download the GLTF Exporter](https://extensions.sketchup.com/en/content/gltf-exporter)
@@ -111,3 +116,5 @@ On the side panel, click "Select File" to import custom object
 Select your .glb file
 
 Hooray! 
+
+Special thanks to Colin Holgate who works at SketchUp for bringing this to my attention!!!!
