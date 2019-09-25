@@ -6,7 +6,7 @@
 - [ ] CHARLES: BUG: PDF Export aspect ratio is wrong
 
 **Shot Generator:**
-- [ ] ERIC: re: reference layer opacity, if there is a shot generator image, we should set it to 100%
+- [x] ERIC: re: reference layer opacity, if there is a shot generator image, we should set it to 100%
 - [ ]  ERIC: link to "how to create custom objects" next to custom 3d object file picker (design: circle with ? in it)
 - [ ]  CHARLES: More objects in the object library (environmental and props Object List)
 - [x]  ERIC: Fix hostname/IP reporting (at least for VR)
