@@ -14,7 +14,7 @@
 - [x]  ERIC: Make fog a setting
 - [x] ERIC: re: reference layer opacity, if there is a shot generator image, we should set it to 100%
 - [x]  ERIC: link to "how to create custom objects" next to custom 3d object file picker (design: circle with ? in it)
-- [ ] Warn before closing if changes received from XR have not been saved
+- [ ] ERIC: Warn before closing if changes received from XR have not been saved
 
 **XR:**
 - [ ] CHARLES: Standardize colors: specifically the purple
@@ -48,6 +48,8 @@
 - [x] ARTTU: Implement GUI
 - [x] VLAD: function to drop object (object or character) to floor or other object
 - [x] VLAD: in drop object, make sure it also works while in constrain mode
+- [ ] ERIC: Wait for Characters to complete rendering before allowing user to enter XR
+- [ ] Hide "Switch Hand" toggle in UI settings
 
 **Before shipping:**
 - [ ] ERIC: cleanup the old XR server
