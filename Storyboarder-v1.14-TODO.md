@@ -16,7 +16,7 @@
 - [x]  ERIC: Make fog a setting
 
 **XR:**
-- [ ] ERIC: BUG: In VR, When you exit VR, you can no longer re-enter vr without refresh.
+- [x] ERIC: BUG: In VR, When you exit VR, you can no longer re-enter vr without refresh.
 ```
 disconnected {type: "disconnected", controller: T…E.VRController, target: T…E.VRController}
 SceneManagerXR.js:404 Uncaught TypeError: Cannot read property 'hand' of null
