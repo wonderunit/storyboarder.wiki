@@ -22,6 +22,8 @@ Why don't we support importing of other formats like OBJ, COLLADA, FBX, etc.? Si
 
 ***
 
+**Optionally exporting models from SketchUp's 3D Warehouse**: [Follow this tutorial](https://github.com/wonderunit/storyboarder/wiki/Exporting-Objects-from-Sketchup) 3D Warehouse has over 4 million 3D objects and they are pretty easy to use!
+
 **Quick note on using GLTF converters and downloaded models off the internet:** Don't expect good results. Working with 3D assets is not as simple as working with 2D images. There are often issues like scale, rotation, orientation, polygon count, unsupported properties, etc. So when you download a model off the internet, you almost always have to load it into a 3D editor and fix scale and rotation at the very least. In most cases, I have to rebuild the entire model. When I download a model, I assume that I am going to be spending at least 3 hours fixing it so that it works properly. Furthermore, when you use an online converter, you have to assume that the properties aren't going to be correct without a lot of parameter changing. Working with 3D assets is not easy.
 
 ## Visual Guidelines: 
