@@ -4,7 +4,7 @@ SketchUp's 3D Warehouse has over 4 million 3d models. The models are really grea
 
 ## High-level Steps
 
-1. [Download an older version of SketchUp](https://help.sketchup.com/en/downloading-older-versions) and [Download the GLTF Exporter](https://extensions.sketchup.com/en/content/gltf-exporter)
+1. [Download SketchUp Make 2017](https://help.sketchup.com/en/downloading-older-versions) and [Download the GLTF Exporter](https://extensions.sketchup.com/en/content/gltf-exporter)
 2. Install SketchUp and install the GLTF Plugin
 3. In SketchUp, click on menu: Window > 3D Warehouse and find a model you want and insert it
 4. Click on menu: Extensions > Khronos glTF > Export .glb and export it.
@@ -19,9 +19,9 @@ SketchUp's 3D Warehouse has over 4 million 3d models. The models are really grea
 
 ### 1. Download an older version of SketchUp and Download the GLTF Exporter
 
-[Download an older version of SketchUp](https://help.sketchup.com/en/downloading-older-versions)
+[Download SketchUp Make 2017](https://help.sketchup.com/en/downloading-older-versions)
 
-I downloaded SketchUp Pro 2018. It worked for me.
+Downloaded SketchUp Make 2017. At the bottom.
 
 [Download the GLTF Exporter](https://extensions.sketchup.com/en/content/gltf-exporter)
 
