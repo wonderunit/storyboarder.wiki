@@ -14,6 +14,7 @@
 - [x]  ERIC: Make fog a setting
 - [x] ERIC: re: reference layer opacity, if there is a shot generator image, we should set it to 100%
 - [x]  ERIC: link to "how to create custom objects" next to custom 3d object file picker (design: circle with ? in it)
+- [ ] Warn before closing if changes received from XR have not been saved
 
 **XR:**
 - [ ] CHARLES: Standardize colors: specifically the purple
