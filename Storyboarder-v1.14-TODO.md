@@ -22,9 +22,9 @@
 - [ ] CHARLES: Write script for help and have it recorded
 - [ ] VLAD: Implement IK 
 - [ ] ARTTU: help
-- [ ] ERIC: Sound for drop to floor
+- [x] ERIC: Sound for drop to floor
 - [ ] ARTTU: GUI: If mode is in "add" when selecting an object, it should go to settings. Currently, it just stays in "add" mode
-- [ ] ARTTU: GUI: Change camera FOV to mm
+- [x] ARTTU: GUI: Change camera FOV to mm
 - [ ] ARTTU: BUG: Fix lockup when clicking on character grid "dead zone" (no item)
 - [ ] ARTTU: GUI: BUG: Something weird happening with baby and morph targets. Also happens in SG. Maybe I can fix by adding a morph target to baby?
 - [ ] ARTTU: GUI: BUG? On settings objects like camera and light, there is no extended params, so maybe we shouldn't have the arrow? Could either clear the canvas arrow or use a different mesh?
