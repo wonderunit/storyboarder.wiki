@@ -49,7 +49,7 @@
 - [x] VLAD: function to drop object (object or character) to floor or other object
 - [x] VLAD: in drop object, make sure it also works while in constrain mode
 - [ ] ERIC: Wait for Characters to complete rendering before allowing user to enter XR
-- [ ] Hide "Switch Hand" toggle in UI settings
+- [x] Hide "Switch Hand" toggle in UI settings
 
 **Before shipping:**
 - [x] ERIC: cleanup the old XR server
