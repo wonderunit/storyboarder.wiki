@@ -52,9 +52,9 @@
 - [ ] Hide "Switch Hand" toggle in UI settings
 
 **Before shipping:**
-- [ ] ERIC: cleanup the old XR server
-- [ ] ERIC: only one XR server, at :1234
-- [ ] ERIC: remove old files (controller vs sgcontroller)
+- [x] ERIC: cleanup the old XR server
+- [x] ERIC: only one XR server, at :1234
+- [x] ERIC: remove old files (controller vs sgcontroller)
 
 Future 
 - [ ] ERIC: SG - new outline code. (it fixes some empty spaces)
