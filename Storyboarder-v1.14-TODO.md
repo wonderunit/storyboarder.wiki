@@ -21,7 +21,7 @@
 - [ ] CHARLES: Camera and Light objects should be emissive
 - [ ] CHARLES: Write script for help and have it recorded
 - [ ] VLAD: Implement IK 
-- [ ] ARTTU: help
+- [x] ARTTU: help
 - [x] ERIC: Sound for drop to floor
 - [ ] ARTTU: GUI: If mode is in "add" when selecting an object, it should go to settings. Currently, it just stays in "add" mode
 - [x] ARTTU: GUI: Change camera FOV to mm
