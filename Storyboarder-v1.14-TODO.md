@@ -15,16 +15,15 @@
 - [x] ERIC: re: reference layer opacity, if there is a shot generator image, we should set it to 100%
 - [x]  ERIC: link to "how to create custom objects" next to custom 3d object file picker (design: circle with ? in it)
 - [x] ERIC: Warn before closing if changes received from XR have not been saved
+- [x] ERIC: SG - new outline code. (it fixes some empty spaces)
 
 **XR:**
+- [ ] ERIC: Wait for Characters to complete rendering before allowing user to enter XR
 - [ ] CHARLES: Standardize colors: specifically the purple
 - [ ] CHARLES: Camera and Light objects should be emissive
-- [ ] CHARLES: Write script for help and have it recorded
 - [ ] VLAD: Implement IK 
 - [ ] ARTTU: help
-- [x] ERIC: Sound for drop to floor
 - [ ] ARTTU: GUI: If mode is in "add" when selecting an object, it should go to settings. Currently, it just stays in "add" mode
-- [x] ARTTU: GUI: Change camera FOV to mm
 - [ ] ARTTU: BUG: Fix lockup when clicking on character grid "dead zone" (no item)
 - [ ] ARTTU: GUI: BUG: Something weird happening with baby and morph targets. Also happens in SG. Maybe I can fix by adding a morph target to baby?
 - [ ] ARTTU: GUI: BUG? On settings objects like camera and light, there is no extended params, so maybe we shouldn't have the arrow? Could either clear the canvas arrow or use a different mesh?
@@ -48,8 +47,10 @@
 - [x] ARTTU: Implement GUI
 - [x] VLAD: function to drop object (object or character) to floor or other object
 - [x] VLAD: in drop object, make sure it also works while in constrain mode
-- [ ] ERIC: Wait for Characters to complete rendering before allowing user to enter XR
 - [x] Hide "Switch Hand" toggle in UI settings
+- [x] CHARLES: Write script for help and have it recorded
+- [x] ARTTU: GUI: Change camera FOV to mm
+- [x] ERIC: Sound for drop to floor
 
 **Before shipping:**
 - [x] ERIC: cleanup the old XR server
@@ -57,7 +58,6 @@
 - [x] ERIC: remove old files (controller vs sgcontroller)
 
 Future 
-- [ ] ERIC: SG - new outline code. (it fixes some empty spaces)
 - [ ] Implement Image type
 - [ ] SG: react-three-fiber
   - [ ] cross-platform useGltf (pass the model name, but let useGltf determine how to load it from URL or file path depending on compile target)
