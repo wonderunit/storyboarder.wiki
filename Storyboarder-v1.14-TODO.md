@@ -23,13 +23,10 @@
 - [ ] CHARLES: Camera and Light objects should be emissive
 - [ ] VLAD: Implement IK 
 - [ ] ARTTU: help
-- [ ] ARTTU: GUI: If mode is in "add" when selecting an object, it should go to settings. Currently, it just stays in "add" mode
-- [ ] ARTTU: BUG: Fix lockup when clicking on character grid "dead zone" (no item)
 - [ ] ARTTU: GUI: BUG: Something weird happening with baby and morph targets. Also happens in SG. Maybe I can fix by adding a morph target to baby?
-- [ ] ARTTU: GUI: BUG? On settings objects like camera and light, there is no extended params, so maybe we shouldn't have the arrow? Could either clear the canvas arrow or use a different mesh?
 - [ ] ARTTU: GUI: Add object name label to settings pane at the top
 - [ ] ARTTU: GUI: Add "distance" to setting for light
-- [ ] ARTTU: GUI: Camera settings should have ability to set active camera
+- [ ] ARTTU: GUI: STILL BUG: Camera settings should have ability to set active camera. If you set as active camera and then select it, it locks up.
 - [ ] ARTTU: GUI: Draw a quote on the back of the GUI
 - [ ] ARTTU: GUI: MAYBE? Fade GUI out when disabled (like when dragging?) Not sure how I feel about this.
 - [x] ERIC: Sound
@@ -51,6 +48,9 @@
 - [x] CHARLES: Write script for help and have it recorded
 - [x] ARTTU: GUI: Change camera FOV to mm
 - [x] ERIC: Sound for drop to floor
+- [x] ARTTU: GUI: If mode is in "add" when selecting an object, it should go to settings. Currently, it just stays in "add" mode
+- [x] ARTTU: BUG: Fix lockup when clicking on character grid "dead zone" (no item)
+- [x] ARTTU: GUI: BUG? On settings objects like camera and light, there is no extended params, so maybe we shouldn't have the arrow? Could either clear the canvas arrow or use a different mesh?
 
 **Before shipping:**
 - [x] ERIC: cleanup the old XR server
