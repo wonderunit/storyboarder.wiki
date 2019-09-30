@@ -22,13 +22,14 @@
 - [ ] CHARLES: Standardize colors: specifically the purple
 - [ ] CHARLES: Camera and Light objects should be emissive
 - [ ] VLAD: Implement IK 
-- [ ] ARTTU: help
-- [ ] ARTTU: GUI: BUG: Something weird happening with baby and morph targets. Also happens in SG. Maybe I can fix by adding a morph target to baby?
-- [ ] ARTTU: GUI: Add object name label to settings pane at the top
-- [ ] ARTTU: GUI: Add "distance" to setting for light
-- [ ] ARTTU: GUI: STILL BUG: Camera settings should have ability to set active camera. If you set as active camera and then select it, it locks up.
-- [ ] ARTTU: GUI: Draw a quote on the back of the GUI
-- [ ] ARTTU: GUI: MAYBE? Fade GUI out when disabled (like when dragging?) Not sure how I feel about this.
+- [ ] ARTTU: GUI: Height limits for child and baby characters should be different (Baby becomes too large)
+- [x] ARTTU: GUI: BUG: Something weird happening with baby and morph targets. Also happens in SG. Maybe I can fix by adding a morph target to baby?
+- [x] ARTTU: help
+- [x] ARTTU: GUI: Add object name label to settings pane at the top
+- [x] ARTTU: GUI: Add "distance" to setting for light
+- [x] ARTTU: GUI: STILL BUG: Camera settings should have ability to set active camera. If you set as active camera and then select it, it locks up.
+- [x] ARTTU: GUI: Draw a quote on the back of the GUI
+- [x] ARTTU: GUI: MAYBE? Fade GUI out when disabled (like when dragging?) Not sure how I feel about this.
 - [x] ERIC: Sound
 - [x] ERIC: MINIMODE: audio diminish?
 - [x] ERIC: MINIMODE: lights multiply distance and intensity by scale?
