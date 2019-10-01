@@ -18,11 +18,30 @@
 - [x] ERIC: SG - new outline code. (it fixes some empty spaces)
 
 **XR:**
+- [ ] ERIC: executable size too large: vendor three files
+- [ ] ERIC: Custom WebXR Enter Button
 - [ ] ERIC: Wait for Characters to complete rendering before allowing user to enter XR
-- [ ] CHARLES: Standardize colors: specifically the purple
-- [ ] CHARLES: Camera and Light objects should be emissive
-- [ ] VLAD: Implement IK 
-- [ ] ARTTU: GUI: Height limits for child and baby characters should be different (Baby becomes too large)
+- [ ] VLAD: IK: Scaling a custom character causes bug: 
+```Uncaught TypeError: Cannot read property 'parent' of null
+    at IKHelper.updatePoleTarget [as updatePoleTargets] (use-interactions-manager.js:312)
+    at IKHelper.deselectControlPoint (IkHelper.js:109)
+    at onDragControlPointExit (use-interactions-manager.js:955)
+    at Interpreter.exec (interpreter.ts:675)
+    at Interpreter.execute (interpreter.ts:218)
+    at Interpreter.update (interpreter.ts:238)
+    at interpreter.ts:488
+    at Scheduler.process (scheduler.ts:62)
+    at Scheduler.schedule (scheduler.ts:46)
+    at Interpreter.send (interpreter.ts:485)
+```
+
+- [ ] VLAD: IK: end targets move when moving the hips around, they shouldn't
+- [ ] VLAD: IK: the pole targets seem to be saved in the wrong order. when I switch between characters, the elbow pole targets become the knees.
+- [ ] CHARLES: GUI: New Icons
+- [x] CHARLES: Standardize colors: specifically the purple
+- [x] CHARLES: Camera and Light objects should be emissive
+- [x] VLAD: Implement IK 
+- [x] ARTTU: GUI: Height limits for child and baby characters should be different (Baby becomes too large)
 - [x] ARTTU: GUI: BUG: Something weird happening with baby and morph targets. Also happens in SG. Maybe I can fix by adding a morph target to baby?
 - [x] ARTTU: help
 - [x] ARTTU: GUI: Add object name label to settings pane at the top
