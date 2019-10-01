@@ -12,7 +12,7 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [ ] FEATURE: Overdraw (extend drawing area outside visible canvas area)
 - [ ] FEATURE: Keyboard modifier to advance frames more
 - [ ] Usability review (context menu on right click, actions on key up, etc.)
-- [ ] FIX: Prompt appears requesting microphone access before artist is even using audio input.
+- [ ] BUG: Prompt appears requesting microphone access before artist is even using audio input.
 
 **Paid Version:**
 
