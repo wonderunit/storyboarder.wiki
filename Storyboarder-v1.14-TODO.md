@@ -18,7 +18,7 @@
 - [x] ERIC: SG - new outline code. (it fixes some empty spaces)
 
 **XR:**
-- [ ] ERIC: executable size too large: vendor three files
+- [x] ERIC: executable size too large: vendor three files
 - [ ] ERIC: Custom WebXR Enter Button
 - [ ] ERIC: Wait for Characters to complete rendering before allowing user to enter XR
 - [ ] VLAD: IK: Scaling a custom character causes bug: 
