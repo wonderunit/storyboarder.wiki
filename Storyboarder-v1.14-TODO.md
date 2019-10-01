@@ -18,9 +18,7 @@
 - [x] ERIC: SG - new outline code. (it fixes some empty spaces)
 
 **XR:**
-- [x] ERIC: executable size too large: vendor three files
 - [ ] ERIC: Custom WebXR Enter Button
-- [ ] ERIC: Wait for Characters to complete rendering before allowing user to enter XR
 - [ ] VLAD: IK: Scaling a custom character causes bug: 
 ```Uncaught TypeError: Cannot read property 'parent' of null
     at IKHelper.updatePoleTarget [as updatePoleTargets] (use-interactions-manager.js:312)
@@ -38,6 +36,8 @@
 - [ ] VLAD: IK: end targets move when moving the hips around, they shouldn't
 - [ ] VLAD: IK: the pole targets seem to be saved in the wrong order. when I switch between characters, the elbow pole targets become the knees.
 - [ ] CHARLES: GUI: New Icons
+- [x] ERIC: Wait for Characters to complete rendering before allowing user to enter XR
+- [x] ERIC: executable size too large: vendor three files
 - [x] CHARLES: Standardize colors: specifically the purple
 - [x] CHARLES: Camera and Light objects should be emissive
 - [x] VLAD: Implement IK 
