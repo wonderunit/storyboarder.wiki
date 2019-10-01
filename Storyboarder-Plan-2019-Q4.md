@@ -13,6 +13,7 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [ ] FEATURE: Keyboard modifier to advance frames more
 - [ ] Usability review (context menu on right click, actions on key up, etc.)
 - [ ] BUG: Prompt appears requesting microphone access before artist is even using audio input.
+- [ ] BUG: If artist is using bluetooth headphones and opens Storyboarder, audio is garbled.
 
 **Paid Version:**
 
