@@ -8,3 +8,11 @@
 * city street
 * train station
 * child's bedroom/bunk beds
+* basketball court
+* baseball diamond
+* football field
+* hockey rink
+* soccer/football field
+* tennis court
+* bar
+* theater
