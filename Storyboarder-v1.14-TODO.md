@@ -1,9 +1,9 @@
-- [ ] CHARLES: Renew Windows Certificate
 
 **STORYBOARDER:**
 - [ ] CHARLES: BUG: PDF Export aspect ratio is wrong
 - [x] ERIC: Make it so the fader also fades the shot generator image
 - [x] ERIC: Rename light layer to reference layer
+- [x] CHARLES: Renew Windows Certificate
 
 **Shot Generator:**
 - [ ]  CHARLES: More objects in the object library (environmental and props Object List)
@@ -18,24 +18,11 @@
 - [x] ERIC: SG - new outline code. (it fixes some empty spaces)
 
 **XR:**
-- [ ] ERIC: Custom WebXR Enter Button
-- [ ] VLAD: IK: Scaling a custom character causes bug: 
-```Uncaught TypeError: Cannot read property 'parent' of null
-    at IKHelper.updatePoleTarget [as updatePoleTargets] (use-interactions-manager.js:312)
-    at IKHelper.deselectControlPoint (IkHelper.js:109)
-    at onDragControlPointExit (use-interactions-manager.js:955)
-    at Interpreter.exec (interpreter.ts:675)
-    at Interpreter.execute (interpreter.ts:218)
-    at Interpreter.update (interpreter.ts:238)
-    at interpreter.ts:488
-    at Scheduler.process (scheduler.ts:62)
-    at Scheduler.schedule (scheduler.ts:46)
-    at Interpreter.send (interpreter.ts:485)
-```
-
-- [ ] VLAD: IK: end targets move when moving the hips around, they shouldn't
-- [ ] VLAD: IK: the pole targets seem to be saved in the wrong order. when I switch between characters, the elbow pole targets become the knees.
-- [ ] CHARLES: GUI: New Icons
+- [x] ERIC: Custom WebXR Enter Button
+- [x] VLAD: IK: Scaling a custom character causes bug: 
+- [x] VLAD: IK: end targets move when moving the hips around, they shouldn't
+- [x] VLAD: IK: the pole targets seem to be saved in the wrong order. when I switch between characters, the elbow pole targets become the knees.
+- [x] CHARLES: GUI: New Icons
 - [x] ERIC: Wait for Characters to complete rendering before allowing user to enter XR
 - [x] ERIC: executable size too large: vendor three files
 - [x] CHARLES: Standardize colors: specifically the purple
