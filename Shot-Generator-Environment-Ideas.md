@@ -7,3 +7,4 @@
 * office
 * city street
 * train station
+* child's bedroom/bunk beds
