@@ -6,3 +6,4 @@
 * car int
 * office
 * city street
+* train station
