@@ -25,3 +25,5 @@
 * int aircraft - commercial
 * int bus
 * int restaurant
+* int courtroom
+* int classroom
