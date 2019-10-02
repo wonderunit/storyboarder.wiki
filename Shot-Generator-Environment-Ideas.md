@@ -6,6 +6,7 @@
 * car int
 * office
 * city street
+* ally
 * train station
 * child's bedroom/bunk beds
 * basketball court
