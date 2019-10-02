@@ -16,3 +16,6 @@
 * tennis court
 * bar
 * theater
+* int aircraft - commercial
+* int bus
+* int restaurant
