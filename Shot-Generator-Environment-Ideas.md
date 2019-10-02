@@ -3,7 +3,12 @@
 * gymnasium
 * living room
 * park
-* car int
+* int car/sedan
+* int car/sedan - convertible
+* int minivan
+* int truck
+* int sports car/2 seats
+* int sports car/2 seats - convertible
 * office
 * city street
 * ally
