@@ -3,8 +3,8 @@
 - [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
 - [ ] **FEATURE: Export GLB**
 - [ ] **FEATURE: Bring back type in shot creation in sidebar (simplify - don't know how this should be designed)**
-- [ ] **FEATURE: ability to attach objects (glasses, hat, hair, mustache) to characters (and save in presets)**
 - [ ] **FEATURE: CHARACTER: hand pose presets**
+- [ ] **FEATURE: ability to attach objects (glasses, hat, hair, mustache) to characters (and save in presets)**
 - [ ] vr logo in shot generator button
 - [ ] BUG: Editing a shot in VR should mark shot as dirty, prompt to save on close
 - [ ] Camera height s/b meters https://github.com/wonderunit/storyboarder/issues/1753
