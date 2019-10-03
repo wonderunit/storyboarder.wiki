@@ -20,6 +20,7 @@
   - [ ]   **FEATURE: save board to storyboarder**
   - [ ]   **FEATURE: insert new board**
   - [ ]   **FEATURE: next / prev board**
+- [ ] **FEATURE: IK: Ability to rotate the hip bone**
 - [ ] **FEATURE - Hand pose selector for character**
 - [ ] Add analytics to VR
 - [ ] Include character presets in the extended params
