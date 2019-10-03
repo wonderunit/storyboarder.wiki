@@ -7,7 +7,6 @@ Welcome to the storyboarder wiki!
 ### For Developers
 - [How to Make a Release](https://github.com/wonderunit/storyboarder/wiki/How-to-make-a-Release)
 
-### Roadmap
-
-- [Storyboarder Plan 2019 Q3](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-Plan-2019-Q3)
-- [Upcoming Features: Shot Generator](https://github.com/wonderunit/storyboarder/wiki/Next-Features-for-Shot-Generator)
+### Development Roadmap
+- [Storyboarder Q4 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-Plan-2019-Q4)
+- [v1.15 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-v1.15-TODO)
