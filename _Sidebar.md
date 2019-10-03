@@ -14,7 +14,7 @@
 
 **Development Plan**<br />
 [Storyboarder Q4 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-Plan-2019-Q4)<br />
-[v1.14 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-v1.14-TODO)
+[v1.15 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-v1.15-TODO)
 
 **About Wonder Unit**<br />
 [About Wonder Unit](https://github.com/wonderunit/storyboarder/wiki/Wonder-Unit-Company)
