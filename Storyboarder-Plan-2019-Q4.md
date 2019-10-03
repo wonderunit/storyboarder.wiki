@@ -55,6 +55,7 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
   - [ ]   **FEATURE: save board to storyboarder**
   - [ ]   **FEATURE: insert new board**
   - [ ]   **FEATURE: next / prev board**
+- [ ] **FEATURE: IK: Ability to rotate the hip bone**
 - [ ] **FEATURE - Hand pose selector for character**
 - [ ] Add analytics to VR
 - [ ] Include character presets in the extended params
