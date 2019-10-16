@@ -1,3 +1,6 @@
+### STORYBOARDER:
+- [ ] **PDF Exporter aspect ratio wrong**
+
 ### SHOT GENERATOR:
 - [ ] **FEATURE: Add image type**
 - [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
