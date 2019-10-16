@@ -1,1 +1,2 @@
-This is a footer. This is only a test of the footer system.
+©2019 Wonder Unit, Inc.
+[https://wonderunit.com](https://wonderunit.com) 
