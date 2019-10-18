@@ -9,10 +9,10 @@ I would like to keep the software tools mostly free, as in, an individual can ab
 ## Storyboarder Stats
 
 * 253k Registered Users (confirmed emails)
+* +7-10k New users per month (confirmed emails)
 * 149k Monthly Active Users
 * 47k Daily Active Users
 * 29 min Average session length
-* 7-10k New users per month
 
 ## Things of potential value:
 
