@@ -24,7 +24,7 @@ We don't need the data to tell us what we already knew. **People love great stor
 
 So why would anyone bother to make a movie with a bad story? Because it's near impossible to tell how good a story is until the movie is done.
 
-The typical story development process is very rigid. You start out taking a huge creative risk with very little cost. When a script is written, the story is fleshed out, reducing the risk slightly, and the cost is still relatively low. But then, the movie goes into production, where the costs are incredibly high and the creative risk hasn't been reduced at all. By the time you spend tons of money in production, you have no idea if the story will work.
+The typical story development process is very rigid. You start out taking a huge creative risk with very little cost. When a script is written, the story is fleshed out, reducing the risk slightly, when the cost is still relatively low. But then, the movie goes into production, where the costs are incredibly high: the creative risk hasn't been reduced at all. By the time you spend tons of money in production, you have no idea if the story will work.
 
 The good news is, there are tools to evaluate if stories are any good. And the same tools can be used to make stories better.
 
