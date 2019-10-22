@@ -21,18 +21,14 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [ ] FEATURE: Custom brushes
 
 ### SHOT GENERATOR:
-- [ ] **FEATURE: Add image type**
-- [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
-- [ ] **FEATURE: Export GLB**
-- [ ] **FEATURE: Bring back type in shot creation in sidebar (simplify - don't know how this should be designed)**
-- [ ] **FEATURE: ability to attach objects (glasses, hat, hair, mustache) to characters (and save in presets)**
 - [ ] **FEATURE: CHARACTER: hand pose presets**
+- [ ] **FEATURE: ability to attach objects (glasses, hat, hair, mustache) to characters (and save in presets)**
+- [ ] **MODIFICATION: Add importance values for poses**
+- [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
+- [ ] **FEATURE: Bring back type in shot creation in sidebar (simplify - don't know how this should be designed)**
+- [ ] FEATURE: Export GLB
 - [ ] vr logo in shot generator button
-- [ ] BUG: Editing a shot in VR should mark shot as dirty, prompt to save on close
-- [ ] Camera height s/b meters https://github.com/wonderunit/storyboarder/issues/1753
-- [ ] MODIFICATION: Add importance values for poses
 - [ ] FEATURE: ability to lock objects / properties
-- [ ] FEATURE: color tinting characters (setting for basic colors, and displayed through the emissive material prop)
 - [ ] FEATURE: Export Shot list (need to check it but more or less done!)
 - [ ] HOUSEKEEPING: react three fiber
 - [ ] FEATURE: Remember shot generator window size
@@ -47,23 +43,27 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [ ] FEATURE: GROUP: Copy / Paste
 - [ ] FEATURE/BUG: WEBRTC phone rotation of bones
 - [ ] FEATURE: next frame / previous frame in shot generator
+- [x] FEATURE: Add image type
+- [x] BUG: Editing a shot in VR should mark shot as dirty, prompt to save on close
+- [x] Camera height s/b meters https://github.com/wonderunit/storyboarder/issues/1753
+- [x] FEATURE: color tinting characters (setting for basic colors, and displayed through the emissive material prop)
 
 ### VR:
-
-- [ ] **FEATURE: add image type in VR [ separate: with simple drawing tool]**
-- [ ] **FEATURE: HUD on top**
-  - [ ]   **FEATURE: save board to storyboarder**
-  - [ ]   **FEATURE: insert new board**
-  - [ ]   **FEATURE: next / prev board**
-- [ ] **FEATURE: IK: Ability to rotate the hip bone**
+- [ ] **FEATURE: IK posing mirror mode**
 - [ ] **FEATURE - Hand pose selector for character**
+- [ ] **FEATURE: HUD on top**
+  - [ ]   **FEATURE: Save board to Storyboarder**
+  - [ ]   **FEATURE: Insert new board**
+  - [ ]   **FEATURE: Next / Prev board**
+- [ ] **FEATURE: Include character presets in the extended params**
+- [ ] **FEATURE: Multiple headsets in same scene**
 - [ ] Add analytics to VR
-- [ ] Include character presets in the extended params
-- [ ] FEATURE: Multiple headsets in same scene
+- [ ] FEATURE: Drawing on top of image in VR
 - [ ] FEATURE: new posing bone rotation system
 - [ ] FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it)
 - [ ] FEATURE - offline mode in vr (tells user that the server isn't running)
-- [ ] FEATURE: IK posing mirror mode
+- [x] FEATURE: IK: Ability to rotate the hip bone
+- [x] FEATURE: add image type in VR
 
 #### BLUE SKY: FOR THE FUTURE:
 
