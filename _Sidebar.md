@@ -13,8 +13,7 @@
 [Creating custom 3D Models for Shot Generator](https://github.com/wonderunit/storyboarder/wiki/Creating-custom-3D-Models-for-Shot-Generator)<br />
 
 **Development Plan**<br />
-[Storyboarder Q4 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-Plan-2019-Q4)<br />
-[v1.15 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-v1.15-TODO)
+[v1.17 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-v1.17-TODO)
 
 **About Wonder Unit**<br />
 [About Wonder Unit](https://github.com/wonderunit/storyboarder/wiki/Wonder-Unit-Company)
