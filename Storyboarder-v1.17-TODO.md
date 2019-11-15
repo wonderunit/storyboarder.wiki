@@ -23,26 +23,26 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [ ] FEATURE: Custom brushes
 
 ### SHOT GENERATOR:
-- [ ] **FEATURE: CHARACTER: hand pose presets**
-- [ ] **FEATURE: ability to lock objects / properties**
+- [ ] **VLAD: FEATURE: CHARACTER: hand pose presets**
+- [ ] **SERGEY: FEATURE: ability to lock objects / properties**
   - [ ] **BUG: In XR, should not allow user to drag locked object around**
   - [ ] **MODIFICATION: Add unload and lock icons**
-- [ ] **FEATURE: Redesign: Reforming of the SHOT Generator Window UI**
+- [ ] **SERGEY: FEATURE: Redesign: Reforming of the SHOT Generator Window UI**
   - [ ] **FEATURE: Show camera controls on screen (for back left right up / down, etc)**
   - [ ] **FEATURE: Center shot generator 3d view**
   - [ ] **FEATURE: VR icon in shot generator button**
   - [ ] **FEATURE: tabs for object properties**
   - [ ] **FEATURE: Add tooltips**
-- [ ] **FEATURE: ability to attach objects (glasses, hat, hair, mustache) to characters (and save in presets)**
-- [ ] **Multiuser**
-- [ ] **FEATURE: Ability to group objects**
+- [ ] **VLAD: FEATURE: ability to attach objects (glasses, hat, hair, mustache) to characters (and save in presets)**
+- [ ] **SERGEY: Multiuser**
+- [ ] **SERGEY: FEATURE: Ability to group objects**
   - [ ] **FEATURE: Ability to move on x,y,z**
   - [ ] **FEATURE: Ability to rotate around center of group**
   - [ ] **FEATURE: duplicate to new group**
   - [ ] **FEATURE: GROUP: Copy / Paste**
   - [ ] FEATURE: GROUP: Ripple
-- [ ] **MODIFICATION: Add importance values for poses**
-- [ ] **FEATURE: Button to drop object or character to the floor (or object underneath)**
+- [ ] **CHARLES: MODIFICATION: Add importance values for poses**
+- [ ] **VLAD: FEATURE: Button to drop object or character to the floor (or object underneath)**
 - [ ] HOUSEKEEPING: react three fiber
 - [ ] FEATURE: Rotation gizmo for 3d objects
 - [ ] FEATURE: Ability to zoom in and out of overhead view
@@ -68,21 +68,21 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [x] ~~FEATURE: Objects should be renamed to their objects model name~~
 
 ### VR:
-- [ ] **FEATURE: HUD on top**
+- [ ] **ARTTU: FEATURE: HUD on top**
   - [ ] **BUG (in branch): In SG: when clicking between character and object, the object selector is showing the wrong items**
   - [ ] **BUG (in branch): In SG: when creating a second character, it is a t-pose**
   - [ ] **MODIFICATION: Add icons (save, insert, hud toggle)**
   - [ ] **FEATURE: save board to storyboarder**
   - [ ] **FEATURE: insert new board**
   - [ ] **FEATURE: next / prev board**
-- [ ] **MINOR BUG: pose capture should have 5 beeps not 6**
-- [ ] **BUG: Pose Capture will lock up undo while in pose capture**
-- [ ] **BUG: When character is marked invisible in SG, but is visible in XR**
-- [ ] **FEATURE: Multiuser: Multiple headsets in same scene**
+- [ ] **VLAD: MINOR BUG: pose capture should have 5 beeps not 6**
+- [ ] **VLAD: BUG: Pose Capture will lock up undo while in pose capture**
+- [ ] **VLAD: BUG: When character is marked invisible in SG, but is visible in XR**
+- [ ] **SERGEY: FEATURE: Multiuser: Multiple headsets in same scene**
   - [ ] **BUG: Second user to come into scene, doesnt see the first user's headset and controllers**
   - [ ] **BUG: Cant update object/character parameters in ui (they do update, but they dont live update in the ui)**
   - [ ] **BUG: When taking headset off, and then putting back on, unable to interact in XR without a refresh**
-- [ ] **FEATURE - Hand pose selector for character**
+- [ ] **VLAD: FEATURE - Hand pose selector for character**
   - [ ] **MODIFICATION: Add icons for tabs**
   - [ ] **MODIFICATION: Default to both hands**
 - [ ] FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it)
