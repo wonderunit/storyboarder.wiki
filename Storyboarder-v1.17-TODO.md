@@ -1,5 +1,14 @@
 # TODO FOR v1.17.0
 
+# Features
+* Shot Generator and VR: Character Hand Pose Presets
+* Shot Generator: Ability to Lock Objects
+* Shot Generator: Ability to Group Objects together
+* Shot Generator: UI Slightly better redesigned (Easier to use, easier to understand)
+* Shot Generator: Ability to attach objects to Character (Mustache, glasses, hair)
+* Multiuser: Multiple headsets can interact with the same scene.
+* VR: HUD that shows the active cameras and boards in a scene. Change boards, save, insert and set the active camera
+
 ## List of all product features/fixes
 
 Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. Unless it has, and then it should be on this list!
