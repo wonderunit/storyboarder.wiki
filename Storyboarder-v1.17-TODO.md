@@ -81,6 +81,7 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [ ] **FEATURE: Multiuser: Multiple headsets in same scene**
   - [ ] **BUG: Second user to come into scene, doesnt see the first user's headset and controllers**
   - [ ] **BUG: Cant update object/character parameters in ui (they do update, but they dont live update in the ui)**
+  - [ ] **BUG: When taking headset off, and then putting back on, unable to interact in XR without a refresh**
 - [ ] **FEATURE - Hand pose selector for character**
   - [ ] **MODIFICATION: Add icons for tabs**
   - [ ] **MODIFICATION: Default to both hands**
