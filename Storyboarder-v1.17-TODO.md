@@ -44,13 +44,13 @@ Bold stuff is priority. If it's not on the list, it hasn't been thought of yet. 
 - [ ] **MODIFICATION: Add importance values for poses**
 - [ ] **FEATURE: Button to drop object or character to the floor (or object underneath)**
 - [ ] HOUSEKEEPING: react three fiber
-- [ ] BUG: atmospherics recreate when modifying a scene.
-- [ ] FEATURE:  Environment Textures (Cubemaps)
-- [ ] FEATURE: Camera controls: rotate around selected object (COMMANDORCONTROL + MOUSE), truck camera left right forward and back (ALT+mouse)
-- [ ] FEATURE: Shading modes: Outline, Flat, Wireframe, Shaded
 - [ ] FEATURE: Rotation gizmo for 3d objects
 - [ ] FEATURE: Ability to zoom in and out of overhead view
 - [ ] FEATURE: Ability to change camera position by property (shot type, angle)
+- [ ] FEATURE: Camera controls: rotate around selected object (COMMANDORCONTROL + MOUSE), truck camera left right forward and back (ALT+mouse)
+- [ ] FEATURE: Shading modes: Outline, Flat, Wireframe, Shaded
+- [ ] BUG: atmospherics recreate when modifying a scene.
+- [ ] FEATURE:  Environment Textures (Cubemaps)
 - [ ] FEATURE: Remember shot generator window size
 - [ ] FEATURE: Zoom into top down view, save it in the board (crop into top down view for exporting)
 - [ ] FEATURE: Help window
