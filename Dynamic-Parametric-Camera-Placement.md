@@ -8,19 +8,15 @@ Additional specific terms can be added to further specify the type of shot. The 
 
 ## Objective
 
+**Simply: User wants Medium Shot: Camera moves and changes lens to make a medium shot. If they want it low angle, they select it, and the camera moves automatically.**
+
 In Shot Generator, the user has created a scene layout with a camera. If the user wants to compose a specific camera shot, they have to move the camera to the desired position, tilt it, change the camera lens and repeat until they get the desired shot composition. 
 
 Because Shot Generator is a computer program with the information about the position of the objects in the scene and the ability to perform 3d mathematics, we should be able to provide some simple user interface for a user to select the shot type they want, and shot generator positions the camera and sets the lens automatically.
 
-**Simply: User wants Medium Shot: Camera moves and changes lens to make a medium shot. If they want it low angle, they select it, and the camera moves automatically.**
-
 ## User Inputs
 
-* Shot Type
-* Vertical Angle
-* Subject
-* Fixed Lens?
-
+Function ( ShotType, VerticalAngle, Subject, FixedLens? )
 
 ### Shot Type
 
@@ -63,7 +59,15 @@ The size and framing of the subject is mostly dictated by the distance between t
 
 ![Screenshot 2019-11-20 16 33 49](https://user-images.githubusercontent.com/441117/69280144-bca1e700-0bb3-11ea-84f1-8dff1e6cc20e.png)
 
+Distance, shouldnt be too far away from the character, shouldnt be too close either
+
+
 ## Standard Camera Lenses
+
+The result should always be a standard camera lens unless the camera lens is locked.
 
 ![Screenshot 2019-11-20 16 34 00](https://user-images.githubusercontent.com/441117/69280406-4fdb1c80-0bb4-11ea-94bb-334718086ed1.png)
 
+## Framing
+
+The vertical eye line should always be in the top 25-30% of the frame. If there is enough space, provide a margin for the head. If the frame is ELS or ESTABLISHING SHOT the vertical eye line doesnt need to be in the top 25%, the objects should be vertically centered.
