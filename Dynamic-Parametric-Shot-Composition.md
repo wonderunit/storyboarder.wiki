@@ -1,3 +1,5 @@
+![image](https://user-images.githubusercontent.com/441117/69281783-e7da0580-0bb6-11ea-91f4-3459f4de8d6f.png)
+
 Camera shots are often composed of a subject (human character) in the frame positioned and cropped to show a certain amount of the character from the head down. 
 
 The larger the character appears in the composition of the shot, the closer the audience feels to the subject, the smaller: the further away.
