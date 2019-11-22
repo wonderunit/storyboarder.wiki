@@ -18,7 +18,7 @@ Because Shot Generator is a computer program with the information about the posi
 
 ## User Inputs
 
-Function ( ShotType, VerticalAngle, Subject, FixedLens? )
+Function ( ShotType, VerticalAngle, HorizontalAngle, Subject (OR 2 TWO FOR OTS), FixedLens? )
 
 ### Shot Type
 
