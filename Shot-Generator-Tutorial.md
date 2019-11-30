@@ -108,7 +108,9 @@ This can be tricky. It takes some getting used to. Once you figure it out
 # 10. Importing objects
 
 
-# 11. Things you cant do (YET!!): (updated for Storyboarder v. 1.17
+# 11. Things you cant do (YET!!): 
+
+(updated for Storyboarder v. 1.17)
 
 1. Undo / Redo (now possible) 
 2. Select multiple objects (now possible)
