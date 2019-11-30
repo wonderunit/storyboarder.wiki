@@ -108,11 +108,11 @@ This can be tricky. It takes some getting used to. Once you figure it out
 # 10. Importing objects
 
 
-# 11. Things you cant do (YET!!):
+# 11. Things you cant do (YET!!): (updated for Storyboarder v. 1.17
 
-1. Undo / Redo
-2. Select multiple objects
+1. Undo / Redo (now possible) 
+2. Select multiple objects (now possible)
 3. Copy and paste
-4. Better way to select poses
-5. Camera position tools
+4. Better way to select poses (pose capture possible using VR)
+5. Camera position tools (now camera position panel in VR window)
 
