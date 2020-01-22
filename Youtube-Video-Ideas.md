@@ -1,4 +1,15 @@
-  - [ ] Slater - what is it and why?
+### YOUTUBE SCHEDULE:
+
+- [x] WK 4. JAN 21 - Slater - what is it and why?
+- [ ] WK 5. JAN 28 - storyboarder shot generator and VR
+- [ ] WK 7. FEB 11 - storytime: a wonderunit book
+- [ ] Storyboarder Roadmap
+- [ ] WK 6. FEB 4 - a new studio?
+
+
+
+
+
   - [ ] Why did we build storyboarder? - and other tools - how has it helped so far?
   - [ ] Why is storyboarding important in the process
   - [ ] Talk about fundamental things
