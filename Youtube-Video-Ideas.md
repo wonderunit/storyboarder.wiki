@@ -1,16 +1,26 @@
 ### YOUTUBE SCHEDULE:
 
-- [x] WK 4. JAN 21 - Slater - what is it and why?
-- [ ] WK 5. JAN 28 - storyboarder shot generator and VR
-- [ ] WK 7. FEB 11 - storytime: a wonderunit book
-- [ ] Storyboarder Roadmap
-- [ ] WK 6. FEB 4 - a new studio?
+| WEEK | DATE | TITLE |
+| --- | --- | --- |
+| 4 | JAN, 21 | Slater - what is it and why? |
+| 5 | JAN, 28 | Storyboarder Shot Generator and VR |
+| 6 | FEB, 4  | Storytime: A Wonder Unit Book |
+| 7 | FEB, 11 | Storyboarder Roadmap |
+| 8 | FEB, 18 | A New Studio? |
+| 9 | FEB, 25 | ____ |
 
 ### BREAKOUT VIDEOS:
+
+To be put out on Thursdays:
 
 - [ ] VR Tutorial
 - [ ] Shot Generator Tutorial
 - [ ] Making a Shot Generator Scene
+
+### Let's make a scene: 
+
+- [ ] EXPLORERS Scene
+- [ ] Existing movie breakdown
 
 ### NEXT UP: 
 
