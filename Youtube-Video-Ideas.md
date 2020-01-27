@@ -6,24 +6,27 @@
 - [ ] Storyboarder Roadmap
 - [ ] WK 6. FEB 4 - a new studio?
 
+### BREAKOUT VIDEOS:
 
+- [ ] VR Tutorial
+- [ ] Shot Generator Tutorial
+- [ ] Making a Shot Generator Scene
 
+### NEXT UP: 
 
-
-  - [ ] Why did we build storyboarder? - and other tools - how has it helped so far?
-  - [ ] Why is storyboarding important in the process
-  - [ ] Talk about fundamental things
-  - [ ] Previsualize your scenes easily with Shot Generator VR
-  - [ ] Let's make a scene in Shot Generator
-  - [ ] Posing Characters
-  - [ ] Building Sets
-  - [ ] Direct a movie without leaving home
-  - [ ] Introduce the Wonder Unit Crew
-  - [ ] Features in Progress
-  - [ ] 2020 Roadmap
-  - [ ] Proto Production
-  - [ ] Creating objects in blender for use in storyboarder
-
+- [ ] Why did we build storyboarder? - and other tools - how has it helped so far?
+- [ ] Why is storyboarding important in the process
+- [ ] Talk about fundamental things
+- [ ] Previsualize your scenes easily with Shot Generator VR
+- [ ] Let's make a scene in Shot Generator
+- [ ] Posing Characters
+- [ ] Building Sets
+- [ ] Direct a movie without leaving home
+- [ ] Introduce the Wonder Unit Crew
+- [ ] Features in Progress
+- [ ] 2020 Roadmap
+- [ ] Proto Production
+- [ ] Creating objects in blender for use in storyboarder
 
 ## Storyboarder Features
 - [ ] Attachables
