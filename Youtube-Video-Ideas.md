@@ -2,9 +2,9 @@
 
 | WEEK | DATE | TITLE |
 | --- | --- | --- |
-| 4 | JAN, 21 | Slater - what is it and why? |
-| 5 | JAN, 28 | Storyboarder Shot Generator and VR |
-| 6 | FEB, 4  | Storytime: A Wonder Unit Book |
+| 4 | JAN, 21 | ~~Slater - what is it and why?~~ |
+| 5 | JAN, 28 | ~~Storyboarder Shot Generator and VR~~ |
+| 6 | FEB, 4  | **Storytime: A Wonder Unit Book** |
 | 7 | FEB, 11 | Storyboarder Roadmap |
 | 8 | FEB, 18 | A New Studio? |
 | 9 | FEB, 25 | ____ |
