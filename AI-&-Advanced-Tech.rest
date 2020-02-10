@@ -1,0 +1,13 @@
+previs
+  room scanning
+
+production
+  virtual production
+
+post production
+  performance replacement
+
+
+
+make sample set of scenes
+
