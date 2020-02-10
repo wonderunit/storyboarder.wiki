@@ -1,3 +1,20 @@
+### GOALS
+
+Subs
+* 1k
+* 2k
+* 5k
+* 10k
+* 20k
+* 50k
+
+Views:
+* 500
+* 1k
+* 2k
+* 5k
+* 10k
+
 ### YOUTUBE SCHEDULE:
 
 | WEEK | DATE | TITLE |
