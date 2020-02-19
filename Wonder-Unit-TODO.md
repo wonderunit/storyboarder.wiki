@@ -1,8 +1,10 @@
 # TODO TOP
 
 - [ ] **test storyboarder refactor**
+  - [ ] **test with VR headset**
 - [ ] **Create scenes for BLACKFACE**
-- [ ] **Edit video about storytime**
+- [ ] **Write next YouTube video**
+- [x] ~~Edit video about storytime~~
 - [ ] **Website icon flat color**
 - [ ] **Update video for Shot Generator and VR**
 - [ ] **look at confirmation email**
