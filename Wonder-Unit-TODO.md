@@ -19,10 +19,8 @@
 
 ### YouTube
 
-- [x] ~~Make graphic for virtual production: CASTLE~~
-- [x] ~~Make video on Virtual Production~~
-- [ ] **Edit video about storytime**
 - [ ] **Shoot next video: Creating a scene**
+- [ ] **Shoot next video: Homebrew Filmmakers Club**
 - [ ] **Make thumbnails for top 2 videos**
 - [ ] Create Blog to post videos
 
@@ -31,7 +29,11 @@
 - [ ] **look at confirmation email**
 - [ ] **Website icon flat color**
 - [ ] **Update video for Shot Generator and VR**
+- [ ] design blog
+- [ ] site for homebrew filmmaker club
+- [ ] mission statement
 - [x] ~~Change follow up email to include the Shot Generator video~~
+- [ ] Email blast to personal
 - [ ] Email blast to all users
 
 ### Writing: Scenes
