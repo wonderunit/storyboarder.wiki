@@ -2,7 +2,7 @@
 
 - [ ] **test storyboarder refactor**
   - [ ] **test with VR headset**
-- [ ] **Create scenes for BLACKFACE**
+- [ ] **Create 3 minute inspirational script**
 - [ ] **Write next YouTube video**
 - [x] ~~Edit video about storytime~~
 - [ ] **Website icon flat color**
@@ -39,8 +39,7 @@
 ### Writing: Scenes
 
 - [ ] **Make 5 scene script for demo in Shot Server**
-- [ ] **Create scenes for BLACKFACE**
-    - [x] ~~First ACT~~
+- [ ] **Create 3 minute inspirational script**
 
 ### Book
 
@@ -62,11 +61,23 @@
 
 #### Storyboarder
 
+- [ ] figure out how to make money off storyboarder
+
 - [ ] talk to everyone and get a sense of timing
 
 - [x] refactor done
   - [x] tooltips
   - [ ] **test**
+
+  - [ ] panning the camera seems bad performance (it still is bad performance, its at least 50% of the framerate. why are we throttling at all? it feels crappy, super crappy)
+  - [ ] add ik control points to shot generator (no need to make it a toggle)
+    - [ ] make the pole targets a different color
+  - [ ] add rotation gizmo to objects
+  - [ ] change timeout for tooltip to be similar to storyboarder
+  - [ ]   change css for animation to be the same
+  - [ ] css remove all the hand icons on the ui (this isnt helpful in an app)
+  - [ ] [ ] should snap to the fixed lenses
+
 
 - [ ] Multiuser Shot Generator
 
@@ -121,6 +132,7 @@
 ### Brainstorm: 
 
 - [ ] **YC for movies**
+- [ ] blender make some animations: particle effects
 
 ### To Watch:
 
