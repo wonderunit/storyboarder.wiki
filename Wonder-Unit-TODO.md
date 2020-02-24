@@ -40,6 +40,7 @@
 
 - [ ] **Make 5 scene script for demo in Shot Server**
 - [ ] **Create 3 minute inspirational script**
+- [ ] draw workflow for 3 minute video
 
 ### Book
 
@@ -132,6 +133,7 @@
 ### Brainstorm: 
 
 - [ ] **YC for movies**
+- [ ] homebrew filmmakers club
 - [ ] blender make some animations: particle effects
 
 ### To Watch:
@@ -141,3 +143,11 @@
 - [ ] Lena Waithe Script from Miguel
 - [ ] Neal Brennen standup from Miguel
 - [ ] Comedians of the world neal Brennen
+
+### Business
+
+- [ ] do business taxes
+
+### Personal
+
+- [ ] Get Suit
