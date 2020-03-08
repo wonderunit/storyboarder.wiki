@@ -1,22 +1,3 @@
-# TODO TOP
-
-- [ ] **test storyboarder refactor**
-  - [ ] **test with VR headset**
-- [ ] **Create 3 minute inspirational script**
-- [ ] **Write next YouTube video**
-- [x] ~~Edit video about storytime~~
-- [ ] **Website icon flat color**
-- [ ] **Update video for Shot Generator and VR**
-- [ ] **look at confirmation email**
-- [ ] **Brainstorm: YC for movies**
-- [ ] **Make 5 scene script for demo in Shot Server**
-- [ ] **MAKE slater**
-- [ ] **Shot Server product plan**
-- [ ] **Shot Core Icon**
-- [ ] **UI design for shot nexus**
-- [ ] **Shoot next video: Creating a scene**
-- [ ] **Make thumbnails for top 2 videos**
-
 ### YouTube
 
 - [ ] **Shoot next video: Creating a scene**
@@ -26,6 +7,15 @@
 
 ### Website / Email
 
+- [ ] **Website design:**
+    Home
+    tech
+    blog
+    about
+    projects
+    jobs
+    homebrew filmmakers club
+- [ ] **Email blast to personal**
 - [ ] **look at confirmation email**
 - [ ] **Website icon flat color**
 - [ ] **Update video for Shot Generator and VR**
@@ -33,13 +23,13 @@
 - [ ] site for homebrew filmmaker club
 - [ ] mission statement
 - [x] ~~Change follow up email to include the Shot Generator video~~
-- [ ] Email blast to personal
 - [ ] Email blast to all users
 
 ### Writing: Scenes
 
 - [ ] **Make 5 scene script for demo in Shot Server**
 - [ ] **Create 3 minute inspirational script**
+  - [ ] **Outline**
 - [ ] draw workflow for 3 minute video
 
 ### Book
@@ -53,7 +43,8 @@
 
 ### Hardware Tech
 
-- [x] ~~BUY z cam~~
+- [ ] **Build rig**
+- [ ] **Build a light kit**
 - [ ] BUY audio mixer
 - [ ] **MAKE slater**
 - [ ] wait for z cam
@@ -62,9 +53,15 @@
 
 #### Storyboarder
 
-- [ ] figure out how to make money off storyboarder
+- [ ] **brainstorm pricing**
+  - [ ] what are the prices?
+  - [ ] what are the features?
+
+- [ ] paid features
 
 - [ ] talk to everyone and get a sense of timing
+
+- [ ] **collect stats on storyboarder**
 
 - [x] refactor done
   - [x] tooltips
@@ -150,4 +147,5 @@
 
 ### Personal
 
-- [ ] Get Suit
+- [ ] Get Healthcare
+- [ ] Look into prefab houses/land
