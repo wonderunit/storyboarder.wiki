@@ -38,6 +38,8 @@ Now that we have all of our shots storyboarded, we need to shoot each of those s
 
 **WHAT WE ACTUALLY NEED, (and this is where you come in :D), is a small, easily accessible device that allows the operator to start recording, stop recording. A star button to rate takes after a take. After some takes, when the shot is complete, an ability to go to the next shot in the schedule. (Additionally an additional button to go to the previous shot if accidentally pressed). Also, rarely, we need to add an impromptu shot that wasn't scheduled. So an additional out of the way button that can be pressed when we need that. As far as display, we need to be able to see the current scene, shot, and take. This device will only interact with Shot Core. The buttons will send information to Shot Core over wifi and it will get its display information from wifi.**
 
+![Screen Shot 2020-03-30 at 2 53 28 PM](https://user-images.githubusercontent.com/441117/77950274-3fd7f580-7296-11ea-8240-6b02d2c2166c.png)
+
 # Technical Requirements
 
 ## Input
