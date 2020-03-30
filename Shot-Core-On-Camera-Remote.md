@@ -9,7 +9,7 @@ We need a small remote control that mounts on a camera rig. It communicates with
 
 We are making a movie. We are shooting a complete version of the movie with almost no crew as a "beta test" - we call it "proto production". This requires us to create software and hardware tools that help us automate procedural and organizational tasks that are normally done by multiple people. We are sort of building a "one man band" system for shooting a movie.
 
-We have storyboarded the entire movie, shot for shot using software we've created called Storyboarder. The software allows us to set up shots in 3D by placing characters, objects and cameras to easily create shots.
+We have storyboarded the entire movie, shot for shot, using software we've created called Storyboarder. The software allows us to set up shots in 3D by placing characters, objects and cameras to easily create shots.
 
 **Screenshot of Storyboarder:**
 ![Screen Shot 2020-03-30 at 2 29 25 PM](https://user-images.githubusercontent.com/441117/77948118-e0c4b180-7292-11ea-9758-0cb015e2f375.png)
