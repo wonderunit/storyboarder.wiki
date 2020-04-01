@@ -5,6 +5,8 @@ We need a small remote control that mounts on a camera rig. It communicates with
 **Sketch of Device:**
 ![Screen Shot 2020-03-30 at 2 26 46 PM](https://user-images.githubusercontent.com/441117/77947839-8297ce80-7292-11ea-9972-48ff6f81282b.png)
 
+Video of Case Design: https://www.youtube.com/watch?v=k3RSc0_Mwc4
+
 # Backstory
 
 We are making a movie. We are shooting a complete version of the movie with almost no crew as a "beta test" - we call it "proto production". This requires us to create software and hardware tools that help us automate procedural and organizational tasks that are normally done by multiple people. We are sort of building a "one man band" system for shooting a movie.
