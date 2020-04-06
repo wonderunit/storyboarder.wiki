@@ -2,9 +2,9 @@
 
 Every month, a group of creative filmmakers and creative toolmakers discuss ideas, solving problems, and creating the future that help democratize visual storytelling and allow people to create things they've not been able to do before. We record the the Zoom chat and post it to YouTube and as a Podcast.
 
-<img src="https://gifcdn.com/p3gchg5krj8cph.gif" alt="mailtimers.com">
-
 ## NEXT MEETING: Monday, April 6th, 2020: 9pm ET, 8pm Central, 6pm PT.<br/>Join Discord: https://discord.gg/MtBU7KA<br/> Zoom Link: (COMING SOON)<br/>Topic: Virtual Production? Toolmaking? Designing tools that don't get in the way of creativity? Ideas?
+
+<img src="https://gifcdn.com/p3gchg5krj8cph.gif" alt="mailtimers.com">
 
 **Who:** Filmmakers, Tool Makers, Hackers, Creatives who want to make the future of filmmaking.
 
