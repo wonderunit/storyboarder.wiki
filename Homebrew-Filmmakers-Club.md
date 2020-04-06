@@ -41,3 +41,5 @@ Works on: Wonder Unit / Storyboarder
 **Jamie Wilkinson** / @jamiew / https://jamiedubs.com
 Works on: Definitely Friends
 
+**Dave Gorum** / @davegorum / https://davegorum.com
+Works on: Ponder
