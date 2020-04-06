@@ -20,7 +20,7 @@ Storytelling is the currency of ideas. Visual storytelling / Filmmaking is the m
 
 In the mid 70s to the mid 80s a group of computer enthusiasts would gather every 2 weeks to form the "Homebrew Computer Club". These were young creative software and hardware excited about making computers smaller, faster, easier to use and more accessible to everyone. Most famously, Steve Wozniak and Steve Jobs presented the Apple I Computer design there. In the spirit of the Homebrew Computer Club, we would like to create a community of likeminded people to help create the future of filmmaking / visual storytelling.
 
-**PEOPLE: ** (Add yourself / edit your info) 
+**People:** (Add yourself / edit your info) 
 
 **Charles Forman** / @charlesforman / wonderunit.com
 Works on: Wonder Unit
