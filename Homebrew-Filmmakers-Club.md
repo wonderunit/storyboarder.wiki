@@ -4,7 +4,7 @@ Every month, a group of creative filmmakers and creative toolmakers discuss idea
 
 <img src="https://gifcdn.com/p3gchg5krj8cph.gif" alt="mailtimers.com">
 
-## NEXT MEETING: Monday, April 6th, 2020: 9pm ET, 8pm Central, 6pm PT.<br/>Join Discord: https://discord.gg/rHMxWs7<br/> Zoom Link: (COMING SOON)<br/>Topic: Virtual Production? Toolmaking? Designing tools that don't get in the way of creativity? Ideas?
+## NEXT MEETING: Monday, April 6th, 2020: 9pm ET, 8pm Central, 6pm PT.<br/>Join Discord: https://discord.gg/MtBU7KA<br/> Zoom Link: (COMING SOON)<br/>Topic: Virtual Production? Toolmaking? Designing tools that don't get in the way of creativity? Ideas?
 
 **Who:** Filmmakers, Tool Makers, Hackers, Creatives who want to make the future of filmmaking.
 
@@ -12,7 +12,7 @@ Every month, a group of creative filmmakers and creative toolmakers discuss idea
 
 **Format:** 1 hour online chat. News. Presentation. Conversation.
 
-**Where:** We are on discord: https://discord.gg/rHMxWs7 and on a monthly Zoom call.
+**Where:** We are on discord: https://discord.gg/MtBU7KA and on a monthly Zoom call.
 
 **When:** Every month, Next: Monday, April 6th, 2020: 9pm ET, 8pm Central, 6pm PT.
 
