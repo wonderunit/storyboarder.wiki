@@ -38,3 +38,6 @@ Works on: Thinko Animation Studio
 **Erik Skogen** / @audionerd / http://audionerd.com/
 Works on: Wonder Unit / Storyboarder
 
+**Jamie Wilkinson** / @jamiew / https://jamiedubs.com
+Works on: Definitely Friends
+
