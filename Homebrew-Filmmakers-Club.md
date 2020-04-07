@@ -45,3 +45,6 @@ Works on: Definitely Friends
 
 **Dave Gorum** / @davegorum / https://davegorum.com
 Works on: Ponder
+
+**Roxana Rodriguez** / @dushirox / https://dribbble.com/DushiRox
+Works on: CR38TE
