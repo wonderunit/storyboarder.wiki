@@ -26,7 +26,8 @@ In the mid 70s to the mid 80s a group of computer enthusiasts would gather every
 Works on: Wonder Unit
 
 **Satish Goda** / @satishgoda
-Works on: Pearl Studios, Netflix
+Works on: Pearl Studios, Netflix Animation
+Blender OG : https://learningblender3dsoftware.blogspot.com
 
 **Ryan Reede** / @ryreede
 Works on: https://teleportal.dev/docs/
