@@ -31,8 +31,8 @@ Works on: Pearl Studios, Netflix
 **Ryan Reede** / @ryreede
 Works on: https://teleportal.dev/docs/
 
-**Sagar Ramesh** / @sawgur / https://sagarramesh.com/
-Works on: Oculus VR / Facebook
+**Sagar Ramesh** / @sawgur / sagarramesh.com
+Works on: Oculus TV / Quill
 
 **Pasquale D'Silva** / @pasql / thinko.com
 Works on: Thinko Animation Studio
