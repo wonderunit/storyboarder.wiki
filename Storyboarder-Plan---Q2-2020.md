@@ -12,6 +12,8 @@
 - [ ] FEATURE: Exporting captions on video
 - [ ] Usability review (context menu on right click, actions on key up, etc.)
 - [ ] Revise Drawing engine
+- [ ] Perspective Guides
+- [ ] 3d layer
 
 ### Paid Version:
 - [ ] FEATURE: Custom exports for pdfs
