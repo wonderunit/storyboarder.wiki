@@ -11,6 +11,7 @@
 - [ ] FEATURE: Help: Link to Youtube tutorials
 - [ ] FEATURE: Exporting captions on video
 - [ ] Usability review (context menu on right click, actions on key up, etc.)
+- [ ] Revise Drawing engine
 
 ### Paid Version:
 - [ ] FEATURE: Custom exports for pdfs
@@ -19,7 +20,11 @@
 - [ ] FEATURE: Custom brushes
 
 ### SHOT GENERATOR:
+- [ ] Better Assets
+- [ ] User type in Scene Generator
 - [ ] Pose Mirroring
+- [ ] Remove pose presets in UI
+- [ ] Remove character presets in UI
 - [ ] CHARLES: Check actual FOV against lenses and aspect ratios
 - [ ] Emotions
 - [ ] **SERGEY: FEATURE: Ability to group objects**
