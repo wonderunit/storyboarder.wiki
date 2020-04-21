@@ -1,6 +1,7 @@
-# Storyboarder Plan
+# Storyboarder Plan Q2 2020
 
 ### STORYBOARDER:
+- [ ] **Put youtube videos in app**
 - [ ] **PDF Exporter aspect ratio wrong**
 - [ ] **FEATURE: Bring back type in shot creation in sidebar (simplify - don't know how this should be designed)**
 - [ ] **BUG: photoshop importing still crappy (force import button)**
@@ -18,6 +19,9 @@
 - [ ] FEATURE: Custom brushes
 
 ### SHOT GENERATOR:
+- [ ] Pose Mirroring
+- [ ] CHARLES: Check actual FOV against lenses and aspect ratios
+- [ ] Emotions
 - [ ] **SERGEY: FEATURE: Ability to group objects**
   - [ ] **FEATURE: Ability to move on x,y,z**
   - [ ] **FEATURE: Ability to rotate around center of group**
@@ -38,6 +42,8 @@
 - [ ] Ability to type in Feet and have it auto convert
 
 ### VR:
+- [ ] SSL site for multiuser XR
+- [ ] sound drumming
 - [ ] **SERGEY: LOCK: BUG: In XR, should not allow user to drag locked object around**
 - [ ] **VLAD: BUG: When character is marked invisible in SG, but is visible in XR**
 - [ ] FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it)
@@ -46,3 +52,6 @@
 - [ ] FEATURE: Add analytics to VR
 - [ ] FEATURE: Drawing on top of image in VR
 - [ ] FEATURE: new posing bone rotation system
+
+### AR:
+- [ ] AR mode
