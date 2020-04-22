@@ -22,10 +22,9 @@
 - [ ] FEATURE: Custom brushes
 
 ### SHOT GENERATOR:
-- [ ] **VERIFY FIXED: BUG: atmospherics recreate when modifying a scene.**
 - [ ] **FEATURE: Rotation gizmo for 3d objects: objects, images, characters, lights**
-- [ ] **FEATURE: Camera controls: rotate around selected object (COMMANDORCONTROL + MOUSE), truck camera left right forward and back (ALT+mouse)**
 - [ ] **FEATURE: Ability to rotate group around center of group**
+- [ ] **FEATURE: Camera controls: rotate around selected object (COMMANDORCONTROL + MOUSE), truck camera left right forward and back (ALT+mouse)**
 - [ ] **CHARLES: MODIFICATION: Add importance values for poses**
 - [ ] **FEATURE: Ability to move group on x,y,z**
 - [ ] **VLAD: FEATURE: UI Button to drop object or character to the floor (or object underneath) IN SG**
@@ -49,10 +48,10 @@
 
 ### VR:
 - [ ] **SERGEY: BUG: Environment model doesnt load up in VR**
-- [ ] **FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it) I think this is done in multiuser already.**
 - [ ] **FEATURE: Bigscreen mode**
 - [ ] **FEATURE: SSL site for multiuser XR**
-- [ ] FEATURE: Add analytics to VR
+- [ ] **FEATURE: Add analytics to VR**
+- [ ] **FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it) I think this is done in multiuser already.**
 - [ ] FEATURE: Drawing on top of image in VR
 - [ ] FEATURE: new posing bone rotation system
 - [ ] FEATURE: Toggle lock in XR
