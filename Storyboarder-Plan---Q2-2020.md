@@ -48,6 +48,7 @@
 - [ ] FEATURE: Help window
 
 ### VR:
+- [ ] **SERGEY: BUG: Environment model doesnt load up in VR**
 - [ ] **SERGEY: LOCK: BUG: In XR, should not allow user to drag locked object around**
 - [ ] **VLAD: BUG: When character is marked invisible in SG, but is visible in XR**
 - [ ] **FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it) I think this is done in multiuser already.**
