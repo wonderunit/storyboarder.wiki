@@ -1,6 +1,6 @@
 # SSL Site for Multiuser XR
 
-We need to create a hosted secure service to negotiate a connection between Shot Generator as a host, and the VR headset or AR client phone. Currently, we do a direct connection with a self-signed certificate. This gives a nasty warning, and is kinda janky. The other benefit of this system is that multiple users will be able to manipulate a scene in other locations or even other countries!
+We need to create a hosted secure service to negotiate a connection between Shot Generator as a host, and the VR headset or AR client phone. The other benefit of this system is that multiple users will be able to manipulate a scene in other locations or even other countries! Currently, we do a direct connection with a self-signed certificate. This gives a nasty warning, and is kinda janky. 
 
 ![Screen Shot 2020-04-22 at 11 19 11 PM](https://user-images.githubusercontent.com/441117/80056667-b9a87b00-84f2-11ea-908e-16eca754f994.png)
 
