@@ -53,7 +53,7 @@ Main Storyboarder owner will open Shot Generator and click the VR button. This w
 
 It sucks having to always type in a new ID in the headset. So once the ID is assigned, Storyboarder will reuse that ID. This way, you can bookmark the link on your Quest or Phone.
 
-### Security Concerns
+## Security Concerns
 
 When you are connected to VR, if someone has your ID, they can connect to your scene. Therefore, if you didn't want anyone to connect to your scene for your future sessions, you can change the ID in Shot Generator. It will generate a new ID and make a new connection. Also, you can set your ID's length in the preferences. We default to 4 digits:
 
