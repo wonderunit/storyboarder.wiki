@@ -8,7 +8,7 @@ We need to create a hosted secure service to negotiate a connection between Shot
 
 <img src="https://user-images.githubusercontent.com/441117/80056946-6e429c80-84f3-11ea-9166-9715b5a94d7f.png" width=600>
 
-#### PeerJS Server
+#### PeerJS Server (https://github.com/peers/peerjs)
   link.wonderunit.com: heroku server running peerjs-server
 
 #### Static Host
@@ -17,7 +17,7 @@ We need to create a hosted secure service to negotiate a connection between Shot
 
 ### Flow:
 
-  **User wants to use XR to edit a scene...**
+**User wants to use XR to edit a scene...**
 
 1. User clicks the VR button in Shot Generator (it will not connect without clicking the button)
 1. Shot Generator will generate an ID: 4 digit alphanumeric (Example: 9h5b)
@@ -27,6 +27,7 @@ We need to create a hosted secure service to negotiate a connection between Shot
 1. ***Wait for the XR client to connect...***
 
 **User puts on VR headset...**
+
 1. User clicks on browser
 1. Types in URL: stbr.link/9h5b (defaults to https)
 1. Javascript xrclient loads
@@ -43,6 +44,10 @@ We need to create a hosted secure service to negotiate a connection between Shot
 1. Types in URL: stbr.link/9h5b (defaults to https)
 1. ... same as above ...
 1. User clicks "Enter AR"
+
+## Remote Collaboration
+
+Main Storyboarder owner will open Shot Generator and click the VR button. This will produce a link. They can send this link to another person over chat/zoom/email/fb and that person can join the VR scene in their VR Headset or Phone! Or if they don't have those, they can just watch the Control Center.
 
 ## Usability
 
