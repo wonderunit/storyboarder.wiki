@@ -55,7 +55,9 @@ It sucks having to always type in a new ID in the headset. So once the ID is ass
 
 ## Security Concerns
 
-When you are connected to VR, if someone has your ID, they can connect to your scene. Therefore, if you didn't want anyone to connect to your scene for your future sessions, you can change the ID in Shot Generator. It will generate a new ID and make a new connection. Also, you can set your ID's length in the preferences. We default to 4 digits:
+When you are connected to VR, if someone has your ID, they can connect to your scene. Therefore, if you didn't want anyone to connect to your scene for your future sessions, you can change the ID in Shot Generator. It will generate a new ID and make a new connection. Also, you can set your ID's length in the preferences. We default to 
+
+4 digits: https://www.crockford.com/base32.html
 
 * 4 digit alphanumeric: (26+10)^4 = 1 in 1,679,616 uniqueness
 * 5: 1 in 60,466,176
