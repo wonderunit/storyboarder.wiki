@@ -2,7 +2,11 @@
 
 We need to create a hosted secure service to negotiate a connection between Shot Generator as a host, and the VR headset or AR client phone. Currently, we do a direct connection with a self-signed certificate. This gives a nasty warning, and is kinda janky. The other benefit of this system is that multiple users will be able to manipulate a scene in other locations or even other countries!
 
+![Screen Shot 2020-04-22 at 11 19 11 PM](https://user-images.githubusercontent.com/441117/80056667-b9a87b00-84f2-11ea-908e-16eca754f994.png)
+
 ### Server setup:
+
+<img src="https://user-images.githubusercontent.com/441117/80056946-6e429c80-84f3-11ea-9166-9715b5a94d7f.png" width=600>
 
 #### PeerJS Server
   link.wonderunit.com: heroku server running peerjs-server
@@ -53,6 +57,8 @@ When you are connected to VR, if someone has your ID, they can connect to your s
 * 6: 1 in 2,176,782,336
 * 7: 1 in 78,364,164,096
   
-The more digits, the more security through obscurity. When Shot Generator is closed, or if the VR button is never clicked, no one can connect to your host.
+The more digits, the more security through obscurity. When Shot Generator is closed, or if the VR button is never clicked, no one can connect to your host. 
+
+You can also set in preferences to refresh the ID every time you click the VR button.
 
 
