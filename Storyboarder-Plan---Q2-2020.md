@@ -45,6 +45,7 @@
 - [ ] Better Assets
 - [ ] FEATURE: Environment Textures (Cubemaps)
 - [ ] FEATURE: Help window
+- [ ] FEATURE: Ability to Draw on Images
 
 ### VR:
 - [ ] **SERGEY: BUG: Environment model doesnt load up in VR**
