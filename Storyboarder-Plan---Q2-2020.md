@@ -22,26 +22,26 @@
 - [ ] FEATURE: Custom brushes
 
 ### SHOT GENERATOR:
-- [ ] **FEATURE: Rotation gizmo for 3d objects: objects, images, characters, lights**
-- [ ] **FEATURE: Ability to rotate group around center of group**
-- [ ] **FEATURE: Camera controls: rotate around selected object (COMMANDORCONTROL + MOUSE), truck camera left right forward and back (ALT+mouse)**
+- [x] **FEATURE: Rotation gizmo for 3d objects: objects, images, characters, lights**
+- [x] **FEATURE: Ability to rotate group around center of group**
+- [x] **FEATURE: Camera controls: rotate around selected object (COMMANDORCONTROL + MOUSE), truck camera left right forward and back (ALT+mouse)**
 - [ ] **CHARLES: MODIFICATION: Add importance values for poses**
 - [ ] **FEATURE: Ability to move group on x,y,z**
 - [ ] **VLAD: FEATURE: UI Button to drop object or character to the floor (or object underneath) IN SG**
 - [ ] **IMPROVEMENT: Remember shot generator window size**
+- [ ] FEATURE: Pose Mirroring
+- [ ] UPDATE: Revisit Export GLB - Can we export poses now? UPDATE: yes, its possible now
+- [ ] Ability to type in Feet and have it auto convert
+- [ ] BIG FEATURE: User type-in Scene Generator
+- [ ] BIG FEATURE: Emotions
+- [ ] FEATURE: Shading modes: Outline, Flat, Wireframe, Shaded
+- [ ] FEATURE: CHARACTER: posture modifier
 - [ ] FEATURE: Zoom into top down view, save it in the board (crop into top down view for exporting)
 - [ ] CHARLES: Check actual FOV against lenses and aspect ratios
 - [ ] FEATURE: Add Crop Factor for lenses
-- [ ] FEATURE: Pose Mirroring
 - [ ] Ability to Remove pose presets in UI
 - [ ] Ability to Remove character presets in UI
-- [ ] BIG FEATURE: User type in Scene Generator
-- [ ] BIG FEATURE: Emotions
-- [ ] Ability to type in Feet and have it auto convert
-- [ ] FEATURE: Shading modes: Outline, Flat, Wireframe, Shaded
-- [ ] UPDATE: Revisit Export GLB - Can we export poses now?
 - [ ] FEATURE: Ripple - send objects or settings to other boards
-- [ ] FEATURE: CHARACTER: posture modifier
 - [ ] Better Assets
 - [ ] FEATURE: Environment Textures (Cubemaps)
 - [ ] FEATURE: Help window
