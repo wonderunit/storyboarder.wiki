@@ -29,9 +29,9 @@
 - [ ] **FEATURE: Ability to move group on x,y,z**
 - [ ] **VLAD: FEATURE: UI Button to drop object or character to the floor (or object underneath) IN SG**
 - [ ] **IMPROVEMENT: Remember shot generator window size**
-- [ ] FEATURE: Pose Mirroring
-- [ ] UPDATE: Revisit Export GLB - Can we export poses now? UPDATE: yes, its possible now
-- [ ] Ability to type in Feet and have it auto convert
+- [x] FEATURE: Pose Mirroring
+- [x] UPDATE: Revisit Export GLB - Can we export poses now? UPDATE: yes, its possible now
+- [x] Ability to type in Feet and have it auto convert
 - [ ] BIG FEATURE: User type-in Scene Generator
 - [ ] BIG FEATURE: Emotions
 - [ ] FEATURE: Shading modes: Outline, Flat, Wireframe, Shaded
