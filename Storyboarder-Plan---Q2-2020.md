@@ -1,6 +1,7 @@
 # Storyboarder Plan Q2 2020
 
 ### STORYBOARDER:
+- [ ] Upgrade Electron
 - [ ] **Embed youtube video in app in sidebar**
 - [ ] **FEATURE: Help: Link to Youtube tutorials in menu**
 - [ ] **Usability review (context menu on right click, actions on key up, etc.)**
@@ -14,6 +15,7 @@
 - [ ] Perspective Guides
 - [ ] 3D layer
 - [ ] FEATURE: Overdraw (extend drawing area outside visible canvas area)
+
 
 ### Paid Version:
 - [ ] FEATURE: Custom exports for pdfs
@@ -46,6 +48,10 @@
 - [ ] FEATURE: Environment Textures (Cubemaps)
 - [ ] FEATURE: Help window
 - [ ] FEATURE: Ability to Draw on Images
+- [ ] FEATURE: Dolly zoom: https://www.youtube.com/watch?v=u5JBlwlnJX0
+- [ ] FEATURE: 360 panorama
+- [ ] IK working for custom characters
+
 
 ### VR:
 - [ ] **SERGEY: BUG: Environment model doesnt load up in VR**
