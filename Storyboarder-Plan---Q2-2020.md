@@ -38,19 +38,19 @@
 - [ ] **CHARLES: MODIFICATION: Add importance values for poses**
 - [ ] **FEATURE: Ability to move group on x,y,z**
 - [ ] **IMPROVEMENT: Remember shot generator window size**
+- [ ] IK working for custom characters
 - [ ] **BIG FEATURE: Emotions**
-- [ ] BIG FEATURE: User type-in Scene Generator
-- [ ] FEATURE: Zoom into top down view, save it in the board (crop into top down view for exporting)
 - [ ] CHARLES: Check actual FOV against lenses and aspect ratios
 - [ ] FEATURE: Add Crop Factor for lenses
+- [ ] BIG FEATURE: User type-in Scene Generator
+- [ ] FEATURE: Zoom into top down view, save it in the board (crop into top down view for exporting)
 - [ ] Ability to Remove pose presets in UI
 - [ ] Ability to Remove character presets in UI
-- [ ] FEATURE: Ripple - send objects or settings to other boards
 - [ ] Better Assets
-- [ ] FEATURE: Environment Textures (Cubemaps)
 - [ ] FEATURE: Help window
+- [ ] FEATURE: Environment Textures (Cubemaps)
 - [ ] FEATURE: 360 panorama
-- [ ] IK working for custom characters
+- [ ] FEATURE: Ripple - send objects or settings to other boards
 
 
 ### VR:
