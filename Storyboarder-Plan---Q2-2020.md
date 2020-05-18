@@ -1,7 +1,7 @@
 # Storyboarder Plan Q2 2020
 
 ### STORYBOARDER:
-- [ ] Upgrade Electron
+- [x] Upgrade Electron
 - [ ] **Embed youtube video in app in sidebar**
 - [ ] **FEATURE: Help: Link to Youtube tutorials in menu**
 - [ ] **Usability review (context menu on right click, actions on key up, etc.)**
@@ -27,15 +27,16 @@
 - [x] **FEATURE: Rotation gizmo for 3d objects: objects, images, characters, lights**
 - [x] **FEATURE: Ability to rotate group around center of group**
 - [x] **FEATURE: Camera controls: rotate around selected object (COMMANDORCONTROL + MOUSE), truck camera left right forward and back (ALT+mouse)**
-- [ ] **CHARLES: MODIFICATION: Add importance values for poses**
-- [ ] **FEATURE: Ability to move group on x,y,z**
-- [ ] **VLAD: FEATURE: UI Button to drop object or character to the floor (or object underneath) IN SG**
-- [ ] **IMPROVEMENT: Remember shot generator window size**
+- [x] **VLAD: FEATURE: UI Button to drop object or character to the floor (or object underneath) IN SG**
 - [x] FEATURE: Pose Mirroring
 - [x] UPDATE: Revisit Export GLB - Can we export poses now? UPDATE: yes, its possible now
 - [x] Ability to type in Feet and have it auto convert
-- [ ] BIG FEATURE: User type-in Scene Generator
+- [x] FEATURE: Ability to Draw on Images
+- [ ] **CHARLES: MODIFICATION: Add importance values for poses**
+- [ ] **FEATURE: Ability to move group on x,y,z**
+- [ ] **IMPROVEMENT: Remember shot generator window size**
 - [ ] BIG FEATURE: Emotions
+- [ ] BIG FEATURE: User type-in Scene Generator
 - [ ] FEATURE: Shading modes: Outline, Flat, Wireframe, Shaded
 - [ ] FEATURE: CHARACTER: posture modifier
 - [ ] FEATURE: Zoom into top down view, save it in the board (crop into top down view for exporting)
@@ -47,21 +48,19 @@
 - [ ] Better Assets
 - [ ] FEATURE: Environment Textures (Cubemaps)
 - [ ] FEATURE: Help window
-- [ ] FEATURE: Ability to Draw on Images
 - [ ] FEATURE: Dolly zoom: https://www.youtube.com/watch?v=u5JBlwlnJX0
 - [ ] FEATURE: 360 panorama
 - [ ] IK working for custom characters
 
 
 ### VR:
-- [ ] **SERGEY: BUG: Environment model doesnt load up in VR**
-- [ ] **FEATURE: Bigscreen mode**
-- [ ] **FEATURE: SSL site for multiuser XR**
+- [x] **SERGEY: BUG: Environment model doesnt load up in VR**
 - [ ] **FEATURE: Add analytics to VR**
 - [ ] **FEATURE - don't require reload scene in vr (if the scene has changed substantially, reload it) I think this is done in multiuser already.**
+- [ ] **FEATURE: Bigscreen mode**
+- [ ] **FEATURE: SSL site for multiuser XR**
 - [ ] FEATURE: Drawing on top of image in VR
 - [ ] FEATURE: new posing bone rotation system
-- [ ] FEATURE: Toggle lock in XR
 - [ ] FEATURE: Sound Drumming
 
 ### AR:
