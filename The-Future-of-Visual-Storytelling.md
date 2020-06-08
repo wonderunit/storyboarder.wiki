@@ -6,21 +6,21 @@ In the future, anyone with a set of storyboards will be able to pick up a camera
 
 In the future, any person with a story idea will be able to produce their stories into full reality. They won't be restricted by where they came from or who they are now, but rather, empowered because of where they came from and who they are now. They won't worry about money or possessing technology. They will have a place to create stories, find others to work with, and find audiences that connect with their work. They will be free to play and explore creative story ideas ultimately creating visual stories with their most valuable asset: their unique point of view.
 
-# Some sidenotes
+## *Some sidenotes
 
-## This is not the future, it is **a** future.
+### This is not the future, it is **a** future.
 
 These are the ideas of a very near future of visual storytelling concepts, processes, and technologies that I'm thinking about. I'm not trying to push anything on anyone. I want everyone to have their own idea of the future so we can have conversations and an exchange of ideas. I'm writing this mostly to organize my thoughts, but also to get feedback from you!
 
 As far as the future, most of it is already here. All the concepts talked about are in place by some people already or in different contexts. As far as technology, most of it exists already, it might just be inaccessable. I want to try to make the concepts and technology accessable to most people if possible.
 
-## Why is visual storytelling important?
+### Why is visual storytelling important?
 
 Stories humanize people. We need to find the humanity in other people's viewpoints. People's stories help people understand each other. 
 
 Visual stories can create an immediate emotional impact on a viewer in a way that no other artform can.
 
-## What is a Visual Story?
+### What is a Visual Story?
 
 Visual Stories are ideas conveyed through sequential images or even a single image. In almost every case, the story involves the imagery of people or personified objects that immediately have an emotional effect on the viewer and do not require translation. Each sequential image progresses the idea.
 
@@ -28,11 +28,11 @@ Examples of visual stories are: animated or live action: movies, tv shows, comme
 
 Are sounds/music visual stories? Absolutely. In many cases just as emotionally moving as a the sole visuals. 
 
-## Charles you don't say film or filmmaker anywhere? Ya sound like a dumb.
+### Charles you don't say film or filmmaker anywhere? Ya sound like a dumb.
 
 Film is what I wake up with in my mouth before I brush my teeth in the morning. No one makes film anymore except like 10 dudes that aren't dead yet. When I grew up around art fucks in Chicago who went to Columbia College Film School, I would have conversations like, me: "Yo! Did you see that Speed 3 movie this weekend? Bitches are running out of ideas." Him: "Yes. I did indeed see that **film**. I enjoyed it on a pedestrian level and do wait with anticipation for the next mode of locomotion for their future **filmmmm**. I went to Columbia." I never seen his punchable face again, so I just assume he jumped off the Sears Tower when Kodak filed for bankruptcy.
 
-# Story Development
+# 1. Story Development
 
 The story is the most important part of visual storytelling. Does that statement sound as basic to you as it feels for me to write it? I hope so, because it should be plain as day. 
 
@@ -110,7 +110,7 @@ with modern tools, the costs are low.
 testing: screening, pitching and continuing to iterate.
 
 
-# Pre-Production
+# 2. Pre-Production
 
 In pre production, the story is not done. The story is good enough to prepare for production, yet at any point, 
 
@@ -138,7 +138,7 @@ Prepare base assets and lighting and real props for production
 
 Build virtual sets
 
-# Production
+# 3. Production
 
 You've storyboarded the whole movie, you've shot it at least once already. Production should be the easiest aspect of the entire process. 
 
@@ -190,7 +190,7 @@ autonomous camera movement
 
 dont leave a scene until it's edited
 
-# Post Production
+# 4. Post Production
 
 ## editing
 
