@@ -1,4 +1,4 @@
-# The Future of Visual Storytelling
+# A Future of Visual Storytelling
 
 In the future, anyone with a story idea will be able to develop and visualize their story without technical limitation. They'll be able to direct a visual story by themselves. They'll be able to collaborate real time, building virtual scenes with people next to them or in different countries. They'll be able to iterate freely and easily to make their stories better.
 
