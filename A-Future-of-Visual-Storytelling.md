@@ -6,6 +6,8 @@ In the future, anyone with a set of storyboards will be able to pick up a camera
 
 In the future, any person with a story idea will be able to produce their stories into full reality. They won't be restricted by where they came from or who they are now, but rather, empowered because of where they came from and who they are now. They won't worry about money or possessing technology. They will have a place to create stories, find others to work with, and find audiences that connect with their work. They will be free to play and explore creative story ideas ultimately creating visual stories with their most valuable asset: their unique point of view.
 
+You don't need anyone else's permission or money to get started. And if you're smart and creative you don't need anyone else's permission or money to produce an entire visual story to completion.
+
 ## Some Side Notes
 
 ### This is not the future, it is **a** future.
@@ -304,27 +306,66 @@ Why aren't you editing your scene together as it's being shot? Our tool, Shot Co
 
 # 4. Post Production
 
-## editing
+With heavy use of virtual production, the primary set of work is around visual compositing.
 
-## compositing 
+## Editing
 
-## ai
+To minimize the expense of visual compositing, editing has to be completed first.
 
-Rotoscoping
+## Compositing 
 
-Relighting
+Because most of the photographed scenes in the visual story are shot with virtual production, almost every shot of the story needs to be composited. This basically means the video clips of the actors need to be masked so that the background is removed, that needs to be composited on top of a video of the virtual world generated from the position of the camera.
 
-Face replacement
+First, we need the camera track. We have the data from the 3D tracking device attached to the top of the camera during shooting. We take that data and also perform an optical camera track using only the video. The reality is that the optical camera track will work better in most cases because it is frame perfect. The 3D tracking device is more physically acurate, however the is noise in the data. Combining the best of both yields an excellent track that can be fed into the renderer.
 
-Performance replacement
+Next, we were recording a 3D depth sensor next to the camera. This gives us the distance between the camera and the actors or objects in the camera. For rendering, we will know the specific depth that we want to set focus. We will render everything behind the plane on that particular depth, and then everything in front of that depth.
 
-Dynamic retiming
+We will use those two images to sandwich the image of the actors.
 
-Audio style matching
+Next, we need to isolate the actors. We can use the separate IR image as the mask. It needs to be calibrated per frame to match the visible light image perfectly. The contrast of the image should be boosted so that the actors are white and the background is black. Then, any black holes need to be filled with white. Any great errors need to be hand painted.
+
+Ideally, this work will be done automatically. Put in the information, get out a rendered shot. Errors in the shots could be spot checked and manually fixed. 
+
+Other artistic composition elements can be placed, like dynamic volumes (fog, steam, explosions). 
+
+## AI
+
+AI or Machine Learning has produced some really interesting visual research in the past few years. Unfortunately, currently, most novel example demos are unuseable on a practical basis. But there is some work that could be used procedurally that would speed up work by a ton. One really great example are "deep fakes" or face replacement. The quality is excellent and the technique can currently be used to do face replacement much faster and cheaper than manually compositing 3D face renderings ontop of video.
+
+The areas that I think AI will particularly interesting are:
+
+**Rotoscoping** - Masking subjects out of a video. In ML, this is usually called image segmentation or background removal. 
+
+**Relighting** - Take an existing video and change the position of the light sources to relight the video.
+
+**Face replacement** - Replace a video clips face with an existing face model.
+
+**Performance replacement** - Take an existing shot with a performance and camera movement, and replace the performance matching the existing style of the video.
+
+**Dynamic retiming** - Independantly retime performance from camera movement.
+
+**Speech Editing / Speech Synthesis** - Change words in a sentence in a performance.
+
+**Audio Cleanup** - Eliminate background from noisey recordings.
+
+**Audio style matching** - Given an existing recording of a voice actor, match the style with a new actor's voice.
 
 # 5. Distribution
 
+Visual Storytellers want their visual stories to be seen by the most targeted people. Everyone watches visuals on their phones, computer, or tvs through the internet.
+
+With the cost of production being much lower, you can specifically target groups that were typically considered niche, better serve that audience, and make a market that previously didn't exist.
+
+Also, great stories are universal. If your story is great, you transcend your initial audience to much wider appeal.
+
 ## Where are the people?
+
+Fish where the fish are. Where are the fish? Youtube. Are fish anywhere else? Maybe, but who gives a shit? Youtube is massive. Distribution is free. And in the future, you will be able to post on demand paid content there.
 
 ## First Act on Youtube
 
+I don't understand why the first act of every movie isn't on Youtube. I don't understand why the first episode of every TV show isn't on Youtube. Everyone is on Youtube, looking to watch something that connects with them. The first act of a movie sets up the world, introduces the character(s) in that world and then, BAM, something happens that forces the character(s) on a journey. If that shit is good, the only thing I'm thinking is, "WHAT HAPPENS NEXT?!?" I'm hooked. It costs $5 bucks to watch the rest and everyone else says it's good? Done. Even if I have to go to another platform to watch the rest of the movie, I'm sold. If I watched the first episode of a great TV show, I'd be sold. It's free, and potentially infinitely scalable marketing.
+
+Why wouldn't every producer of visual stories post at least the first part of their story on Youtube? Because they are cowards. They want to sell their content trash to a handful of greater fools who don't know any better. Those fools want to package that shit into their streaming platform or sell it in the form of a fancy trailer. The producers are afraid, and generally correctly, that their stories are so bad that if people were to see even the first act, they wouldn't want to continue watching, let alone pay to watch.
+
+Make the best shit. Put your shit out there and don't be a coward.
