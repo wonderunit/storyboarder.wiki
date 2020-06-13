@@ -1,12 +1,12 @@
 # A Future of Visual Storytelling
 
-In the future, anyone with a story idea will be able to develop and visualize their story without technical limitation. They'll be able to direct a visual story by themselves. They'll be able to collaborate real time, building virtual scenes with people next to them or in different countries. They'll be able to iterate freely and easily to make their stories better.
+In the future, anyone with a story idea will be able to develop and visualize their story without technical limitations. They'll be able to direct a visual story by themselves. They'll be able to collaborate real time, building virtual scenes with people next to them or in different countries. They'll be able to iterate freely and easily to make their stories better.
 
 In the future, anyone with a set of storyboards will be able to pick up a camera and start shooting. They won't need to find or build real sets. They won't need to be in the same country as the performers. As they shoot each shot, the scene will be roughly edited together, in real time. The technology will become invisible. They will only need to worry about the story and the performance. 
 
 In the future, any person with a story idea will be able to produce their stories into full reality. They won't be restricted by where they came from or who they are now, but rather, empowered because of where they came from and who they are now. They won't worry about money or possessing technology. They will have a place to create stories, find others to work with, and find audiences that connect with their work. They will be free to play and explore creative story ideas ultimately creating visual stories with their most valuable asset: their unique point of view.
 
-## *Some sidenotes
+## *Some Side Notes
 
 ### This is not the future, it is **a** future.
 
@@ -16,13 +16,13 @@ These are a collection of my dumb ideas of a very near future of visual storytel
 
 Steal the future from everywhere you see it. I'm personally live-action focused, and I'm incredibly surprised live-action production hasn't stolen simple genius ideas from animation and theatrical productions. They don't even dare to steal processes from videogame development, car manufacturing, university research, or tinkerers on youtube. 
 
-All the concepts talked about are in place by some people already or in different contexts. As far as technology, most of it exists already, it might just be inaccessable. I want to try to make the concepts and technology accessable to most people if possible.
+All the concepts talked about are in place by some people already or in different contexts. As far as technology, most of it exists already, it might just be inaccessible. I want to try to make the concepts and technology accessible to most people if possible.
 
 ### Why is visual storytelling important?
 
 Stories humanize people. We need to find the humanity in other people's viewpoints. People's stories help people understand each other. 
 
-Visual stories can create an immediate emotional impact on a viewer in a way that no other artform can.
+Visual stories can create an immediate emotional impact on a viewer in a way that no other art form can.
 
 ### What is a Visual Story?
 
@@ -52,7 +52,7 @@ It's easy to understand why we write with words. We use collections of words as 
 
 In animation, specifically at a company like Pixar, writers do, in fact, write with images. "Story Artists" draw sequences of images to convey stories. Storyboards. This is an incredibly effective way of conveying a story because the hand drawn images are very close to the desired end product. Story artists can visably explain ideas understood immediately, which would be very difficult to write in words. Image sequences also demonstrate timing, pacing and tone, which is often near impossible to do in words. 
 
-The downside of drawing images to synthesize stories is that you need to be able to draw. However, I have been assured by many story artists that the important component of "Story Artist" is "Story". A great stoyteller who has little drawing ability can put together stick figure drawings and is able to move a viewer emotionally. Conversely, a technically great illustrator with no clear idea of story often just makes hollow pretty pictures. 
+The downside of drawing images to synthesize stories is that you need to be able to draw. However, I have been assured by many story artists that the important component of "Story Artist" is "Story". A great storyteller who has little drawing ability can put together stick figure drawings and is able to move a viewer emotionally. Conversely, a technically great illustrator with no clear idea of story often just makes hollow pretty pictures. 
 
 Therefore, I believe great visual storytellers **should** be able to visually write without having the ability to draw. This is why we built Storyboarder. Initially, Storyboarder was built as a conventional storyboarding tool centered around illustration. Yet, computers have a great ability to render 3D scenes of environments, objects, and characters. So we built a tool that allows people to easily create scenes, pose characters and set up cameras so they can easily create images to tell stories.
 
@@ -70,7 +70,7 @@ So at this point, there is no reason why a visual storyteller should not be writ
 
 ## Importance of Play
 
-All of the most creative things I've ever done have been by accident. I was trying something I didn't need to do because: why not? I was playing. With curiousity and wonder you take little low cost risks to see what will happen. You learn new things. Sometimes those things are fantastic. Sometimes you are the first person to discover something and often the first to discover it from your particular point of view.
+All of the most creative things I've ever done have been by accident. I was trying something I didn't need to do because: why not? I was playing. With curiosity and wonder you take little low cost risks to see what will happen. You learn new things. Sometimes those things are fantastic. Sometimes you are the first person to discover something and often the first to discover it from your particular point of view.
 
 Keep the costs low and the creative risks high.
 
@@ -84,7 +84,7 @@ When Walt Disney was developing the story of Snow White, he would grab a random 
 
 Why not play the story out hundreds of times? Improvise new ideas because: why not?
 
-When the cost and ability to try new ideas is low, and the technology and tooling blend into the background, you can reach a flow state. You are hyperfocused on creation. You can try new things and you get immediate feedback. New ideas give you new ideas. The instant you have to wait for something, this is broken.
+When the cost and ability to try new ideas is low, and the technology and tooling blend into the background, you can reach a flow state. You are hyper focused on creation. You can try new things and you get immediate feedback. New ideas give you new ideas. The instant you have to wait for something, this is broken.
 
 When creation feels like a game, the stakes are low. The barrier is low. The risks are easy to take. The art is better.
 
@@ -124,7 +124,7 @@ Yet in animation, particularly at Pixar, stories are heavily iterated on. Animat
 
 Even though Pixar literally invented computer graphics, their most valuable innovation has been how they iterate on story. I don't know why every storyteller or entertainment studio hasn't stolen their process. I think it is because Pixar originated as a group of creative software engineers. The value of technological iteration is burned into their culture. Whereas most other creative executives still cling to the golden touch fallacy.
 
-But iteration is hard particularly in visual storytelling because the costs are so high. Do you have 10 story artists at your disposal to visualize your story concepts? I don't. Furthermore, changes to stories have ripple effects. If you change a fundamental value of a character in the story, you have to make sure that change is reflected in the rest of the story. This problem increases exponentially based on the length of the story. Even worse, artists are resistent to losing their work. Imagine if you just drew a beautiful sequence of 300 images. But, a great change was made to a character that will improve the story. This will nullify your sequence and it must be redone.
+But iteration is hard particularly in visual storytelling because the costs are so high. Do you have 10 story artists at your disposal to visualize your story concepts? I don't. Furthermore, changes to stories have ripple effects. If you change a fundamental value of a character in the story, you have to make sure that change is reflected in the rest of the story. This problem increases exponentially based on the length of the story. Even worse, artists are resistant to losing their work. Imagine if you just drew a beautiful sequence of 300 images. But, a great change was made to a character that will improve the story. This will nullify your sequence and it must be redone.
 
 This is why we built Storyboarder. We wanted scenes and shots to be easily changed so that contrary to feeling loss while iterating story, you would feel a sense of improvement. A creative tool like Storyboarder will reduce the change costs so that iteration is pain free.
 
@@ -148,7 +148,7 @@ A proto-production is a low cost prototype of a visual story. In software or gam
 
 Shoot the movie before shooting the movie.
 
-The objective is to shoot the entire visual story without built up sets, crew, tight time constraints, or high costs. Think: a large warehouse. A couple moveable walls, platforms, tables and chairs. The actors, the writers, and you – with a camera. You'll shoot the whole story there. For months if you need to.
+The objective is to shoot the entire visual story without built-up sets, crew, tight time constraints, or high costs. Think: a large warehouse. A couple moveable walls, platforms, tables and chairs. The actors, the writers, and you – with a camera. You'll shoot the whole story there. For months if you need to.
 
 The result is a fully edited visual story that can be viewed by anyone. If the visual story doesn't move your viewers emotionally, it's not because there aren't built sets or fancy visual effects. It's because your story sucks and or your performances are bad.
 
@@ -156,7 +156,7 @@ Wouldn't it suck to find out your story really just isn't working? No one is fee
 
 You've already visually written your story and iterated on it many times. You shouldn't even be shooting a proto-production if you weren't confident in your animatic. So it should be very clear what's not working with this proto-production and what needs to change.
 
-I was talking to a well-known movie actor about the idea of a proto-production. He told me that he actually prefers acting in theater. However, he won't sign on to a production unless he has the time to devote two full months to workshopping the play. When he signed on, he liked the story of the script. He wouldn't have if he didn't. But he describes the first day of workshop as having a feeling that this really isn't going to work. Yet, through everyone's feedback, iterating with the director, the script changes, it becomes really good. And even still, on opening night, there will be a line in the play, that no one in the production ever thought twice about, that gets a huge laugh. And they will change the script to lean into that laugh a bit more. It's an incredibly rewarding experience.
+I was talking to a well-known movie actor about the idea of a proto-production. He told me that he actually prefers acting in theater. However, he won't sign on to a theatrical production unless he has the time to devote two full months to workshopping the play. When he signed on, he liked the story of the script. He wouldn't have if he didn't. But he describes the first day of workshop as having a feeling that this really isn't going to work. Yet, through everyone's feedback, iterating with the director, the script changes, it becomes really good. And even still, on opening night, there will be a line in the play, that no one in the production ever thought twice about, that gets a huge laugh. And they will change the script to lean into that laugh a bit more. It's an incredibly rewarding experience.
 
 That same actor will be in a movie where he isn't even allowed to read the whole script, but what he is reading seems like trash. He'll ask producers and the directors about it and they will assure him that everything is going to be great. He shows up that day for the shoot. Does his lines. Waits a year. He was right. The story was trash.
 
@@ -210,7 +210,7 @@ TPS
 
 I hear a lot that anything that can go wrong, will go wrong. I dont feel that way when I'm using my phone. I don't feel that way when I'm using my computer. I don't feel that way when I'm playing a game. Yet, when people are talking about capturing performances on a technical basis, this seems to be the story. I think it is because the tools that are used are poorly designed and built and relying too much on human error.
 
-Technology should be built that removes technical jobs from people so they can focus on story and performances. 
+Technology should be built that removes technical tasks from people so they can focus on story and performances. 
 
 ## Virtual Production
 
