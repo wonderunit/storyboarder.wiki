@@ -6,7 +6,7 @@ In the future, anyone with a set of storyboards will be able to pick up a camera
 
 In the future, any person with a story idea will be able to produce their stories into full reality. They won't be restricted by where they came from or who they are now, but rather, empowered because of where they came from and who they are now. They won't worry about money or possessing technology. They will have a place to create stories, find others to work with, and find audiences that connect with their work. They will be free to play and explore creative story ideas ultimately creating visual stories with their most valuable asset: their unique point of view.
 
-## *Some Side Notes
+## Some Side Notes
 
 ### This is not the future, it is **a** future.
 
@@ -100,6 +100,8 @@ A strong, unique point of view is absolutely necessary in a story. But why not b
 
 Additionally, collaborators don't need to be in the same place. In fact, it seems absurd to find creative, unique, talented people (which is near impossible), expecting they will all live in the same city. We have tools to coexist in virtual worlds together, walking around, playing, and creating together. You can do this within Storyboarder.
 
+[[ community ]]
+
 ## Music Sooner Than Later
 
 Music and thoughtful sound design have a huge impact on how people feel when they watch a visual story. Music can set the mood and tone through the usage of well known cliches. In fact, in the absence of a meaningful story, music is the only hope to keep that visual turd from sinking into the dark abyss of irrelevance. 
@@ -142,6 +144,10 @@ Culturally, you want your actors on your team. You want them fully invested in t
 
 This will take more work than usually required of a typical narrative story. It's important that they are willing to do this.
 
+## Edited Animatic Readings
+
+Bring the actors together to perform alongside the storyboard animatic and record the voices. In the sessions, if the actors have concerns or ideas, talk them through and try new things if needed. Afterwards, sync the vocal performances to the storyboard animatic. The result should be very compelling. If it's not, the story or the performances have issues. Make changes. Try it again if needed.
+
 ## Proto-production
 
 A proto-production is a low cost prototype of a visual story. In software or game development terms, it would be like a beta test. 
@@ -162,83 +168,139 @@ That same actor will be in a movie where he isn't even allowed to read the whole
 
 On a technical basis, we want to make tools that make much of the technical aspects of production invisible. We want to focus on the story and the performances, but in order to keep costs down, we won't have a crew.
 
-The entire visual story was storyboarded shot for shot in Storyboarder. Each board has tons of metadata: the characters in the shot, what they are doing, where the camera is, what the lens is, etc. So there is a shot list for the whole story.
+The entire visual story was storyboarded shot for shot in Storyboarder. Each board has tons of metadata: the characters in the shot, what they are doing, where the camera is, what the lens is, etc. So there is a shot list for the whole story. You can shoot to the storyboards in this case, and avoid shooting coverage.
 
 We built a system called "Shot Core" that imports all of your shots and metadata for the story. The shots can be reordered into a schedule. When you pick up the camera, it shows you the storyboard of the shot you should be shooting. When you record a take, Shot Core logs it and shuttles it automatically off the camera. There's a small device attached to the camera that lets you rate a take or advance to the next shot. As you are shooting a scene, Shot Core automatically assembles a rough edit of the scene in real time. The whole system is designed to keep you on track, organized, and not worrying about anything except the story.
 
 If you want to shoot anything different, you can make impromptu shots. You can even rework the whole scene with no problem.
 
-Shooting to boards
+It's important for the technical aspects of shooting a proto-production to be extremely flexible because you are also workshopping the story. If an actor improvises a line that sparks a new idea, it should be explored. If there is a clear problem, it's important to pause, work it out, and try potential solutions. 
 
-## Testing
+The result should be very compelling. If it's not, the story or the performances have issues. Make changes. Shoot a proto-production again if needed.
 
-Tyler Perry makes a series of movies starring his character, Madea. The movies are a series of situational comedy sketches targeted to Black audiences. Tyler Perry will randomly show up to local night theaters in Atlanta and try new sketch ideas on stage. If the sketch doesn't do well with the Black audience, he might come back the next night after revising the sketch. And if it kills, that sketch will probably be in the next Madea movie. Tyler Perry is a genius. He iterates on his stories and tests them in near real time. 
+## Testing and Iterating
 
-Show the protoproduction to people get feedback
+Tyler Perry makes a series of movies starring his character, Madea. The movies are a series of situational comedy sketches targeted to Black audiences. Tyler Perry will randomly show up to local night theaters in Atlanta and try new sketch ideas on stage. If the sketch doesn't do well with the Black audience, he might come back the next night after revising the sketch. And if it kills, that sketch will probably be in the next Madea movie. Tyler Perry is a creative genius. He tests his stories and iterates on them in near real time. 
+
+If there is a central theme to the future of visual storytelling, it is that trying, doing, testing, changing and repeating is extremely important to story development. The process started small and low cost, but you were able to take huge creative risks. With each iteration you were able to improve the story as the costs become greater.
+
+The result of each iterative step should be compelling. If it's not, there's a big problem. There's no sense moving on to the next step and going through the final step of costly production. It's an  idiotic waste if you cant fix those issues earlier.
+
+When you get feedback, you can translate the feedback into real ideas and make changes on the story. This is key to iterating on story and making it better.
+
+But how do you know if the story is good or improving? In Tyler Perry's case, he is performing to his targeted audience for laughs. When he gets laughs, it's passing the test. When he gets huge laughs, he surpasses his expectation. And when he gets no laughs, something is very wrong. Certainly he thought it might work if he tried it. But he took a risk and it didn't work out.
+
+Your taste and your point of view are the most important components to telling a visual story with an idiosyncratic, unique point of view. Luckily, because of this, you mostly know when things are rotten. But you don't know exactly how your target audience is going to react to the story risks you've taken. And that's the job: to entertain them. Therefore, if you can get their feedback and incorporate it into story changes, you'll be very successful at entertaining.
+
+You will only be producing your visual story once. So make sure the proto-production has been well tested before moving ahead.
 
 ## Pre-production work
 
-Prepare base assets and lighting and real props for production
+Concurrent to proto-production, you have to prepare everything you need for production. 
 
-Build virtual sets
+Because of advancements in compute speed and game development, scenes can be shot using virtual enviroments and composited with the real performances of the actors. This allows us to shoot in locations that are impossible or don't exist, and in many cases, it is just cheaper to shoot virtually. Therefore, we need to design those virtual environments.
 
-Lighting
+3D designs of the sets need to be created, textured, and lit properly. This doesn't need to be super high quality or exact, because you can make changes to the environment in post compositing.
+
+But the most important aspect is the lighting, because when the actors are photographed, the lights on them will be physically reflected from the virtual world. Luckily, lighting is very easy to change in realtime in production.
+
+But, anything the actors touch needs to be built. This means that if an actor touches a wall, you need to build that wall. If they pick something up, that needs to be a real thing. If they walk on the floor, the floor needs to be dressed. 
 
 # 3. Production
 
-Reduce costs
+You've storyboarded the whole movie, you've created a vocal performance animatic, you've shot it at least once. Storywise, production should be the easiest aspect of the entire process. 
 
-You've storyboarded the whole movie, you've shot it at least once already. Production should be the easiest aspect of the entire process. 
+The objective is: Photograph and record the actors' performance of the story from intentional camera angles. Collect all the appropriate technical information needed to composite that photography for the final image in post production.
 
-Technology should melt into the background.
+Every person on the production team should be contributing creatively with the shared vision of the best version of the story. Culturally, it shouldn't feel like time is running out. Everyone is on the same team and no one is killing themselves to get stuff done. It's a relaxed environment.
+
+Technology is used to help accomplish technical tasks that blend into the background. There are fewer technical people, which means a reduced cost of production which means longer time to capture the best performance of the story.
 
 ## Everyone on the same team
 
-everyone here has been along for the whole ride.
+Do you need more than 6 people to produce a visual story?
 
-there should be no mercinaries or hired guns. everyone should know the story and want the same thing, to make the best possible representation of the story.
+Everyone in your production team should have been along for the whole ride. There should be no mercinaries or hired guns. Everyone should know the story and want the same thing, to make the best possible representation of the story.
 
-because technology will take care of many parts, there is no need to have a huge crew.
+https://a24films.com/notes/2019/12/seduce-and-destroy-with-josh-safdie-benny-safdie-and-paul-thomas-anderson
+
+Paul Thomas Anderson recalls meeting Stanley Kubrick after Paul made Boogie Nights:
+
+"We talked about the size of his crew. Cause he had like 6 people. And I go, “Wow you know you have a small crew,” and he’s like, “Well how many do you use?” You know it was one of those moments where you really have to assess like, “Like a fucking hundred,” and that’s too many. And he made a very good point."
+
+Stanley Kubrick was a curious autodidact who surrounded himself with small group of similar autodidacts. If he was interested in something, he learned it. His attitude was that nothing is impossible or too complex to learn. He wrote, directed, photographed, designed, engineered, edited, and was probably also a great breakdancer. Because his crew had similar skills and everyone was intimately aware of his sense of taste and style, he was able to delegate tasks to autonomous, creative, intelligent people that would get shit done.
+
+Additionally, they embraced technology that made their jobs easier so they could extend their productions for the purpose of capturing story.
 
 ## Fluid process
 
 If something is not working storywise, anyone should be able to call a stop to address it. If someone has an idea to make it better, it should be explored.
 
-TPS
+In the latter half of the 20th century, Toyota developed TPS, Toyota Production System. It's a conceptual, cultural philosophy around the effecient production of automobiles. It's a precursor for iterative agile development. One component of TPS is that any single person in the factory can stop the production of the entire factory to alert the factory of a problem or an idea to make the process better.
 
 ## Technology that fades into the background
 
-I hear a lot that anything that can go wrong, will go wrong. I dont feel that way when I'm using my phone. I don't feel that way when I'm using my computer. I don't feel that way when I'm playing a game. Yet, when people are talking about capturing performances on a technical basis, this seems to be the story. I think it is because the tools that are used are poorly designed and built and relying too much on human error.
+In entertainment production, I often hear that anything that can go wrong, will go wrong. I dont feel that way when I'm using my phone. I don't feel that way when I'm using my computer. I don't feel that way when I'm playing a game. Yet, when people are talking about capturing performances on a technical basis, this seems to be the story. I think it is because the tools that are used are poorly designed and rely too much on human operation. Humans doing technical tasks has a huge propensity for error.
 
-Technology should be built that removes technical tasks from people so they can focus on story and performances. 
+Technology should be built that removes technical tasks from people so they can focus on story and performances. Good user interface design simplifies the complicated technical task for the creative user so they can freely create with very little friction.
+
+Typical entertainment production does not invest in technology. They buy taped together ad-hoc tools. They do not design tools. They do not build tools. They do not envision the future. 
+
+Technology should not be developed by a cottage industry of high margin businesses to be sold at a yearly trade show. Technology should be designed with specific purpose by the creative artists themselves and ideally shared with other creators. 
 
 ## Virtual Production
 
-real time compositing
+Virtual Production is a concept that describes producing photography where at least part of the image was generated by a computer, in real time. A simple example of this is: Shooting an actor against a green screen and 3D tracking the camera's position and rotation in real time, so you can composite the actor on top of a 3D rendered background.
 
-global illumination using disparate led lights
+Greenscreening and matte painting have been used for the past 60 years to put actors in enviroments that would previously be impossible or too expensive.
 
-needs to be flexible so that you can change things later
+The difference now is that the actors can move around in the space, in real time, reacting to the the virtual environment. The director can move the camera around and see the composition of the shot as they are shooting it. The actors and director can try things in the space. They can play in the environment.
 
-mask people out using infrared
+Disney's The Jungle Book was a great example of one of the first productions that used a realtime game engine to visualize virtual sets. The director of Jungle Book, Jon Favreau, has really embraced the concept of virtual production. In his subsequent TV series, The Mandalorian, he uses a full LED walled environment for many of his scenes. The LED walls give the actors a sense of their environment, but more importantly the LED lights are used to light the actors realistically, as if they are in the real scene. So if the scene was on a sunset beach, they would be light golden from the side, and cool and dark from the other. In 3D terms, this is called Global Illumination, or GI. Lack of GI in 3D rendering is was makes 3D look so fake. And having real GI on actors is what makes the Mandalorian's virtual scenes look so real.
+
+Additionally, because they are completely surrounded by LEDs, they can use the real time camera position and rotation of the camera to project the frustrum of the camera as a green box behind the actors. The green box is only as big as the camera sees. Because it's small, it reduces the amount of green light bouncing off the actors. This is very smart, because even though they are using a virtual set to light the actors and visualize the shots, they can still change the details of the virtual worlds later in post production.
+
+In fact, it would really suck if you had to design immensly detailed 3D worlds ahead of production knowing that you might not even end up shooting parts of them.
+
+Some problems with the Mandalorian LED wall enclosure is that the installation of such a huge scale enclosure is difficult. The cost of the led wall material is incredibly expensive and it generates a ton of heat.
+
+Therefore, the ideal virtual production system would be something that: is cheap, relatively easy to set up, provides photographic global illumination of the actors, and is easy to segment actors out of the image to be composited on a virtual world.
+
+What if, instead an LED wall enclosure, the scene was surrounded by disparate remote controlled led light panels? You could place many of them around the periphery of the scene, loosely pointing at the center of the scene. A 360 degree camera placed in the center of the scene could perform a calibration procedure to get the exact position of each light, and as a result, the virtual world could be sampled to tell the light the exact color and intensity to emit. The result would be a very approximate, cheaper form of GI.
+
+As for masking out the actors from the background for compositing, what if instead of visible light, infrared light was used? Humans can percieve IR light, so it is invisible, so it can be used in smart ways to contain information. Remote controls work with IR light. VR controllers use IR light so they can be tracked by IR cameras. What if you had 2 identical cameras with the same lense? One would allow only IR to pass through, and the other would only allow visible light. Using a mirror, you capture both images. If you flooded the actors from the camera with infrared light, you would be able to use the ifrared image as the alpha channel.
+
+Even simpler, if you were able to capture infrared light as a seperate channel as rgb on the same camera sensor, the setup would be even more elegant.
+
+This soution assumes real photography is necessary. In the future, it wont be. 
+
+Imagine that your scene has been all storyboarded out. Why can't an actor just put on a lightweight vr headset that allows them to walk around freely in the space? The headset would track their body movement, and their facial expressions perfectly. Other actors could be in the same virtual space, coexisting, interacting with each other. Yet, they wouldn't have to be in the same physical space. The director and the other collaborators could be in the space. They could manipulate the scene, moving objects, directing actors, moving cameras. The entire production could be produced virtually. Also, because the facial expressions and voice could be transferred to any virtual likeness, the appearance of the actors could be anyone or anything. But most interestingly, because each character could be played by the same person, an entire production could be dreamed of, developed, directed, performed and produced by a single person.
+
+If you ignore visual fidelity, that future is already now. Within 5 years, this type of production will be indistinguishable from reality.
 
 ## Robotics
 
-dynamic sets
+While we are still stuck in physical reality, the ability to move things and articulate them in physical space is really important. If I'm a single person making a youtube video, I have to move the camera into the position I want it. I have to pan and tilt it to make sure the framing is good. If I move too much, I might be out of the frame, ruining the shot without another person to articulate the camera. In the future, I should be able to at least remotely control the position and rotation of the camera. Given the simple rules, I should let the camera operate itself, panning as I move. As a game developer, I would be able to make the autonomous movements of a 3D camera like that in 20 minutes. Why can't I build that today?
 
-lights that are remotely controlled
+Within the past 2 years, robotics have gotten much cheaper. Sensing objects and environments in 3D has gotten much better and additionally cheaper.
 
-cameras that are remotely controlled
+So imagine a camera, attached to a robotic arm, mounted to a base platform. The base platorm can move in any direction. The arm has 6 base points of articulation so the end of the arm can be in any x, y, z position and any x, y, z rotation within it's reach. At the end of the arm is the camera, which is remotely controlled as well.
 
-collaborative
+Instead of moving the camera, you pick up your phone. Through your phone, you see the what the camera sees. Your phone is able to track it's own position in 3D space, so the position and rotation of your phone can be translated to the relative position and rotation of the robot camera. You might even have specific constraints, like only move along a predefined line, or orbit around a specific point in space.
 
-repeat movements
+Additionally, you would be able to record very specific camera movements that could be played back perfectly, every time. 
 
-autonomous camera movement
+But most importantly, you could tell it how to perform as a semi autonomous camera. For example, you could frame the shot that you want, but you could tell it that you wanted to keep a particular subject in a particular part of the frame, allowing for a little wiggle room, but no sudden camera movements, and apply a human handheld type camera shake. Or you might want the camera to dolly slowly, keeping 2 characters in the 2/3rd of the screen no matter how much they move.
 
-## On set editing
+This is really easy to build in a virtual model (video game), but not all that difficult to build using robots and current technology.
 
-dont leave a scene until it's edited
+If you think about putting physical movement in additional things like lights, you can imagine a concept of dynamic sets.
+
+What if you wanted to go from one predefined setup to another? You could just advance the shot, and all of the lights would move to their new positions and the camera would move to its position and the shot would be ready to shoot in a minute.
+
+## On Set Editing
+
+Why aren't you editing your scene together as it's being shot? Our tool, Shot Core, does a rough assembly edit in realtime as you shoot. But why not really edit the scene together before you move onto the next scene? The whole scene is right there, and you can reshoot or try something different if you want. Bong Joonho does this. It's some basic no duh type shit.
 
 # 4. Post Production
 
@@ -265,11 +327,4 @@ Audio style matching
 ## Where are the people?
 
 ## First Act on Youtube
-
-
-
-
-### Charles you don't say film or filmmaker anywhere? Ya sound like a dumb.
-
-Film is what I wake up with in my mouth before I brush my teeth in the morning. No one makes film anymore except like 10 dudes that aren't dead yet. When I grew up around art fucks in Chicago who went to Columbia College Film School, I would have conversations like, me: "Yo! Did you see that Speed 3 movie this weekend? Bitches are running out of ideas." Him: "Yes. I did indeed see that **film**. I enjoyed it on a pedestrian level and do wait with anticipation for the next mode of locomotion for their future **filmmmm**. I went to Columbia." I never seen his punchable face again, so I just assume he jumped off the Sears Tower when Kodak filed for bankruptcy.
 
