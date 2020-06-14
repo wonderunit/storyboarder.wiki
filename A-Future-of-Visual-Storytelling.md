@@ -10,7 +10,7 @@ You don't need anyone else's permission or money to get started. And if you're s
 
 ## Some Side Notes
 
-### This is not the future, it is **a** future.
+### This is not the future, it is _a future_.
 
 These are a collection of my dumb ideas of a very near future of visual storytelling concepts, processes, and technologies that I'm thinking about. I'm not trying to push anything on anyone. I want everyone to have their own idea of the future so we can have conversations and an exchange of ideas. I'm writing this mostly to organize my thoughts, but also to get feedback from you!
 
