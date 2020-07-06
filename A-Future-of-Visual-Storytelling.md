@@ -16,7 +16,7 @@ These are a collection of my dumb ideas of a very near future of visual storytel
 
 "As far as the future, most of it is already here, it's just not very evenly distributed." – Abraham Lincoln.
 
-Steal the future from everywhere you see it. I'm personally live-action focused, and I'm incredibly surprised live-action production hasn't stolen simple genius ideas from animation and theatrical productions. They haven't even attempted. They aren't even away of interesting processes from video game development, car manufacturing, university research, or tinkerers on youtube. 
+Steal the future from everywhere you see it. I'm personally live-action focused, and I'm incredibly surprised live-action production hasn't stolen simple genius ideas from animation and theatrical productions. They haven't even attempted. They aren't even aware of interesting processes from video game development, car manufacturing, university research, or tinkerers on youtube. 
 
 All the concepts talked about are in place by some people already or in different contexts. As far as technology, most of it exists already, it might just be inaccessible. I want to try to make the concepts and technology accessible to most people if possible.
 
