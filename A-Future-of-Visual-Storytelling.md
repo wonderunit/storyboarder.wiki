@@ -316,7 +316,7 @@ To minimize the expense of visual compositing, editing has to be completed first
 
 Because most of the photographed scenes in the visual story are shot with virtual production, almost every shot of the story needs to be composited. This basically means the video clips of the actors need to be masked so that the background is removed, that needs to be composited on top of a video of the virtual world generated from the position of the camera.
 
-First, we need the camera track. We have the data from the 3D tracking device attached to the top of the camera during shooting. We take that data and also perform an optical camera track using only the video. The reality is that the optical camera track will work better in most cases because it is frame perfect. The 3D tracking device is more physically accurate, however the is noise in the data. Combining the best of both yields an excellent track that can be fed into the renderer.
+First, we need the camera track. We have the data from the 3D tracking device attached to the top of the camera during shooting. We take that data and also perform an optical camera track using only the video. The reality is that the optical camera track will work better in most cases because it is frame perfect. The 3D tracking device is more physically accurate, however there is noise in the data. Combining the best of both yields an excellent track that can be fed into the renderer.
 
 Next, we were recording a 3D depth sensor next to the camera. This gives us the distance between the camera and the actors or objects in the camera. For rendering, we will know the specific depth that we want to set focus. We will render everything behind the plane on that particular depth, and then everything in front of that depth.
 
