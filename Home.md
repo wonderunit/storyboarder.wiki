@@ -8,4 +8,4 @@ Welcome to the storyboarder wiki!
 - [How to Make a Release](https://github.com/wonderunit/storyboarder/wiki/How-to-make-a-Release)
 
 ### Development Roadmap
-- [v1.18 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-v1.18-TODO)
+- [Q4 2020 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-Plan-Q4-2020)
