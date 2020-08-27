@@ -13,6 +13,8 @@
 - [ ] **FEATURE: Bring back type in shot creation in sidebar (simplify - don't know how this should be designed)**
 - [ ] **Revise Drawing engine**
 - [ ] **Add metadata: Shot Type, Camera, Etc. (auto update from shot generator?)**
+- [ ] **Add new font: THICCBOI**
+- [ ] Special drawing mode: Trace
 - [ ] FEATURE: Overdraw (extend drawing area outside visible canvas area)
 - [ ] Perspective Guides
 - [ ] Camera move arrows
@@ -38,11 +40,11 @@
 - [ ] **CHARLES: MODIFICATION: Add importance values for poses**
 - [ ] **Hair Styles NEED CHARLES: more hair models, hair icon**
 - [ ] **FEATURE: Ability to move group on x,y,z**
+- [ ] Better Assets CHARLES CHARLES CHARLES: MAKE A LIST
 - [ ] CHARLES: Check actual FOV against lenses and aspect ratios
 - [ ] FEATURE: Add Crop Factor for lenses
 - [ ] BIG FEATURE: User type-in Scene Generator
 - [ ] FEATURE: Zoom into top down view, save it in the board (crop into top down view for exporting)
-- [ ] Better Assets CHARLES CHARLES CHARLES: MAKE A LIST
 - [ ] Paste a copied image into shot generator (drag and drop also?)
 - [ ] FBX / OBJ import for objects
 - [ ] FEATURE: Help window
