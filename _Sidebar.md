@@ -11,6 +11,7 @@
 [Creating a scene in VR](https://github.com/wonderunit/storyboarder/wiki/Making-a-Storyboarder-Shot-Generator-Storyboard-of-an-Iconic-Movie-Scene)<br />
 
 [Creating custom 3D Models for Shot Generator](https://github.com/wonderunit/storyboarder/wiki/Creating-custom-3D-Models-for-Shot-Generator)<br />
+[Creating custom Emotions for Characters in Shot Generator](https://github.com/wonderunit/storyboarder/wiki/Creating-Emotions-for-Characters-in-Shot-Generator)<br />
 
 **Development Plan**<br />
 [v1.18 Plan](https://github.com/wonderunit/storyboarder/wiki/Storyboarder-v1.18-TODO)
