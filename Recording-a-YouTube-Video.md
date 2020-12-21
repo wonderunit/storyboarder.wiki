@@ -62,6 +62,7 @@ ffmpeg -y -hwaccel cuda \
   6. Double check videos: framerate ok? video? audio?
   7. Call Zach on Zoom through the phone on the teleprompter.
   8. Start recording and start the show.
+  9. Be brief and keep recording to under 30 minutes.
 
 # Post Production
   
