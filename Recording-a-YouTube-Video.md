@@ -25,6 +25,7 @@
   1. Place key light to stage left by camera: warm
   2. Place rim light behind and above subject: cool
   3. Place background fill behind rim light: purple
+  4. Set Desk led strip to: Orange
 
 ## Setup devices:
   1. Turn on camera.
@@ -79,3 +80,10 @@ ffmpeg -y -hwaccel cuda \
 4. Retime: Usually screens need to be moved back 4 frames
 
 
+# TODO:
+
+1. Hang art on the wall
+2. Make new art
+3. Hang shelves on the wall
+4. 3d print some sculptures
+5. small logo on hoody?
