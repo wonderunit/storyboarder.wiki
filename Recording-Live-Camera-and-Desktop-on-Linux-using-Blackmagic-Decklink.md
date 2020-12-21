@@ -39,16 +39,33 @@ blackmagic_io 1843200 1
 ```
 ## Build custom FFMPEG with Decklink Enabled
 
+### Download FFMPEG Source
+
+```
+mkdir -p ~/ffmpeg_sources ~/bin
+```
+
+Download source snapshot: https://ffmpeg.org/download.html
+Copy it to: ~/ffmpeg_sources
+
+```
+cd ~/ffmpeg_sources
+tar -xvf ffmpeg-*.tar.bz2
+```
+
+### Download Desktop Video 11.7 SDK
+
+https://www.blackmagicdesign.com/support/family/capture-and-playback
+
 Download Desktop Video 11.7 SDK
 
 ```
 sudo apt install unzip
 unzip Blackmagic_DeckLink_SDK_*.zip
-mkdir -p ~/ffmpeg_sources ~/bin
 cp -r Blackmagic\ DeckLink\ SDK\ */Linux/ ~/ffmpeg_sources/BMD_SDK
 ```
 
-install deps 
+## Install Dependencies  
 
 ```
 sudo apt-get update -qq && sudo apt-get -y install \
@@ -71,25 +88,24 @@ sudo apt-get -y install \
   libfdk-aac-dev libmp3lame-dev libopus-dev
 
 sudo apt-get install libxcb-randr0-dev libxcb-xtest0-dev libxcb-xinerama0-dev libxcb-shape0-dev libxcb-xkb-dev libxcb-xfixes0-dev
-
 ```
 
-# install nvidia support
+# Install nvidia support
 
+```
 sudo apt install system76-cuda-latest
+```
 
 https://docs.nvidia.com/video-technologies/video-codec-sdk/ffmpeg-with-nvidia-gpu/
 
-```git clone https://git.videolan.org/git/ffmpeg/nv-codec-headers.git```
-
-
-download source snapshot: https://ffmpeg.org/download.html
-copy it to ~/ffmpeg_sources
+```
+git clone https://git.videolan.org/git/ffmpeg/nv-codec-headers.git
+```
+## Configure
 
 ```
-cd ~/ffmpeg_sources
-tar -xvf ffmpeg-*.tar.bz2
 cd ffmpeg-*/
+
 PATH="$HOME/bin:$PATH:/usr/lib/cuda/bin" PKG_CONFIG_PATH="$HOME/ffmpeg_build/lib/pkgconfig" ./configure \
   --prefix="$HOME/ffmpeg_build" \
   --pkg-config-flags="--static" \
@@ -117,50 +133,65 @@ PATH="$HOME/bin:$PATH:/usr/lib/cuda/bin" PKG_CONFIG_PATH="$HOME/ffmpeg_build/lib
   --enable-libnpp
 ```
 
-compile it
+## Compile it
 
 ```
 PATH="$HOME/bin:$PATH" make -j8
 sudo cp ffmpeg ffprobe /usr/local/bin/
 ```
 
+# Testing
 
+## Camera recording
 
+List devices:
+
+```
+ffmpeg -f decklink -list_devices 1 -i dummy
+```
+
+List supported formats:
+
+```
+ffmpeg -f decklink -list_formats 1 -i 'DeckLink Quad HDMI Recorder (1)'
+```
+
+Capture Camera at 23.976fps to h264:
+
+```
 ffmpeg -y -thread_queue_size 90 -hwaccel cuda \
 -channels 2 -raw_format yuv422p10 -format_code 23ps -f decklink -i 'DeckLink Quad HDMI Recorder (1)' \
--c:a pcm_s16le -c:v libx264 -preset ultrafast -crf 10  ~/outputh264.mov
+-c:a pcm_s16le -c:v libx264 -preset ultrafast -crf 10  ~/camera264.mov
+```
+## Desktop Recording
 
-ffmpeg -y -thread_queue_size 90 -hwaccel cuda \
--channels 2 -raw_format yuv422p10 -format_code Hp29 -f decklink -i 'DeckLink Quad HDMI Recorder (1)' \
--c:a pcm_s16le -c:v libx264 -preset ultrafast -crf 10  ~/outputh264.mov
+List the pulse sound devices to see which one to use. One my computer they change everytime I restart, because Linux.
 
-
-
+```
 pacmd list-sources
+```
 
+Record a 4k screen with default pulse audio input:
+
+```
 ffmpeg -thread_queue_size 90 -hwaccel cuda -y \
 -f x11grab -framerate 23.976 -video_size 3840x2160 -i :1+1440,194 -f pulse -ac 2 -i default \
--vcodec libx264 -crf 0 -preset ultrafast -acodec copy ~/output.mov
+-vcodec libx264 -crf 0 -preset ultrafast -acodec copy ~/4kscreen.mov
+```
 
+Record a smaller second screen with default pulse audio input:
+
+```
 ffmpeg -thread_queue_size 90 -hwaccel cuda -y \
 -f x11grab -framerate 23.976 -video_size 2560x1440 -i :1+5280,493 -f pulse -ac 2 -i default \
 -vcodec libx264 -crf 10 -preset ultrafast -acodec copy ~/output.mov
+```
 
+# Recording everything at the same time
 
+Record camera, 4k desktop, and secondary monitor for the VR stream:
 
-ffmpeg -thread_queue_size 90 -hwaccel cuda -y -f x11grab -framerate 24 -video_size 3840x2160 -draw_mouse 1 -i :1+1440,200 -f pulse -ac 2 -i default -vcodec libx264 -crf 0 -preset ultrafast -acodec copy ~/output.mov
-
-
-
-./ffmpeg -i ~/output.mov -vcodec copy -acodec pcm_s16le -f mov ~/transcode.mov
-
-./ffmpeg -i ~/output.mov -vcodec dnxhd -acodec pcm_s16le -s 1920x1080 -r 30000/1001 -b:v 36M -pix_fmt yuv422p -f mov ~/transcode.mov
-
-./ffmpeg -y -framerate 24 -video_size 1920x1200 -f x11grab -draw_mouse 1 -i :1.2+1440,200 -vcodec libx264 -crf 0 -preset ultrafast ~/output.mov
-\\\\
-
-# TEST DUAL
-
+```
 ffmpeg -y -thread_queue_size 90 -hwaccel cuda \
 -channels 2 -raw_format yuv422p10 -format_code 23ps -f decklink -i 'DeckLink Quad HDMI Recorder (1)' \
 -f x11grab -framerate 23.976 -video_size 3840x2160 -i :1+1440,194 -f pulse -ac 2 -i default \
@@ -169,22 +200,15 @@ ffmpeg -y -thread_queue_size 90 -hwaccel cuda \
 -map 0 -c:a pcm_s16le -c:v libx264 -preset ultrafast -crf 10  ~/camera.mov \
 -map 1 -vcodec libx264 -crf 0 -preset ultrafast ~/screen.mov \
 -map 2 -map 3 -vcodec libx264 -crf 0 -preset ultrafast -acodec copy ~/vr.mov
+```
+BUT! Performance is not so good. I think it's better to use smaller screens. Also it's better to record video at 29.976 and screen capture at closer to 60fps so it will look better on Youtube.
 
+So:
 
-video at 1080p@30 screenshots at 60fps
+1. Run: `pacmd list-sources` to make sure you have the right audio from the computer
+2. Change the resolution for the displays to: 2560x1440, 1920x1080 and make sure the refresh rate is 60hz.
 
-ffmpeg -y -hwaccel cuda \
--channels 2 -raw_format yuv422p10 -format_code Hp29 -f decklink -i 'DeckLink Quad HDMI Recorder (1)' -thread_queue_size 90 \
--f x11grab -framerate 60 -video_size 3840x2160 -i :1+1440,194 -thread_queue_size 90 \
--f x11grab -framerate 60 -video_size 2560x1440 -i :1+5280,493 -thread_queue_size 90 \
--f pulse -ac 2 -i 4 \
--map 0 -c:a pcm_s16le -c:v libx264 -preset ultrafast -crf 10  ~/camera.mov \
--map 1 -vcodec h264_nvenc -qp 0 ~/screen.mov \
--map 2 -map 3 -vcodec h264_nvenc -qp 0 -acodec copy ~/vr.mov
-
-
-
-
+```
 ffmpeg -y -hwaccel cuda \
 -channels 2 -raw_format yuv422p10 -format_code Hp29 -f decklink -i 'DeckLink Quad HDMI Recorder (1)' -thread_queue_size 90 \
 -f x11grab -framerate 60 -video_size 2560x1440 -i :1+1440,0 -thread_queue_size 90 \
@@ -193,4 +217,4 @@ ffmpeg -y -hwaccel cuda \
 -map 0 -c:a pcm_s16le -c:v libx264 -preset ultrafast -crf 10  ~/camera.mov \
 -map 1 -vcodec libx264 -crf 0 -preset ultrafast ~/screen.mov \
 -map 2 -map 3 -vcodec libx264 -crf 0 -preset ultrafast -acodec copy ~/vr.mov
-
+```
