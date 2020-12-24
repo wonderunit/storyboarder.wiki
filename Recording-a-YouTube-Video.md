@@ -7,6 +7,7 @@
   * Practical LED cubes
   * VR Headset & backup controller batteries
   * Phone (for teleprompter)
+  * Earbuds
 
 ## Clean desk
 
@@ -36,7 +37,7 @@
   5. Set monitors to: 2560x1440, 1920x1080 60hz.
 
 ## Camera:
-  1. Make sure camera is outputting HDMI 1080p30
+  1. Make sure camera is outputting HDMI 1080p24
   2. ISO: 2500 ND: 1.6 APERTURE: 2.2
 
 ## Audio:  
@@ -48,17 +49,17 @@
   1. Turn on lights: Rim, BG Fill, practicals.
   1. Check focus.
   2. Check sound.
-  3. Run: pacmd list-sources to make sure you have the right audio from the computer
+  3. Run: `pacmd list-sources` to make sure you have the right audio from the computer
   3. Start recording:
 ```
 ffmpeg -y -hwaccel cuda \
--channels 2 -raw_format yuv422p10 -format_code Hp29 -f decklink -i 'DeckLink Quad HDMI Recorder (1)' -thread_queue_size 90 \
+-channels 2 -raw_format yuv422p10 -format_code 23ps -f decklink -i 'DeckLink Quad HDMI Recorder (1)' -thread_queue_size 90 \
 -f x11grab -framerate 60 -video_size 2560x1440 -i :1+1440,0 -thread_queue_size 90 \
 -f x11grab -framerate 60 -video_size 1920x1080 -i :1+4000,0 -thread_queue_size 90 \
 -f pulse -ac 2 -i 1 \
 -map 0 -c:a pcm_s16le -c:v libx264 -preset ultrafast -crf 10  ~/camera.mov \
 -map 1 -vcodec libx264 -crf 0 -preset ultrafast ~/screen.mov \
--map 2 -map 3 -vcodec libx264 -crf 0 -preset ultrafast -acodec copy ~/vr.mov
+-map 2 -map 4 -vcodec libx264 -crf 0 -preset ultrafast -acodec copy ~/vr.mov
 ```
   6. Double check videos: framerate ok? video? audio?
   7. Call Zach on Zoom through the phone on the teleprompter.
