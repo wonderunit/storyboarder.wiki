@@ -52,14 +52,12 @@
   3. Run: `pacmd list-sources` to make sure you have the right audio from the computer
   3. Start recording:
 ```
-ffmpeg -y -hwaccel cuda \
+ffmpeg -y \
 -channels 2 -raw_format yuv422p10 -format_code 23ps -f decklink -i 'DeckLink Quad HDMI Recorder (1)' -thread_queue_size 90 \
--f x11grab -framerate 60 -video_size 2560x1440 -i :1+1440,0 -thread_queue_size 90 \
--f x11grab -framerate 60 -video_size 1920x1080 -i :1+4000,0 -thread_queue_size 90 \
--f pulse -ac 2 -i 1 \
+-f x11grab -framerate 60 -video_size 4480x1440 -i :1+1440,0 -thread_queue_size 90 \
+-f pulse -ac 2 -i 2 \
 -map 0 -c:a pcm_s16le -c:v libx264 -preset ultrafast -crf 10  ~/camera.mov \
--map 1 -vcodec libx264 -crf 0 -preset ultrafast ~/screen.mov \
--map 2 -map 4 -vcodec libx264 -crf 0 -preset ultrafast -acodec copy ~/vr.mov
+-map 1 -map 2 -vcodec libx264 -crf 10 -preset veryfast -pix_fmt yuv420p -acodec copy ~/vr.mov
 ```
   6. Double check videos: framerate ok? video? audio?
   7. Call Zach on Zoom through the phone on the teleprompter.
