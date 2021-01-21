@@ -77,6 +77,12 @@ _OPEN QUESTION_: How to handle watermarks?
 
 _OPEN QUESTION_: Will Vertical layouts always have column guides drawn, or is that optional?
 
+### Property: Text Size
+
+Individual controls for Text Size TBD
+
+At least at the component (Header, Footer, Boards) level. Possibly at the individual item of text level (e.g. dialogue, actions, notes).
+
 ### Ability: Export PDF
 
 - Export to a PDF file. Will appear in `exports/` and folder will open.
