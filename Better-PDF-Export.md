@@ -104,3 +104,8 @@ At least at the component (Header, Footer, Boards) level. Possibly at the indivi
 - The PDF exporter should probably remember what settings you used last. 
 
 _OPEN QUESTION_: Should this be global? Per project? Per scene?
+
+## Situations
+
+- I want to print just the images, with no text or guides, to keep on my wall.
+
