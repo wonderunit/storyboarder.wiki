@@ -62,7 +62,7 @@
 - [ ] load in sounds
 - [ ] style loading screen
 - [ ] only get id when user presses vr
-- [ ] SSL SITE: automatically go to xr if using oculus
+- [X] SSL SITE: automatically go to xr if using oculus
 - [ ] SSL SITE: phone rotation for bones
 - [ ] **FEATURE: Add analytics to VR**
 - [ ] **FEATURE: Bigscreen mode**
