@@ -55,3 +55,15 @@ In beta versions of Storyboarder before v0.13.0, a critical bug was present that
 If your project was created with one of these beta versions, Storyboarder will detect it when you re-open the project. You will be notified of the missing files, and Storyboarder will create placeholders for them on the filesystem.
 
 We realize some artists may have lost work because of this bug and we're really sorry about that.
+
+## Where is the log file?
+
+- on Linux: `~/.config/Storyboarder/logs/log.log`
+- on macOS: `~/Library/Logs/Storyboarder/log.log`
+- on Windows: `%USERPROFILE%\AppData\Roaming\Storyboarder\logs\log.log`
+
+## Where is the Preferences data file?
+
+- on Windows: `%APPDATA%/Storyboarder/pref.json`
+- on macOS: `~/Library/Application Support/Storyboarder/pref.json`
+- on Linux: `$XDG_CONFIG_HOME/Storyboarder/pref.json` or `~/.config/Storyboarder/pref.json`
