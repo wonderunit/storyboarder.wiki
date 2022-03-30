@@ -40,7 +40,7 @@ via https://github.com/wonderunit/storyboarder/issues/682#issuecomment-330422753
 
 ### macOS
 
-Updating to the Latest Wacom drivers seems to solve most issues.
+Updating to the Latest Wacom drivers seems to solve most issues. Restart computer after installing the driver.
 
 Thanks to [@Templarian](https://github.com/Templarian) for compiling the above information.
 
